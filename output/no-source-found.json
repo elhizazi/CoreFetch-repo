@@ -134,7 +134,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 3059
+      "downloadCount": 3156
     },
     "variants": [
       {
@@ -228,7 +228,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 182
+        "downloadCount": 184
       },
       {
         "name": "OpenMonitor-v0.6.0_600-universal-release.apk",
@@ -321,7 +321,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 505
+        "downloadCount": 520
       }
     ],
     "publisherMetadataMatched": false,
@@ -572,7 +572,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 36,
-      "downloadCount": 13
+      "downloadCount": 14
     },
     "variants": [],
     "publisherMetadataMatched": false,
