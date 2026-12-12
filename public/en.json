@@ -260,5 +260,12 @@
   "themeDark": "Dark",
   "loadingAppCatalog": "Getting the catalog ready.",
   "startupFailed": "The store did not start. Reload the page to try again.",
-  "reloadPage": "Reload page"
+  "reloadPage": "Reload page",
+  "categoryQueue": "In the scan queue",
+  "queueDescription": "Found but not scanned yet. They move to the right category automatically once the scan finishes.",
+  "inQueue": "In queue",
+  "queueNote": "This project is waiting in the scan queue. Its dependency type will appear after the scan.",
+  "categoryNoApk": "No stable APK",
+  "noApkDescription": "These projects mention Shizuku but have no stable APK to verify. They are checked again when a release appears.",
+  "noApkNote": "No stable APK has been published yet. The project is checked again when a release appears."
 }
