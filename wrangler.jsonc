@@ -12,7 +12,7 @@
     "run_worker_first": false
   },
   "main": "corefetch-worker.mjs",
-  "triggers": { "crons": ["27 */2 * * *", "* * * * *"] },
+  "triggers": { "crons": [] },
   "vars": {
     "COREFETCH_MODERATION_ENABLED": "true",
     "COREFETCH_FAST_RELEASE_MODE": "observe",
