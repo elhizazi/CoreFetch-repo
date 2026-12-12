@@ -37,6 +37,7 @@ jobs:
           COREFETCH_ADMIN_GITHUB_ID: ${{ vars.COREFETCH_ADMIN_GITHUB_ID }}
           COREFETCH_FAST_RELEASE_MODE: ${{ vars.COREFETCH_FAST_RELEASE_MODE }}
           COREFETCH_DISCOVERY_MODE: ${{ vars.COREFETCH_DISCOVERY_MODE }}
+          COREFETCH_CRONS: ${{ vars.COREFETCH_CRONS }}
         run: |
           set -euo pipefail
           python3 source-tree/cloudflare/configure.py source-tree saved-data

@@ -37,7 +37,7 @@ GitHub Actions (هاد المستودع)                 Cloudflare Worker + D1
 
 **9. شغل الفحص.** `COREFETCH_FULL_SCAN_SCHEDULE=true`، ومن **Actions ← CoreFetch catalog batches ← Run workflow**: `trigger_source=full-scan`، `publish_full_scan` **مطفي** (معاينة فقط)، وشوف الملخص. إلا سلات مزيان عاودو بـ `publish_full_scan` مفعل.
 
-**10. التشغيل التلقائي.** حول `COREFETCH_DISCOVERY_MODE` و`COREFETCH_FAST_RELEASE_MODE` من `observe` لـ `live`، ومن بعد دير push ولا شغل **CoreFetch Storefront** مرة أخرى باش تتحدث.
+**10. التشغيل التلقائي.** أولاً حط `COREFETCH_CRONS` = `on` (خاص مكان فاضي في حد 5 cron ديال Cloudflare Free، ولا خطة Paid). حول `COREFETCH_DISCOVERY_MODE` و`COREFETCH_FAST_RELEASE_MODE` من `observe` لـ `live`، ومن بعد دير push ولا شغل **CoreFetch Storefront** مرة أخرى باش تتحدث.
 
 **11. التطبيق.** غير ملي تعدي المقارنة وتجربو فنسخة **تجريبية** من التطبيق، بدل الرابط فالنسخة الحقيقية.
 

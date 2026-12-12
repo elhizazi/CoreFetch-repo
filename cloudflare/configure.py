@@ -28,7 +28,13 @@ for required in ('state.json', 'public/catalog.json'):
         sys.exit('The data branch has no ' + required + '. Run the "Seed data" workflow first.')
 
 config = (source / 'cloudflare/wrangler.template.jsonc').read_text()
-for key, value in {'__WORKER__': name, '__FAST_MODE__': modes['COREFETCH_FAST_RELEASE_MODE'],
+# Cron triggers are off by default: the Workers Free plan allows only 5 per account.
+# Set COREFETCH_CRONS=on (needs free slots or Workers Paid) to run the scheduled jobs.
+cron_flag = (env.get('COREFETCH_CRONS') or 'off').strip().lower()
+if cron_flag not in ('on', 'off'):
+    sys.exit('Variable COREFETCH_CRONS must be on or off.')
+crons = '["27 */2 * * *", "* * * * *"]' if cron_flag == 'on' else '[]'
+for key, value in {'__CRONS__': crons, '__WORKER__': name, '__FAST_MODE__': modes['COREFETCH_FAST_RELEASE_MODE'],
                    '__DISCOVERY_MODE__': modes['COREFETCH_DISCOVERY_MODE'], '__REPOSITORY__': env['GITHUB_REPOSITORY'],
                    '__ADMIN_ID__': admin, '__D1_ID__': d1}.items():
     config = config.replace(key, value)
