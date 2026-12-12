@@ -52,3 +52,12 @@ class FullScanWriterTests(unittest.TestCase):
             main(['--private', str(root / 'private'), '--incoming', str(root / 'incoming'),
                   '--site', str(root / 'site'), '--base', base, '--publish', 'false'])
             self.assertEqual((root / 'private/public/catalog.json').read_bytes(), before)
+
+class ProviderMergeTests(unittest.TestCase):
+    def test_provider_keeps_published_fields_missing_from_scan(self):
+        before = {'apps': [], 'providers': [{'package': 'p', 'repository': 'o/r', 'storeCopy': 'x', 'license': 'MIT', 'version': '1'}]}
+        candidate = {'apps': [], 'providers': [{'package': 'p', 'repository': 'o/r', 'version': '2'}]}
+        merged, _, _ = merge_catalog(before, candidate)
+        row = merged['providers'][0]
+        self.assertEqual((row['storeCopy'], row['license'], row['version']), ('x', 'MIT', '2'))
+

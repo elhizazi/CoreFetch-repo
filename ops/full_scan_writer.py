@@ -70,7 +70,10 @@ def merge_catalog(before,candidate):
         rows.append(row)
     added=[row for row in candidate['apps'] if row['package'] in incoming]
     providers={(p.get('package'),p.get('repository')):p for p in before.get('providers') or []}
-    providers.update({(p.get('package'),p.get('repository')):p for p in candidate.get('providers') or []})
+    # A provider row keeps every published field the new scan did not provide.
+    for p in candidate.get('providers') or []:
+        key=(p.get('package'),p.get('repository'))
+        providers[key]={**providers.get(key,{}),**p}
     merged={**before,**candidate,'apps':rows+added,'providers':list(providers.values())}
     return merged,len(added),updated
 
