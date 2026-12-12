@@ -260,5 +260,12 @@
   "themeDark": "深色",
   "loadingAppCatalog": "正在准备应用目录。",
   "startupFailed": "商店未能启动。请重新加载页面再试一次。",
-  "reloadPage": "重新加载页面"
+  "reloadPage": "重新加载页面",
+  "categoryQueue": "扫描队列中",
+  "queueDescription": "已发现但尚未扫描。扫描完成后会自动归入合适的分类。",
+  "inQueue": "队列中",
+  "queueNote": "该项目正在扫描队列中，扫描后会显示依赖类型。",
+  "categoryNoApk": "暂无稳定版 APK",
+  "noApkDescription": "这些项目提到了 Shizuku，但没有可供验证的稳定版 APK。发布新版本时会重新检查。",
+  "noApkNote": "尚未发布稳定版 APK。发布新版本时会重新检查。"
 }

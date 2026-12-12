@@ -12,6 +12,7 @@ sys.path.insert(0,str(ROOT/'site'))
 
 from fast_release import DISPLAY_FIELDS, display_patch
 from publish_details import release_index
+from pending_lists import augment_files
 
 SITE_FILES=('index.html','details.html','store.css','bootstrap.js','store.js','ar.json','en.json','zh.json',
            'corefetch-icon.png','corefetch-social.png','robots.txt','sitemap.xml')
@@ -132,7 +133,8 @@ def main(argv=None):
         if (o.site/name).is_file():
             shutil.copyfile(o.site/name,public/name)
     (public/'release-watch.json').write_text(json.dumps(index,ensure_ascii=True,separators=(',',':')))
-    print(summary+' Saved.')
+    counts=augment_files(public,state,merged['apps'])
+    print(summary+f' Queue {counts["queueApps"]}, no stable APK {counts["noApkApps"]}. Saved.')
 
 
 if __name__=='__main__':
