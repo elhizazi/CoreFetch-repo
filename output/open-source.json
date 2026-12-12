@@ -137,7 +137,7 @@
       "download": "https://github.com/imoonkey/closepaw/releases/download/v0.1.0/app-release.apk",
       "size": 147038316,
       "sha256": "ccf3769cdd3002c3adc08e9a9c1135557851bb75ec9a2637a6d5b779b809e1b5",
-      "downloadCount": 2162
+      "downloadCount": 2206
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -239,7 +239,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 28,
-      "downloadCount": 35
+      "downloadCount": 48
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -1416,7 +1416,7 @@
       }
     ],
     "publisherMetadataMatched": false,
-    "githubStars": 40
+    "githubStars": 41
   },
   {
     "name": "Qidi",
@@ -1497,7 +1497,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 46,
+      "downloadCount": 51,
       "minSdkVersion": 26,
       "targetSdkVersion": 36
     },
@@ -2402,7 +2402,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 36,
-      "downloadCount": 20
+      "downloadCount": 21
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -2918,19 +2918,45 @@
     "name": "Komorebi",
     "shortDescription": "Raycast-style universal command palette, extension runtime, and Android system toolkit",
     "longDescription": "Komorebi is an open-source Android command palette, Raycast-compatible extension runner, and system customization toolkit.",
-    "changelog": "## Komorebi v0.12.7\n\nHotfix for a launch crash introduced in v0.12.6 when opening Komorebi via the Assistant / Accessibility overlay.\n\n### Bug Fix\n- **Overlay Launch Crash**: Fixed `java.lang.UnsupportedOperationException` from `WindowManager.getCurrentWindowMetrics()` in `PowerButtonLocator.getCurrentDisplaySizePx()` when called from an `AccessibilityService` / `Application` / overlay `ContextThemeWrapper` context. Now safely guards `WindowManager` metrics and falls back to `DisplayManager` / `Display.getRealSize()` / `Display.Mode` and `resources.displayMetrics`.\n\n### Downloads\n- **`app-arm64-v8a-release.apk`** — Recommended for modern 64-bit ARM Android devices\n- **`app-release.apk`** — Universal APK for all architectures",
+    "changelog": "## Komorebi v0.14.1\n\nDirect YouTube Music auto-play, configurable default music app, live inline assistant tool cards, and stability fixes.\n\n### What's New\n- **Direct YouTube Music Track & Album Auto-Play:** `play <song>` and `play album <name>` now resolve the top matching YouTube Music track/album directly and open `music.youtube.com/watch?v=...` (or `?list=...`) straight into YouTube Music so playback starts immediately instead of landing on an in-app search screen or failing silently on third-party `MediaController.playFromSearch()`.\n- **Default Music App Selector:** Added a **Default music app** picker in **Search & Launcher Settings** (also searchable directly from Komorebi search) listing **Auto** plus all installed music players on your device, while still allowing per-query overrides via `on <app>` (e.g., `play <song> on spotify`). Also strips surrounding quotes from queries like `play \"song name\"`.\n- **Inline Live Assistant Tool Cards:** Material 3 Expressive live result cards render directly as you type (without pressing Enter) for **Health Overview**, **Sleep Stats**, **Step Count**, **Device Info**, **Notification Digest**, **Free Calendar Slots**, and **Tasks**.\n- **Stability & Overlay Fixes:** Dynamic MIME/filename file icon resolution across APK builds, plus proper `WindowMetrics` and Android 12+ cross-window blur delegation in `UnifiedOverlayWindowHost`.\n\n### Downloads\n- **`app-arm64-v8a-release.apk`** — Recommended for modern 64-bit ARM Android devices\n- **`app-release.apk`** — Universal APK for all architectures (`arm64-v8a`, `armeabi-v7a`, `x86_64`)",
     "icon": "https://raw.githubusercontent.com/aislingheart/komorebi/main/fastlane/metadata/android/en-US/images/icon.png",
-    "banner": null,
+    "banner": "https://raw.githubusercontent.com/aislingheart/komorebi/f4f9e5f47decca91a046222b34990ac520fb34ea/docs/assets/banner.png",
     "declaredRequiresShizuku": null,
     "sources": {
       "name": "shizu_store.json",
       "shortDescription": "shizu_store.json",
       "icon": "shizu_store.json",
       "longDescription": "Fastlane",
-      "changelog": "GitHub Release",
-      "screenshots": "Fastlane"
+      "screenshots": "Fastlane",
+      "banner": "repository asset",
+      "changelog": "GitHub Release"
+    },
+    "publisherDetails": {
+      "default": {
+        "app_website": "https://github.com/aislingheart/komorebi"
+      }
+    },
+    "developerProfile": {
+      "name": "aislingheart",
+      "account_url": "https://github.com/aislingheart",
+      "website": "https://github.com/aislingheart/komorebi",
+      "socials": {
+        "github": "https://github.com/aislingheart"
+      }
     },
     "app_website": "https://github.com/aislingheart/komorebi",
+    "fastlaneDescriptions": {
+      "en-us": {
+        "longDescription": "Komorebi is an open-source Android command palette, Raycast-compatible extension runner, and system customization toolkit."
+      }
+    },
+    "screenshots": [
+      "https://raw.githubusercontent.com/aislingheart/komorebi/f4f9e5f47decca91a046222b34990ac520fb34ea/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg",
+      "https://raw.githubusercontent.com/aislingheart/komorebi/f4f9e5f47decca91a046222b34990ac520fb34ea/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpeg",
+      "https://raw.githubusercontent.com/aislingheart/komorebi/f4f9e5f47decca91a046222b34990ac520fb34ea/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpeg",
+      "https://raw.githubusercontent.com/aislingheart/komorebi/f4f9e5f47decca91a046222b34990ac520fb34ea/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpeg",
+      "https://raw.githubusercontent.com/aislingheart/komorebi/f4f9e5f47decca91a046222b34990ac520fb34ea/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpeg"
+    ],
     "package": "com.aislingheart.komorebi",
     "repository": "aislingheart/komorebi",
     "sourceType": "open_source",
@@ -2938,10 +2964,10 @@
     "shizukuRole": "mandatory",
     "evidence": {
       "sourceCalls": [
-        "app/src/main/java/com/sameerasw/essentials/domain/controller/HotspotController.kt",
-        "app/src/main/java/com/sameerasw/essentials/shizuku/ShizukuPermissionHelper.kt",
-        "app/src/main/java/com/sameerasw/essentials/utils/FreezeManager.kt",
-        "app/src/main/java/com/sameerasw/essentials/utils/security/ShizukuUtils.kt"
+        "app/src/main/java/com/aislingheart/komorebi/domain/controller/HotspotController.kt",
+        "app/src/main/java/com/aislingheart/komorebi/shizuku/ShizukuPermissionHelper.kt",
+        "app/src/main/java/com/aislingheart/komorebi/utils/FreezeManager.kt",
+        "app/src/main/java/com/aislingheart/komorebi/utils/security/ShizukuUtils.kt"
       ],
       "sourceManifest": [
         "Shizuku legacy permission",
@@ -2952,27 +2978,31 @@
         "Shizuku legacy permission"
       ],
       "dexCalls": [
-        "Lqr1;->d",
-        "Lr76;->b",
-        "Lwc3;->invoke"
+        "Lhh3;->invoke",
+        "Lhv7;->b",
+        "Lys1;->c"
       ],
       "otherEngines": {},
       "dexComplete": true,
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
-    "releaseTag": "v0.12.7",
-    "version": "0.12.7",
-    "versionName": "0.12.7",
-    "versionCode": "109",
-    "releaseUrl": "https://github.com/aislingheart/komorebi/releases/tag/v0.12.7",
-    "publishedAt": "2026-11-24T14:51:51Z",
+    "embeddedIcon": "data:image/webp;base64,UklGRtAGAABXRUJQVlA4IMQGAAAQJgCdASqAAIAAPj0cjEMiIaGWDAU0IAPEoAzb41316QZweI513LGfjcp8/jbt+Yz7gPeg/wHqy9AD+8dR56AHSt/33AXZvrLCcBHA7tkOQejg9GnPW9TdNH7KvQAPhTmCIHQShrDhKmbZXTqXEkDR9NcUzhz3wSDOOEjaEoLt8kUyf5Jq29TztQNeXa1OVUyNUsjaiz50rO3RZEYqp6jEJmy/K+7zbTsatdTdUHhhw/j/nsNd21fE3cDbSE+vA+LAdPydpcLUh77hOAZ2CUrg+B93GjCQ/QhA0E2OGkACDt7AftTNZdrO7BhzHfZGIlBoA0V8a64L1L+Cp0H4HcmtU1piVyoTJ5EmsUFeESKT+Q+HzKlczDWZI28Yv/R/Coc1prPCNMBJYRrDDPYBnBPN0W74Tk2PhwEAAP79eV/RPjivPaEijeN5pM0FIPqZCESJswrIrobWwvpbSxETO5Z4MTcITz9c4dDQsXO2smojj9KCFBGsHb3Z0otp4JynpsH5AEjKt70bbC+HyYpUbEv+jy7f9GxLQM8J4NPqyEF37z/23Ab1ndSdFB/JqNlGP3e+a3V9ym3/vuXBuEa4XC5i3r3InAeHodiykX1eU9IKOdtVhDiEmiGSs5u3+2X6KRxteJUnB+5ckjOT83cSnsLXT61WVklZ5a4YcouWfLliTuvD5bgM3GYPTNtbY5BfXPC1kfLivC8cJgiIv4kf3sGQcTjM2nsd2lYjm+4dns7GtfwVfLTWlZkKAeTsDpai8kNMPEB4LQScPuBxHeJSYT11paDWMsCbuia0PSrLqg3+5XPs/T/N+D1kNIJRpXkWvmimHrPgRXJU/GYupyTqQi0CY2T0Hyl4bIcMgEJodJ5FNhoggd8o6aNpbHinl4sEo3nZNlwS4GNpOwXyJgKrWCH9emLQg0YayIMBdznbnqMakO5F88GvuJALiJTtty/7j7Qyz1flPWsOTH6+e9jg9n/7BJZkIsrQ1ROLeoChkHJrUFhrk3x6rBoJZwhJuIwMbgKNx/4SuAa00i0wQmc0q6hS0RTC8ax1BC/ziaNA/rhqFob1GXZag/BBu0p/IO4pTKAjI6tHnenideS7pXahgZwwj353pyKTtB9rAmSWOXVIoklP5sTnCwkSWqrYEv2HfQGOg5VxX0zdCQJc4HjMYUao1f363aXzlNWsAGsGBXpQt3h+w04gLAwXm79g/7Jn9j61f0E73fV/rjO7sSL/YwFU335Wb5EKQHtELntPjoWpptYCNGt9z96IVJQf2Rdc6XJsMPApP4f4RhfwYUxzRpj9ZoS4nQSOOXfFjcGf62eRn70SCpkO5VrusBIm4m+p5yit59K4D1Ve6sgMTcnOFGH2J39Xw4yxBN7LUtjOgAtPf4AmCOYmmG3poBFpS0Cxt0aakWLZl+kCR1mbUM0GUngYfMesu/MAQvIpMZnsAUqHIYyuWCXz+qESHpssqvVZ2pkwRWpe830v8saRfPLkhpLoxDiTyy0SIfsuvzFMKfBtfc6q0kDcQ4XajAFuBUAdAS3z7e35oGpuLmC5Yo40uW8GutijmhheYga6rXtC90fMEtyZo3pWPVccd1uZjfmLgZU08LhgomIrvBH2OjlZMJUiW3DA0W2bL6jyM/1+vAxBVCZawQNMb1+XjKd8K/MIbLHrFfob4nu5FKz59f2FLliI7qzrDVTD1iEH3Cdb7v0pGp03BE87uAo8iNqNB3Bz0oxN4RH26Cbl221mNXyq0e+nBEfwH7HmOZMmT9d+p01oiaZwPrsj+RocbT0+dRjBQnVEYY6P6BROrGKiBz9XyAXpysjoMbgcUL1ARPCFWBzEh0EvtMwKZMs4uh2hPyrOM6ruJsyKtOKGnKL5CWuQ3zoYg7sl5qbL9UAk2e7h2z/sQBngjk1luPSkulRHQKZepHDZS+cJ+Kp5eV9pq5uf0EZLIDyEELIhbzikZMo1OFTxDAFkBRfWrpTM6IuApr3wpBucR0ZMfkWKAvoVPYGcedMOypvo6NQYmy80HjVEZPzdjVodh195+fMqrThWyn3QuwtOxt3ekiRWK19IeQ/SRUgRInszMYKS38yKlTuyknb4tIf7IizSU788oyJFYHU+XoAqNWmpsWUrvndwoNnZvRGaXYGDsB2lB5fEQr/YfU9Nuww13oc3WXsnBjB9xP7f9W6TSU029XBWNOWMYJmGurCmvU/U3kSOFssgkcHPSkbVOJ1y6tP+tLQWui7r4nDEs0k0utowAO9n6fdYx5uFFK0MeRq0QCWbQTDxfPv/gxLLxQmI+JOqHHAAAEnWSU+ri4lEAAAA",
+    "releaseTag": "v0.14.1",
+    "version": "0.14.1",
+    "versionName": "0.14.1",
+    "versionCode": "113",
+    "releaseUrl": "https://github.com/aislingheart/komorebi/releases/tag/v0.14.1",
+    "publishedAt": "2026-12-09T21:12:50Z",
     "apk": {
       "name": "app-arm64-v8a-release.apk",
-      "id": 787604286,
-      "download": "https://github.com/aislingheart/komorebi/releases/download/v0.12.7/app-arm64-v8a-release.apk",
-      "size": 12864978,
-      "sha256": "53e34befde78480c2588620c6e742657685e8f1151d7a0951b0ffe0595286966",
-      "downloadCount": 40,
+      "id": 857278781,
+      "download": "https://github.com/aislingheart/komorebi/releases/download/v0.14.1/app-arm64-v8a-release.apk",
+      "size": 19691719,
+      "sha256": "426a46e78a47af4d403857f9e5a164710243c7227d286bd1201088e9f5dcf163",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "f392f3bc808cde0f930d22c80361bc93075e0c79aff06dab7321a88c45877c9d"
+      ],
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
@@ -3009,6 +3039,9 @@
         },
         {
           "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
         },
         {
           "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
@@ -3129,6 +3162,15 @@
           "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
         },
         {
+          "name": "com.beeper.android.permission.READ_PERMISSION"
+        },
+        {
+          "name": "com.beeper.android.permission.SEND_PERMISSION"
+        },
+        {
+          "name": "com.termux.permission.RUN_COMMAND"
+        },
+        {
           "name": "eu.darken.porter.permission.API"
         },
         {
@@ -3136,21 +3178,28 @@
         },
         {
           "name": "moe.shizuku.privileged.api.permission.BIND_SHIZUKU_SERVICE"
+        },
+        {
+          "name": "net.dinglisch.android.tasker.PERMISSION_RUN_TASKS"
         }
       ],
       "minSdkVersion": 26,
-      "targetSdkVersion": 37
+      "targetSdkVersion": 37,
+      "downloadCount": 10
     },
     "variants": [
       {
         "name": "app-release.apk",
-        "id": 787604277,
-        "download": "https://github.com/aislingheart/komorebi/releases/download/v0.12.7/app-release.apk",
-        "size": 14149247,
-        "sha256": "429e9253504b1a79f4878ed1289cb5da62041c44ad84151e677304e2643b333c",
-        "versionCode": "109",
-        "versionName": "0.12.7",
-        "downloadCount": 19,
+        "id": 857278780,
+        "download": "https://github.com/aislingheart/komorebi/releases/download/v0.14.1/app-release.apk",
+        "size": 34242096,
+        "sha256": "48ca7427e448e0934c9a82edbadd7525ffd2c7281758e99ca708233f365b594c",
+        "versionCode": "113",
+        "versionName": "0.14.1",
+        "signatureStatus": "verified",
+        "signerSha256Set": [
+          "f392f3bc808cde0f930d22c80361bc93075e0c79aff06dab7321a88c45877c9d"
+        ],
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
@@ -3187,6 +3236,9 @@
           },
           {
             "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
           },
           {
             "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
@@ -3307,6 +3359,15 @@
             "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
           },
           {
+            "name": "com.beeper.android.permission.READ_PERMISSION"
+          },
+          {
+            "name": "com.beeper.android.permission.SEND_PERMISSION"
+          },
+          {
+            "name": "com.termux.permission.RUN_COMMAND"
+          },
+          {
             "name": "eu.darken.porter.permission.API"
           },
           {
@@ -3314,38 +3375,17 @@
           },
           {
             "name": "moe.shizuku.privileged.api.permission.BIND_SHIZUKU_SERVICE"
+          },
+          {
+            "name": "net.dinglisch.android.tasker.PERMISSION_RUN_TASKS"
           }
         ],
         "minSdkVersion": 26,
-        "targetSdkVersion": 37
+        "targetSdkVersion": 37,
+        "downloadCount": 6
       }
     ],
     "publisherMetadataMatched": true,
-    "publisherDetails": {
-      "default": {
-        "app_website": "https://github.com/aislingheart/komorebi"
-      }
-    },
-    "screenshots": [
-      "https://raw.githubusercontent.com/aislingheart/komorebi/bac886bf1fd84501be02ad58452a1df0f26c86e7/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpeg",
-      "https://raw.githubusercontent.com/aislingheart/komorebi/bac886bf1fd84501be02ad58452a1df0f26c86e7/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpeg",
-      "https://raw.githubusercontent.com/aislingheart/komorebi/bac886bf1fd84501be02ad58452a1df0f26c86e7/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpeg",
-      "https://raw.githubusercontent.com/aislingheart/komorebi/bac886bf1fd84501be02ad58452a1df0f26c86e7/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpeg",
-      "https://raw.githubusercontent.com/aislingheart/komorebi/bac886bf1fd84501be02ad58452a1df0f26c86e7/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpeg"
-    ],
-    "developerProfile": {
-      "name": "aislingheart",
-      "account_url": "https://github.com/aislingheart",
-      "website": "https://github.com/aislingheart/komorebi",
-      "socials": {
-        "github": "https://github.com/aislingheart"
-      }
-    },
-    "fastlaneDescriptions": {
-      "en-us": {
-        "longDescription": "Komorebi is an open-source Android command palette, Raycast-compatible extension runner, and system customization toolkit."
-      }
-    },
     "githubStars": 7
   },
   {
@@ -3988,7 +4028,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 6
+      "downloadCount": 13
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -5490,7 +5530,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 271
+    "githubStars": 273
   },
   {
     "name": "CleanBar",
@@ -5685,7 +5725,7 @@
       "download": "https://github.com/hlp02140/CleanLite/releases/download/v2.4.0/CleanLite-v2.4.0-release.apk",
       "size": 1653607,
       "sha256": "8b8326d1c501904dbc3ddbc4fb6ff7347b92402a831ce367122fe86acde698a1",
-      "downloadCount": 13,
+      "downloadCount": 14,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -6476,7 +6516,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 518
+      "downloadCount": 522
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -7363,7 +7403,7 @@
       "download": "https://github.com/jkBegginer/DualSenseDeadzone/releases/download/v0.1.0/DualSenseDeadzone-v0.1.0.apk",
       "size": 6459966,
       "sha256": "d1ea363b09f23ed4af2b45b1afb382d8f7ac47110290b0d104fc5bebd1fc9fc9",
-      "downloadCount": 60,
+      "downloadCount": 68,
       "manifestPermissions": [
         {
           "name": "com.dualsensedeadzone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -8870,7 +8910,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 35,
-      "downloadCount": 3
+      "downloadCount": 4
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -8960,7 +9000,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 9
+      "downloadCount": 10
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -9811,7 +9851,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 327
+    "githubStars": 329
   },
   {
     "name": "DarQ",
@@ -10108,7 +10148,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 1925
+    "githubStars": 1927
   },
   {
     "name": "AdaptiveHz",
@@ -10733,7 +10773,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 3
+      "downloadCount": 4
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -11516,7 +11556,7 @@
     "variants": [],
     "publisherMetadataMatched": false,
     "embeddedIcon": "data:image/webp;base64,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",
-    "githubStars": 23
+    "githubStars": 24
   },
   {
     "name": "clash-Trackers",
@@ -11798,7 +11838,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 274
+    "githubStars": 277
   },
   {
     "name": "Kishi Controller Bridge",
@@ -11850,7 +11890,7 @@
       "download": "https://github.com/MohamedBechirMejri/kishi-controller-bridge/releases/download/v0.1.0/kishi-controller-bridge.apk",
       "size": 107479,
       "sha256": "ec7f96e058ef85de8ffa6065faed3ff34dc09a6b2b20de5c0444007f457bee9c",
-      "downloadCount": 246,
+      "downloadCount": 264,
       "manifestPermissions": [
         {
           "name": "moe.shizuku.manager.permission.API_V23"
@@ -12005,14 +12045,15 @@
     "name": "DuoPress",
     "shortDescription": "DuoPress переназначает жест, которым **vivo** и **iQOO** с **OriginOS** открывают Vivo Wallet. Вместо кошелька можно запускать **Mir Pay**, **СБПэй**, другое приложение или быстрое",
     "longDescription": "DuoPress переназначает жест, которым **vivo** и **iQOO** с **OriginOS** открывают Vivo Wallet. Вместо кошелька можно запускать **Mir Pay**, **СБПэй**, другое приложение или быстрое действие. Для обычных действий не нужны root, Shizuku или удаление системного кошелька.\n\nИнтерфейс debug-сборки на Android-эмуляторе, не проверка жеста на OriginOS. Нажмите на изображение, чтобы увеличить его.\n\nИнтерфейс на Material 3 следует светлой или тёмной теме системы, поддерживает динамические цвета на Android 12+ и доступен на русском и английском.\n\n1. Установите APK DuoPress из релиза или соберите его по инструкции ниже. На телефоне включите **«Дважды нажмите кнопку питания»** в **Настройки → Другие сети и подключения → NFC** или в Vivo Wallet. Названия пунктов могут отличаться в зависимости от версии OriginOS.\n\n2. В **DuoPress → Действия → Двойное нажатие** выберите, что запускать. В соседних карточках можно настроить экран блокировки и состав меню.\n\n3. Дважды нажмите кнопку питания. Если OriginOS покажет выбор приложений, выберите **DuoPress → Всегда**. Если открывается другой обработчик, сначала сбросьте его назначение по умолчанию в системных настройках. Кнопка **«Настроить кнопку»**, если доступна, отправляет интент для указанного рядом маршрута.\n\n4. Проверьте жест на телефоне. **«Диагностика»** показывает, как Android разрешает оба интента. По этому статусу нельзя определить, какой из них отправит прошивка. Очистите журнал перед проверкой и дважды нажмите кнопку питания. Если DuoPress получил интент, в журнале появится новая запись с его именем.\n\nДля настройки кнопки в шторке откройте **DuoPress → Действия → AI Next Up** и выберите приложение, ярлык, меню действий или историю уведомлений. Выбор действия включает обработчик DuoPress; плитка **AI Next Up** выключает его и возвращает штатное поведение. На новой установке по умолчанию используется **AI Next Up**. Если у вас уже был включён обработчик истории, после обновления сохранится история уведомлений. Нажмите кнопку в шторке и, если Android покажет выбор приложения, выберите **DuoPress**.\n\nОдин Android-модуль `:app`, код на Kotlin. Настройка и выполнение жеста — два отдельных потока:\n\nНужны **JDK 17+**, **Android SDK 36** и указанный путь к SDK: переменная `ANDROID_HOME` или `sdk.dir` в `local.properties`. Gradle уже подключён через Wrapper.\n\nbash gradlew :app:assembleDebug\n\nbash gradlew :app:assembleRelease",
-    "changelog": "",
+    "changelog": "- Автоматическая настройка системного ассистента Google через Shizuku при запуске Circle to Search (проверка и запись настроек ассистента, повторные попытки и подробный статус в «Диагностике»).\n- Исправление рассинхронизации кэша фонарика после заморозки приложения системой (2.5.9).",
     "icon": null,
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
       "name": "README",
       "shortDescription": "README",
-      "longDescription": "README"
+      "longDescription": "README",
+      "changelog": "GitHub Release"
     },
     "package": "com.krayapp.duopress",
     "repository": "januarydayfin/OriginOs-DuoPress",
@@ -12036,23 +12077,22 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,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",
-    "releaseTag": "v2.5.8",
-    "version": "2.5.8",
-    "versionName": "2.5.8",
-    "versionCode": "258",
-    "releaseUrl": "https://github.com/januarydayfin/OriginOs-DuoPress/releases/tag/v2.5.8",
-    "publishedAt": "2026-12-05T15:38:24Z",
+    "releaseTag": "v2.5.10",
+    "version": "2.5.10",
+    "versionName": "2.5.10",
+    "versionCode": "260",
+    "releaseUrl": "https://github.com/januarydayfin/OriginOs-DuoPress/releases/tag/v2.5.10",
+    "publishedAt": "2026-12-12T06:26:16Z",
     "apk": {
       "name": "app-release.apk",
-      "id": 837210263,
-      "download": "https://github.com/januarydayfin/OriginOs-DuoPress/releases/download/v2.5.8/app-release.apk",
-      "size": 2494981,
-      "sha256": "69918e0cb9ef4dd1178153a48a71c08bcf263a0e35ddce140ae02e7671e11998",
+      "id": 868908442,
+      "download": "https://github.com/januarydayfin/OriginOs-DuoPress/releases/download/v2.5.10/app-release.apk",
+      "size": 2499077,
+      "sha256": "4d33237df6daba716b5060a625a9c185976b914b318093825b9ec351b0054329",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "8716a9e1f5e447d3fcd489316653aa5d7e426a90b69ac58c00b8d7119b4926e6"
       ],
-      "downloadCount": 10,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -12074,7 +12114,8 @@
         }
       ],
       "minSdkVersion": 25,
-      "targetSdkVersion": 37
+      "targetSdkVersion": 37,
+      "downloadCount": 2
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -12228,7 +12269,56 @@
       "signerSha256Set": [
         "e820d514011b16ff391f1637fe0bad53b8d46e12330f4d15aa51fc674f2ccef9"
       ],
-      "downloadCount": 4
+      "downloadCount": 4,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_FINE_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.ACCESS_WIFI_STATE"
+        },
+        {
+          "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "com.lanvault.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 26,
+      "targetSdkVersion": 35
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -14115,7 +14205,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 18
+      "downloadCount": 32
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -14285,7 +14375,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 86
+      "downloadCount": 106
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -14342,7 +14432,7 @@
       "download": "https://github.com/hoanfnho7/GameUpscaler/releases/download/v1.1.2/GameUpscaler-v1.1.2.apk",
       "size": 2006314,
       "sha256": "fd47b8a75de308249f61d52baac5dc910019b46fea8f81d5ee3bc0a7d47fadd2",
-      "downloadCount": 99,
+      "downloadCount": 142,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -14854,7 +14944,26 @@
       "signerSha256Set": [
         "e55e3c8562931d0b73846d9b34bbba48be4544c64c50ed37498192fc0c12f107"
       ],
-      "downloadCount": 2
+      "downloadCount": 2,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "com.novaisland.pro.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 28,
+      "targetSdkVersion": 34
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -15256,7 +15365,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 3
+      "downloadCount": 4
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -15311,7 +15420,7 @@
       "download": "https://github.com/huoxingrNaNa/XModeEnabler/releases/download/v1.6.11/XModeEnabler-v1.6.11-release.apk",
       "size": 59584,
       "sha256": "bebdac131053d749085466f83298b0a8b67f4c193881ce0738c4a44d51aa9b34",
-      "downloadCount": 73,
+      "downloadCount": 132,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -15500,7 +15609,7 @@
       "download": "https://github.com/jehan593/ownapps/releases/download/v1.0.9/app-release.apk",
       "size": 1635253,
       "sha256": "47c725b12c67933e432d006acd31b75a7e7f0920e9e23f7351cdee19f8ef4f58",
-      "downloadCount": 28,
+      "downloadCount": 32,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -15536,7 +15645,7 @@
         "sha256": "47c725b12c67933e432d006acd31b75a7e7f0920e9e23f7351cdee19f8ef4f58",
         "versionCode": "109",
         "versionName": "1.0.9",
-        "downloadCount": 9,
+        "downloadCount": 10,
         "manifestPermissions": [
           {
             "name": "android.permission.FOREGROUND_SERVICE"
@@ -16351,7 +16460,7 @@
     "variants": [],
     "publisherMetadataMatched": false,
     "embeddedIcon": "data:image/webp;base64,UklGRlQCAABXRUJQVlA4IEgCAABQEQCdASqAAIAAPj0ejEQiIaGVS8wAIAPEtIBrWFZikU5d2A61/lFvnpI2QJ815vHNt+Sf4v2Bf4z1APRA/QAhJ9t3d2E47/WjOUpVSMelmbsOuElFQ2aGtU0y8e1ZZUAr0IQP94H6FucsmRJA//42o+kKpGUi6qE8iOKvepj9Iad4O6V9851ZWvcYpTF3KqqqqEAA/v0JwYhkR3J+iMAN3jkM8TUGmp3H2KGIXv6uH//TFftP9X61FdD/gtdV+2vlX8Xh73U6Gta31HW+84/jtr738lXIun8u7tCpZStuo+jgPG/VOqu/robYdkmxwc9JgCauXVT/8Yv8HhfWq8vKAvflFfCncXl1tPiV5wVCncXl1tPiviIuqjWTxHztIOfQ7Nws7t/Z9n/LlZkuWTsAY7O7i1ORMJQL7f5BZT/LWnwqscvx/5Wf3/cO5ibANnz89SJqGrpFUa2zi797QTp6hix9PxfJoUJXTPm+CxkQaZ3SNXUmEVzo0AxWd1xgrrmGY2fh5CXQfCmxtoUlA9HeHPXwViE/CCSpHBSdp9fzlyWS3LDGLoWsVKkCJjhBR2vaiudHiznqRNO0mYgGyyC4xPeGn2eaTMUcssl9YFrkCi2YZhwfqj6UpxvDH61IfUWQ4Q2Urw/n/23vJ6xk9GVw8HX6t770NqrPZQdkrfulG+tXvGGohyT088oJBeW2PzNhceEU6YVta+0Gkyj2vu9qTDugwHimlfBir/Rl4aKpVuP7nvLcSA6wvm/jPxVuEE4ExVMQAAAAAA==",
-    "githubStars": 161
+    "githubStars": 162
   },
   {
     "name": "CVE-2026-98260 (Samsung Galaxy A55 LPE)",
@@ -16819,7 +16928,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": true,
-    "githubStars": 4205
+    "githubStars": 4206
   },
   {
     "name": "SetEditPlus",
@@ -18370,7 +18479,7 @@
       "download": "https://github.com/jehan593/tooler/releases/download/v1.0.9/app-release.apk",
       "size": 2439155,
       "sha256": "0ac5944b0b6e1f472bd4abd43e6f72a28dc00da2556661565d683a235e2b4dd9",
-      "downloadCount": 105,
+      "downloadCount": 157,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NOTIFICATION_POLICY"
@@ -18415,7 +18524,7 @@
         "sha256": "0ac5944b0b6e1f472bd4abd43e6f72a28dc00da2556661565d683a235e2b4dd9",
         "versionCode": "9",
         "versionName": "1.0.9",
-        "downloadCount": 28,
+        "downloadCount": 36,
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NOTIFICATION_POLICY"
@@ -19905,7 +20014,7 @@
       }
     ],
     "publisherMetadataMatched": false,
-    "githubStars": 35
+    "githubStars": 36
   },
   {
     "name": "HyperOS Fixes",
@@ -20095,7 +20204,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 2603
+    "githubStars": 2660
   },
   {
     "name": "Quick Settings Actions",
@@ -21223,7 +21332,7 @@
     "shortDescription": "Package manager, APK tools, storage cleanup, and optional Shizuku helpers",
     "longDescription": "Kiln (package id dev.involvex.kiln) unifies F-Droid and forge release sources, APK tools, storage cleanup, and backup in one Apache-2.0 Android app. It is not related to the macOS “Kiln” Android emulator.\n\n• List and export installed apps (.apk / .apks / .xapk)\n• Discover F-Droid catalogs plus GitHub, GitLab, and Codeberg releases; sync repos; auto-match installed apps\n• Install updates with the system installer, or silently with Shizuku when you set that up (signature mismatches are never auto-installed)\n• APK inspect, split install, merge, and resign tools\n• Storage analyzer with trash and a treemap of large consumers\n• Backup / restore (.kilnbackup.zip): SAF folder or HTTPS WebDAV; optional AES-GCM; optional Shizuku Android/data+obb; optional Magisk /data/data\n• Device diagnostics (battery, network usage, CPU top, cpuinfo, thermals) when Shizuku is ready\n• Home widgets for update checks, cache trim, and process info\n• Phone and tablet/foldable layouts (NavigationRail / list-detail)\n• Optional debloat with snapshots (catalog ratings only from license-cleared sources; unknown packages need expert mode)\n• Optional Termux RUN_COMMAND hooks (off by default)\n• No analytics or telemetry — installed-app lists stay on your device\n\nPrivileged actions use Shizuku or Magisk root when you opt in. Basic features work without them. Auto-install of updates is off until you turn it on.",
     "changelog": "Kiln **0.2.18** — upload-keystore signed APK (`kiln-0.2.18.apk`).\n\nSee [CHANGELOG.md](https://github.com/involvex/kiln/blob/main/CHANGELOG.md) for details.\nPrivacy: [docs/PRIVACY.md](https://github.com/involvex/kiln/blob/main/docs/PRIVACY.md).\nDocs site: https://involvex.github.io/kiln/\nSigning: [docs/RELEASE.md](https://github.com/involvex/kiln/blob/main/docs/RELEASE.md).\n\n\n## What's Changed\n* fix: prefer device ABI then universal for GitHub APKs by @involvex in https://github.com/involvex/kiln/pull/132\n* chore(deps): Bump the gradle-production group with 12 updates by @dependabot[bot] in https://github.com/involvex/kiln/pull/133\n\n\n**Full Changelog**: https://github.com/involvex/kiln/compare/v0.2.17...v0.2.18",
-    "icon": "https://raw.githubusercontent.com/involvex/kiln/82eff92118651f161eff2ed8a9841aebac671e82/fastlane/metadata/android/en-US/images/icon.png",
+    "icon": "https://raw.githubusercontent.com/involvex/kiln/f8eaaa42d2303641a6d7b255a6d8e711b5ebbe81/fastlane/metadata/android/en-US/images/icon.png",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -21346,7 +21455,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 11
+      "downloadCount": 18
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -22930,7 +23039,7 @@
       "download": "https://github.com/Mirochill/Phone-MCP/releases/download/v0.19.0/Phone-MCP-0.19.0.apk",
       "size": 3651555,
       "sha256": "5be0cec79eab589aa1f9d2545659c860f37427505b0c57d532637c84b66cf06f",
-      "downloadCount": 204,
+      "downloadCount": 229,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -25149,7 +25258,7 @@
       ],
       "minSdkVersion": 34,
       "targetSdkVersion": 37,
-      "downloadCount": 155
+      "downloadCount": 171
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -25310,7 +25419,7 @@
       "download": "https://github.com/jackwener/DSH-Android/releases/download/v0.3.11/DSH-Android-v0.3.11-arm64.apk",
       "size": 101079945,
       "sha256": "3b0e0b085ecba828899734c3562da7435e4966c98603fc5cf26e633991d376e5",
-      "downloadCount": 23118
+      "downloadCount": 24782
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -25319,17 +25428,23 @@
   },
   {
     "name": "Call Recorder",
-    "shortDescription": "An Android app that records phone calls automatically, without root. Recordings are saved to",
-    "longDescription": "An Android app that records phone calls automatically, without root. Recordings are saved to\n\nprivate storage by default. The app has **no internet permission**, and nothing can leave the\n\nphone unless you share it yourself. The exception is a recordings folder you choose in Settings:\n\nit may be on removable storage or synced by a cloud provider.\n\ncall audio itself, so both sides are equally clear, also on a headset\n\nShizuku client library, used for high quality recording and idle unless you turn that on\n\nThis is a personal project that I maintain in my spare time. It was developed and tested on a\n\nPixel 10 Pro. It relies on behaviour of the Android audio policy that is in AOSP but\n\nthat device makers can change, so it may not work on every phone. Reports from other devices,\n\nworking or not, are very welcome: see [Contributing](#contributing).\n\nHigh quality recording is new and experimental. It works on the Pixel 10 Pro (Android 17) it\n\nwas developed on, but it depends on what the phone's audio hardware exposes to the adb shell",
-    "changelog": "Adds a way to choose, per app, which **internet calls** are recorded. Phone calls are not affected, and nothing changes until you turn an app off.\n\n## Highlights\n\n- **Choose apps for internet calls.** Under **Settings → Internet calls → Choose apps** you can turn recording off for single calling apps, for example to record WhatsApp calls but not work meetings. The list shows the known calling apps that are installed, and any other app after its first internet call.\n- **Everything is recorded unless you turn it off.** A call from an app that is not in the list, or a call whose app the recorder cannot tell, is recorded as before.\n- **The choice holds for the whole call.** An app that is turned off stays off when you switch to another app during the call, and also when a phone call interrupts the internet call and it then resumes.\n\nThanks to @o29mxuhta, who contributed this feature (#3, #5).\n\n## Good to know\n\n- **The accessibility service now receives one more kind of event.** Android does not tell an app which app owns an internet call, so the recorder takes the app that is in the foreground when the call starts. For that, the accessibility service now receives window-state events, which carry the package name of the foreground app and nothing else. It still cannot read screen content, and the app still has **no internet permission**. The [Privacy section of the README](https://github.com/joroizin/call-recorder#privacy) lists exactly what the service gets.\n- **The app of a call is a best guess.** A call answered from a notification while another app is in front can be credited to that other app. If you rely on an app being off, check the first calls.\n- After a phone call interrupts an internet call, a new internet call within two minutes counts as the interrupted one, also when it comes from a different app.\n- The diagnostic log now names the app of each internet call. It stays on the phone unless you share it.\n- The choice of what to record is covered by automated tests, but it is new and has been tried on very few phones and calling apps. [Device reports](https://github.com/joroizin/call-recorder/issues/new?template=device_report.yml) are very welcome.\n\nThe full list of changes is in the [changelog](https://github.com/joroizin/call-recorder/blob/main/CHANGELOG.md).\n\n## Install\n\nInstalling with adb is the most reliable route: `adb install -r CallRecorder-1.3.apk`. It updates an earlier version in place and keeps your recordings and settings. Installing by opening the APK on the phone also works, unless Google Play Protect blocks it in your country. See the [README](https://github.com/joroizin/call-recorder#install) for both.\n\n> [!IMPORTANT]\n> Call recording is regulated and the rules differ by country and state. The app does not notify the other party. Complying with the law is your responsibility.\n\n> [!WARNING]\n> This project was vibe-coded: the code was written by an AI coding assistant and has not been reviewed by a human. That matters most for high quality recording, the one part that runs with more rights than an ordinary app.\n\n## Verify the download\n\n```\nSHA-256 (CallRecorder-1.3.apk): 5a3419d931f3f06011d3d1552871888868853007da2ee5be82fa850b3ba1abc0\nSigning certificate SHA-256:    c96ea60ff95c840895e416598b37290a28d0f8553f554916fb1bd95371e115bd\n```",
+    "shortDescription": "Records phone calls automatically without root, with no internet permission",
+    "longDescription": "Call Recorder records phone calls automatically, with no root and no extra app. It starts when a call connects and stops when it ends.\n\n<b>Features</b>\n<ul>\n<li>No root needed; Android 12 or later</li>\n<li>Labels each recording with the number, contact name and call direction</li>\n<li>Built-in player, search, share and \"save a copy\"</li>\n<li>Optional recording of internet calls (WhatsApp, Signal, Telegram and similar), with a per-app choice</li>\n<li>Automatic volume levelling so the quieter side of the call is audible</li>\n<li>Optional high quality recording through the free Shizuku app: both sides recorded from the call audio itself, also on a headset</li>\n<li>Old recordings deleted automatically after 90 days (configurable)</li>\n</ul>\n\n<b>Privacy</b>\n<ul>\n<li>No internet permission: the app cannot send anything anywhere</li>\n<li>Recordings stay in private storage unless you choose a folder</li>\n<li>No ads, no analytics</li>\n</ul>\n\n<b>How it works</b>\nSince Android 10, ordinary apps cannot capture audio during a call. Android makes one exception for an enabled accessibility service, and Call Recorder uses its accessibility service only for that. The service cannot read screen content and performs no actions; it only sees which app is in the foreground, so you can choose which apps' internet calls are recorded.\n\nIn standard quality the app records the microphone, so the other person is quieter than you, and barely audible on a headset. High quality recording with Shizuku removes that limit.\n\n<b>Please note</b>\nRecording calls is regulated, and many places require the consent of everyone on the call. The app does not play a notice or ask for consent on your behalf. You are responsible for following the law where you and the other party are.",
+    "changelog": "* New look: the app has its own design in light and dark, instead of taking its colours from the wallpaper. Recordings are grouped by day, with each call's length at the end of its row.\n* Slimmer player, and settings grouped into cards.\n* The \"Recording call\" banner comes into view when a call starts while the list is open.\n* How calls are recorded has not changed. Still no internet permission.",
     "icon": null,
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
-      "name": "README",
-      "shortDescription": "README",
-      "longDescription": "README",
-      "changelog": "GitHub Release"
+      "name": "Fastlane",
+      "shortDescription": "Fastlane",
+      "longDescription": "Fastlane",
+      "changelog": "Fastlane"
+    },
+    "fastlaneDescriptions": {
+      "en-us": {
+        "shortDescription": "Records phone calls automatically without root, with no internet permission",
+        "longDescription": "Call Recorder records phone calls automatically, with no root and no extra app. It starts when a call connects and stops when it ends.\n\n<b>Features</b>\n<ul>\n<li>No root needed; Android 12 or later</li>\n<li>Labels each recording with the number, contact name and call direction</li>\n<li>Built-in player, search, share and \"save a copy\"</li>\n<li>Optional recording of internet calls (WhatsApp, Signal, Telegram and similar), with a per-app choice</li>\n<li>Automatic volume levelling so the quieter side of the call is audible</li>\n<li>Optional high quality recording through the free Shizuku app: both sides recorded from the call audio itself, also on a headset</li>\n<li>Old recordings deleted automatically after 90 days (configurable)</li>\n</ul>\n\n<b>Privacy</b>\n<ul>\n<li>No internet permission: the app cannot send anything anywhere</li>\n<li>Recordings stay in private storage unless you choose a folder</li>\n<li>No ads, no analytics</li>\n</ul>\n\n<b>How it works</b>\nSince Android 10, ordinary apps cannot capture audio during a call. Android makes one exception for an enabled accessibility service, and Call Recorder uses its accessibility service only for that. The service cannot read screen content and performs no actions; it only sees which app is in the foreground, so you can choose which apps' internet calls are recorded.\n\nIn standard quality the app records the microphone, so the other person is quieter than you, and barely audible on a headset. High quality recording with Shizuku removes that limit.\n\n<b>Please note</b>\nRecording calls is regulated, and many places require the consent of everyone on the call. The app does not play a notice or ask for consent on your behalf. You are responsible for following the law where you and the other party are."
+      }
     },
     "package": "io.github.joroizin.callrecorder",
     "repository": "joroizin/call-recorder",
@@ -25354,18 +25469,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRowEAABXRUJQVlA4IIAEAACwGgCdASqAAIAAPj0cjUQiIaGUjAScIAPEsoBrUsnfB/Zvxu/JXfS8ciezsBnI+Jf0rPMB+vX90/s3vAdIB+xXWteg75a37HfCf+z37Ie0dqvXjfr4/xFdLnBX8t3QjG1qCmSf+Hys/Rvotf8zsAfsr7I/6UFcyf3EjbZHAr6Y2Yd4rp+9hfDktjdVdbzk6mzhxCRYN8OmQy0u8PH2VHgKSYZYHINb/1bnOOes8BPRzfSZ5R056n5u8I5TOZzIS0AaatEgLuFOlcm2GYphdRp3nUD2J5yUzE2TEjo5+AAA/vwp0eyIA5cDL3gtLhO/AAB17Gk+wjty9c2vl3F/keJinIuxSXMrpZ7ZNUB3YeTzqCXplLYP8TxFPN2hQrAgr9TgqEO+XMtHhfI6S0N+Kh+03XkJbbm8FyfM7GXHc/lhOhiAvsq63+RX5BUtRbOeC+6vlZvL1eI/2Cip+9/v9OevS899/f2iKrT+Vwr6cC6gZFponZpYHYaG/O54Vl2Uk7tOnCEBUd8P2Ts1CwVVPTcR3KZrCQdzoBKkfV1s6Amfhofd/dX5X0R81RhQE3jZ0pKz4JKzE3/e40T+iomR4zFX2Xyyn1/VFjSOzQk7mflGqUgHeUPGtS4zPDM6r/H8irVuF06V+D3bjSNLcRTgz1XMsxTkcoqpyKqVkBM108rHvHD+G/0Ij3yN5p+48XF7P25CPOO/hlVPVjIXU3z+4Uv+Tb7xT3zgFE/acm3loAcxdpzrlfl+VYxN/3Zlw0141YN+5f/lYxsvTchcV8/wPy3/YOcwCYrf8RabN8m8MR0S2chZv/A//tFuXwNzesDvN+L5KokuwZc+oqx0wV0tYvQPPh/QdNVxZRmMckv/8WbLvZ+5CW/yK9E/R8kYlZ321nrSxCZ4dwtgfBxN7pL1g0c17nH/5yGXb8ZCd2WZX58QovF/74z721EkhQwRJ9H8SiggHzImJcRthD5q1bxiCHNZDfAuCvmyyaApGK+AppkqCq9sfvX6LPIH1pSz9n+aTxw01y+ihWoK/G4CYrzWfxGssxgDIzQWv314RIrfd6ZcfRU3aUZx/vN7F+Dw/W9rj3nKLVdKYOdHUqa8akBWZMH4YPwJol3aADUVJCcNYVe8ikOB85WriPPp3NchoYsGUuvC7Iahy50yIWE9DmetKgIIhL9nT+2BO9v+XGk/+33s1J9KwO5XQ01Hf3amvu51F7coVXACnEKz6b9zaceH8TMuk7v/swV0DwFG5DjISLhEcWK/86Wibj2BpFnYWkGNHWK9C4/38uwCGGg+2ZwZH/RzpJTHsXVaAOdo/9zqkA6LDH+8EK5d2hNSZR/BYB+EPw3aNX8el5r1j4LrOAYSS0+fN8qq8JoPyh0lCbi28b5kUvZnInd3YmOVT+MyUwiAxH/ky1kLRzIobf7SJT+TSe1XxPGxqAlz/H1cYkj0AMHQ+kHBbnd6YrrN0Csk3dPeqxr//Cx7iu9WOyvAicsnkHvclYdbwmy7P/8Ncg+lOW0ciaEZrpexSZW7MFu/CwAAAAA=",
-    "releaseTag": "v1.3",
-    "version": "1.3",
-    "versionName": "1.3",
-    "versionCode": "4",
-    "releaseUrl": "https://github.com/joroizin/call-recorder/releases/tag/v1.3",
-    "publishedAt": "2026-12-08T07:01:03Z",
+    "releaseTag": "v1.5",
+    "version": "1.5",
+    "versionName": "1.5",
+    "versionCode": "6",
+    "releaseUrl": "https://github.com/joroizin/call-recorder/releases/tag/v1.5",
+    "publishedAt": "2026-12-12T12:53:57Z",
     "apk": {
-      "name": "CallRecorder-1.3.apk",
-      "id": 849203411,
-      "download": "https://github.com/joroizin/call-recorder/releases/download/v1.3/CallRecorder-1.3.apk",
-      "size": 2419281,
-      "sha256": "5a3419d931f3f06011d3d1552871888868853007da2ee5be82fa850b3ba1abc0",
+      "name": "CallRecorder-1.5.apk",
+      "id": 870107798,
+      "download": "https://github.com/joroizin/call-recorder/releases/download/v1.5/CallRecorder-1.5.apk",
+      "size": 2487615,
+      "sha256": "d7af54fb00cb69e6b6b07cdc75101093eb7a2b86dcccb9513e6f5283f26aa62a",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "c96ea60ff95c840895e416598b37290a28d0f8553f554916fb1bd95371e115bd"
@@ -25404,7 +25519,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 6
+      "downloadCount": 20
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -25661,7 +25776,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 309
+    "githubStars": 319
   },
   {
     "name": "EmuTran",
@@ -26202,7 +26317,23 @@
       "download": "https://github.com/realeo1704-a11y/VolumeMixerShizuku/releases/download/v0.3.1/VolumeMixerShizuku-0.3.1.apk",
       "size": 41248807,
       "sha256": "44dfa9a3e614e06305776096c7d2e7a8a809341910fbcef0139fc4ff67f0c913",
-      "downloadCount": 7
+      "downloadCount": 7,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+        },
+        {
+          "name": "android.permission.QUERY_ALL_PACKAGES"
+        },
+        {
+          "name": "io.github.realeo1704.volumemixershizuku.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 29,
+      "targetSdkVersion": 35
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -27108,7 +27239,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 359
+    "githubStars": 358
   },
   {
     "name": "Luwi",
@@ -28965,15 +29096,15 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 12
+    "githubStars": 21
   },
   {
     "name": "nearclip",
     "shortDescription": "Free for Mac, Windows, Android and iPhone — no account, no server, end-to-end encrypted.",
     "longDescription": "Free for Mac, Windows, Android and iPhone — no account, no server, end-to-end encrypted.\n\nhttps://github.com/user-attachments/assets/d8bc854c-e50d-4059-b01a-d28369d9fb0b\n\n39 seconds · turn the sound on · Watch on the website\n\nFiles you copy in Finder or File Explorer paste on your other computer, formatting comes along, and pins and saved\n\nsnippets follow you to every device. Card numbers, API keys and private keys are hidden and deleted everywhere after\n\n10 minutes, App lock guards your history, and Copy text reads the words in any image on the device itself. Drag and\n\ndrop works in every history, iPhone gets a widget, a Control Center control and Shortcuts actions, Android a home-screen\n\nwidget, and the apps speak Japanese, Chinese, Spanish and German too. See the [1.4 release notes](docs/releases/1.4.0.md).\n\nNearclip keeps one clipboard — and one searchable history — across your Mac, Windows PC, Android phone, iPhone and iPad.\n\nMac and iPhone already share a clipboard, and so do some Windows PCs and Android phones. Nearclip connects **every\n\ndevice with every device**, whoever made it.\n\nOn your Wi-Fi the devices find each other and talk directly. Turn on **Remote connection** and they reach each other",
     "changelog": "# Nearclip 1.4.1\n\n## 한국어\n\n- **Android: 수락을 기다리는 복사한 파일이 쌓이지 않아요.** 휴대폰은 컴퓨터에서 복사한 파일을 받기 전에 물어보는데, 받지 않은 묶음이 계속 쌓이다가 200개를 넘으면 그 뒤로 오는 파일을 모두 거절했어요. 이제 새로 복사한 묶음이 이전 대기 묶음을 대신하고, 보낸 컴퓨터에서도 함께 정리돼요.\n- **Android: 앱 잠금.** 공유 메뉴, 빠른 설정 타일, ‘클립보드 보내기’로 보내도 잠금 시간이 다시 시작되지 않아요. 화면 잠금을 없앤 뒤에도 앱 잠금을 끌 수 있어요.\n- **Windows: 앱 잠금을 끌 때도 Windows Hello를 확인해요.** 잠긴 상태에서 트레이의 설정으로 잠금을 풀 수 있던 문제를 막았어요.\n- **Windows: Mac에서 복사한 파일 이름.** `?`, `:`, `\"` 같은 문자가 든 이름도 Windows에서 쓸 수 있는 이름으로 바꿔 붙여넣어요. 한 파일이 실패해도 나머지는 그대로 붙여넣어요.\n\niPhone·iPad와 Mac 앱은 1.4.0 그대로예요. 이 릴리스의 IPA와 Mac zip은 1.4.0 빌드예요.\n\n## English\n\n- **Android: copied files waiting on the phone no longer pile up.** A phone asks before taking files copied on a computer. Batches nobody accepted used to pile up, and after 200 files every new file was declined. Now a newer copy replaces the older waiting one, and the sending computer closes it too.\n- **Android: App lock.** Sending from the share sheet, the Quick Settings tile or Send clipboard no longer restarts the lock timer, and App lock can be turned off after the screen lock was removed.\n- **Windows: turning App lock off asks for Windows Hello.** Settings in the tray could switch the lock off while history was locked.\n- **Windows: file names from a Mac.** Names with characters such as `?`, `:` or `\"` are made valid for Windows, and one file that cannot be written no longer stops the rest of the batch from pasting.\n\nThe iPhone, iPad and Mac apps stay at 1.4.0; the IPA and Mac zip in this release are the 1.4.0 builds.\n\n\n---\n\n**Mac zip** · Developer ID로 서명했지만 아직 공증 전이에요. 처음 열 때 macOS가 막으면 시스템 설정 › 개인정보 보호 및 보안에서 ‘그래도 열기’를 눌러주세요.\nThe Mac zip is signed with Developer ID but not notarized yet. If macOS blocks the first launch, choose Open Anyway in System Settings › Privacy & Security.",
-    "icon": "https://raw.githubusercontent.com/ivLis-Studio/nearclip/67a50fc418f02cc06e7e8c457444076ad6f75dae/apple/macOS/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
-    "banner": "https://raw.githubusercontent.com/ivLis-Studio/nearclip/67a50fc418f02cc06e7e8c457444076ad6f75dae/docs/readme/banner-en-dark.png",
+    "icon": "https://raw.githubusercontent.com/ivLis-Studio/nearclip/70069b51bec2f415685b22ee899455b9e744292f/apple/macOS/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
+    "banner": "https://raw.githubusercontent.com/ivLis-Studio/nearclip/70069b51bec2f415685b22ee899455b9e744292f/docs/readme/banner-en-dark.png",
     "declaredRequiresShizuku": null,
     "sources": {
       "shortDescription": "README",
@@ -29070,7 +29201,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 0
+      "downloadCount": 12
     },
     "variants": [],
     "publisherMetadataMatched": false,

@@ -2,7 +2,7 @@
   "snapshot": 1796923526231,
   "stats": {
     "status": "ok",
-    "indexRead": true,
+    "indexRead": false,
     "active": 0,
     "new": 0,
     "apkDownloads": 0,

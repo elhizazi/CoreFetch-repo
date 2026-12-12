@@ -328,6 +328,257 @@
     "githubStars": 47
   },
   {
+    "name": "A2Z DroidHub",
+    "shortDescription": "Get the latest ready-to-install Android package directly from [GitHub Releases](https://github.com/princemdaakif/A2Z-DroidHub/releases/latest).",
+    "longDescription": "Get the latest ready-to-install Android package directly from [GitHub Releases](https://github.com/princemdaakif/A2Z-DroidHub/releases/latest).\n\n1. Transfer and Share (6 Tools) — Expand / Collapse\n\n2. App Store — Open Source (12 Tools) — Expand / Collapse\n\n3. Network and Privacy (17 Tools) — Expand / Collapse\n\n4. Device and Health (11 Tools) — Expand / Collapse\n\n5. Battery and Power (3 Tools) — Expand / Collapse\n\n6. Storage and Cleaner (3 Tools) — Expand / Collapse\n\n7. Media and Downloader (11 Tools) — Expand / Collapse\n\n8. Automation and Gaming (4 Tools) — Expand / Collapse\n\n9. Pro (Shizuku) (7 Tools) — Expand / Collapse\n\n10. Customize (7 Tools) — Expand / Collapse\n\n11. Utilities (10 Tools) — Expand / Collapse",
+    "changelog": "### What's New\n- Enhance OCR engine and overlay controller",
+    "icon": "https://raw.githubusercontent.com/princemdaakif/A2Z-DroidHub/b518e60203faaa3016f539a4ec766072a8f51a3d/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "README",
+      "shortDescription": "README",
+      "longDescription": "README",
+      "icon": "repository asset",
+      "changelog": "GitHub Release"
+    },
+    "package": "com.deviceinfo.yfrxwb",
+    "repository": "princemdaakif/A2Z-DroidHub",
+    "sourceType": "no_source_found",
+    "license": null,
+    "shizukuRole": "optional",
+    "evidence": {
+      "sourceCalls": [],
+      "sourceManifest": [
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [
+        "Lcom/example/feature/shizuku/ShizukuManager;->requestPermission"
+      ],
+      "otherEngines": {
+        "root": [
+          "Lcom/example/feature/root/RootManager$execRoot$2;->invokeSuspend"
+        ]
+      },
+      "dexComplete": true,
+      "roleBasis": "Other runtime engine detected; functional scope is inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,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",
+    "releaseTag": "v1.0.21",
+    "version": "1.0.21",
+    "versionName": "1.0.21",
+    "versionCode": "1021",
+    "releaseUrl": "https://github.com/princemdaakif/A2Z-DroidHub/releases/tag/v1.0.21",
+    "publishedAt": "2026-12-10T17:26:43Z",
+    "apk": {
+      "name": "A2Z-DroidHub-v1.0.21.apk",
+      "id": 861455578,
+      "download": "https://github.com/princemdaakif/A2Z-DroidHub/releases/download/v1.0.21/A2Z-DroidHub-v1.0.21.apk",
+      "size": 160570747,
+      "sha256": "425e0b5d019f402438afec670537d09d24da393c6c4da12b2a3b270a42365014",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "45228f3ccd56abdacdcce5a14ae296ba2bb569a3e1b0cb177468eb599d28f36f"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_FINE_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.ACCESS_NOTIFICATION_POLICY"
+        },
+        {
+          "name": "android.permission.ACCESS_WIFI_STATE"
+        },
+        {
+          "name": "android.permission.BLUETOOTH",
+          "maxSdk": 30
+        },
+        {
+          "name": "android.permission.BLUETOOTH_ADMIN",
+          "maxSdk": 30
+        },
+        {
+          "name": "android.permission.BLUETOOTH_ADVERTISE"
+        },
+        {
+          "name": "android.permission.BLUETOOTH_CONNECT"
+        },
+        {
+          "name": "android.permission.BLUETOOTH_SCAN"
+        },
+        {
+          "name": "android.permission.CALL_PHONE"
+        },
+        {
+          "name": "android.permission.CAMERA"
+        },
+        {
+          "name": "android.permission.CHANGE_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.CHANGE_WIFI_STATE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+        },
+        {
+          "name": "android.permission.NEARBY_WIFI_DEVICES"
+        },
+        {
+          "name": "android.permission.NFC"
+        },
+        {
+          "name": "android.permission.PACKAGE_USAGE_STATS"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.QUERY_ALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.READ_CALENDAR"
+        },
+        {
+          "name": "android.permission.READ_CALL_LOG"
+        },
+        {
+          "name": "android.permission.READ_CONTACTS"
+        },
+        {
+          "name": "android.permission.READ_EXTERNAL_STORAGE",
+          "maxSdk": 32
+        },
+        {
+          "name": "android.permission.READ_MEDIA_AUDIO"
+        },
+        {
+          "name": "android.permission.READ_MEDIA_IMAGES"
+        },
+        {
+          "name": "android.permission.READ_MEDIA_VIDEO"
+        },
+        {
+          "name": "android.permission.READ_PHONE_STATE"
+        },
+        {
+          "name": "android.permission.READ_SMS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.RECEIVE_SMS"
+        },
+        {
+          "name": "android.permission.RECORD_AUDIO"
+        },
+        {
+          "name": "android.permission.REQUEST_DELETE_PACKAGES"
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.SCHEDULE_EXACT_ALARM"
+        },
+        {
+          "name": "android.permission.SEND_SMS"
+        },
+        {
+          "name": "android.permission.SET_WALLPAPER"
+        },
+        {
+          "name": "android.permission.SET_WALLPAPER_HINTS"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+        },
+        {
+          "name": "android.permission.USE_BIOMETRIC"
+        },
+        {
+          "name": "android.permission.USE_FINGERPRINT"
+        },
+        {
+          "name": "android.permission.VIBRATE"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "android.permission.WRITE_CALENDAR"
+        },
+        {
+          "name": "android.permission.WRITE_CALL_LOG"
+        },
+        {
+          "name": "android.permission.WRITE_CONTACTS"
+        },
+        {
+          "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+          "maxSdk": 29
+        },
+        {
+          "name": "android.permission.WRITE_SETTINGS"
+        },
+        {
+          "name": "com.deviceinfo.yfrxwb.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 28,
+      "targetSdkVersion": 36,
+      "downloadCount": 13
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 0
+  },
+  {
     "name": "ketaiqian",
     "shortDescription": "一款大学生辅助学习app，支持课表查询提醒，自动化修改微信状态，每日自动查寝打卡，学习通及知到刷课等功能",
     "longDescription": "",
@@ -843,7 +1094,7 @@
       "download": "https://github.com/elhizazi1/RawanIDE/releases/download/1.1.0/RawanIDE-release-signed.apk",
       "size": 7302741,
       "sha256": "192aa6a789698e6c46a73dccf6a7963db79c686ab8bc6130e6ed6b1222ccfe90",
-      "downloadCount": 180,
+      "downloadCount": 181,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_LOCAL_NETWORK"
