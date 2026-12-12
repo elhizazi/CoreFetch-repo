@@ -302,6 +302,9 @@ function detailMetrics(a){
 function androidPackageId(id){
   return typeof id==='string'&&id.length<=255&&/^[A-Za-z][A-Za-z0-9_]*(?:[.][A-Za-z][A-Za-z0-9_]*)+$/.test(id);
 }
+function repoOnlyId(id){
+  return typeof id==='string'&&/^repo:[a-z0-9][a-z0-9-]{0,38}\/[a-z0-9_.-]{1,100}$/.test(id);
+}
 function detailAddress(app){
   const url=new URL('/details',location.origin);
   url.searchParams.set('id',app.pk);
@@ -385,6 +388,7 @@ function openDetail(a,builds=[a],fromPicker=false){
   if(a.downloadReview)box.append(el('p','pending-notice',t('primaryDownloadHold')));
   else if(a.certificate)box.append(el('p','mt',t('signatureChecked')));
   if(play)links.append(link(t('openPlay'),play.url,a.apk?'btn':'btn primary'));
+  if((a.queued||a.noApk)&&/^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(a.repo))sources.append(link(t('repository'),'https://github.com/'+a.repo,'btn primary'));
   if(a.release&&!a.statusOnly)sources.append(link(a.iz?t('izzyPage'):a.fd?t('fdroidPage'):t('viewRelease'),a.release,(a.pendingReview||a.providerKind)&&!a.apk&&!a.play?'btn primary':'btn'));
   // Keep the primary action near the app identity; the beta confirmation remains adjacent.
   if(links.childElementCount){
@@ -841,7 +845,7 @@ function openSharedApp(){
   if(!detailPage)return;
   const query=new URLSearchParams(location.search),ids=query.getAll('id');
   const id=ids.length===1?ids[0]:'';
-  if(androidPackageId(id)){
+  if(androidPackageId(id)||repoOnlyId(id)){
     const projects=query.get('edition')==='beta'?betaCatalog:[...catalog,...providerCatalog,...pendingCatalog,...statusCatalog,...queueCatalog,...noApkCatalog,...betaCatalog];
     for(const project of projects){
       const app=project.builds.find(build=>build.pk===id);
