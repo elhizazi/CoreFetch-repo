@@ -1,13 +1,13 @@
 {
-  "snapshot": 1796670354000,
+  "snapshot": 1797015125000,
   "stats": {
     "status": "ok",
-    "indexRead": false,
-    "active": 8,
+    "indexRead": true,
+    "active": 0,
     "new": 0,
     "apkDownloads": 0,
-    "iconsAvailable": 8,
-    "reviewCount": 66,
+    "iconsAvailable": 0,
+    "reviewCount": 74,
     "verificationToolsAvailable": true,
     "lastSignedBuildRetained": 0
   },
@@ -16,7 +16,7 @@
       "package": "app.flicky",
       "status": "new_needs_role_review",
       "name": "Flicky",
-      "version": "4.6.1",
+      "version": "4.6.6",
       "source": "https://github.com/mlm-games/flicky",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/app.flicky"
     },
@@ -142,10 +142,7 @@
     },
     {
       "package": "com.drdisagree.colorblendr",
-      "status": "existing_or_variant",
-      "matches": [
-        "com.drdisagree.colorblendr"
-      ],
+      "status": "new_needs_role_review",
       "name": "ColorBlendr",
       "version": "v3.1.3",
       "source": "https://github.com/Mahmud0808/ColorBlendr",
@@ -185,7 +182,7 @@
       "package": "com.flashsphere.privatednsqs",
       "status": "new_needs_role_review",
       "name": "Private DNS Quick Setting",
-      "version": "3.5",
+      "version": "3.7",
       "source": "https://github.com/flashsphere/private-dns-qs",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.flashsphere.privatednsqs"
     },
@@ -193,7 +190,7 @@
       "package": "com.flashsphere.privatednsqs.nolauncher",
       "status": "new_needs_role_review",
       "name": "Private DNS QS (no launcher)",
-      "version": "3.5",
+      "version": "3.7",
       "source": "https://github.com/flashsphere/private-dns-qs",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.flashsphere.privatednsqs.nolauncher"
     },
@@ -218,10 +215,7 @@
     },
     {
       "package": "com.looker.droidify",
-      "status": "existing_or_variant",
-      "matches": [
-        "com.looker.droidify"
-      ],
+      "status": "new_needs_role_review",
       "name": "Droid-ify",
       "version": "0.7.8",
       "source": "https://github.com/Droid-ify/client",
@@ -274,6 +268,14 @@
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.rbn.qtsettings"
     },
     {
+      "package": "com.rk.taskmanager",
+      "status": "new_needs_role_review",
+      "name": "TaskManager",
+      "version": "1.5.8",
+      "source": "https://github.com/RohitKushvaha01/TaskManager",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.rk.taskmanager"
+    },
+    {
       "package": "com.rosan.dhizuku",
       "status": "new_needs_role_review",
       "name": "Dhizuku",
@@ -288,7 +290,7 @@
         "com.rve.systemmonitor"
       ],
       "name": "RvSystem Monitor",
-      "version": "1.0",
+      "version": "1.1",
       "source": "https://github.com/Rve27/RvSystem-Monitor",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.rve.systemmonitor"
     },
@@ -323,6 +325,22 @@
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.supernova.networkswitch"
     },
     {
+      "package": "com.tiendnm.zukulock",
+      "status": "new_needs_role_review",
+      "name": "Screen Lock",
+      "version": "1.0.1",
+      "source": "https://github.com/tiendnm/zukulock",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.tiendnm.zukulock"
+    },
+    {
+      "package": "com.tymwitko.recents",
+      "status": "new_needs_role_review",
+      "name": "Recents",
+      "version": "1.8.2",
+      "source": "https://github.com/tymwitko/Recents",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.tymwitko.recents"
+    },
+    {
       "package": "com.valhalla.thor",
       "status": "existing_or_variant",
       "matches": [
@@ -351,10 +369,7 @@
     },
     {
       "package": "deltazero.amarok.foss",
-      "status": "existing_or_variant",
-      "matches": [
-        "deltazero.amarok.foss"
-      ],
+      "status": "new_needs_role_review",
       "name": "Amarok",
       "version": "0.10.1",
       "source": "https://github.com/deltazefiro/Amarok-Hider",
@@ -375,6 +390,38 @@
       "version": "2.5.0",
       "source": "https://github.com/aload0/AppLock",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.pranav.applock"
+    },
+    {
+      "package": "dev.robin.privacify",
+      "status": "new_needs_role_review",
+      "name": "Privacify",
+      "version": "2.8",
+      "source": "https://github.com/robinsrk/privacify",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.robin.privacify"
+    },
+    {
+      "package": "dev.sanmer.pi",
+      "status": "new_needs_role_review",
+      "name": "PI",
+      "version": "1.3.1.8752691",
+      "source": "https://github.com/SanmerApps/PI",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.sanmer.pi"
+    },
+    {
+      "package": "dev.shadoe.delta",
+      "status": "new_needs_role_review",
+      "name": "Delta",
+      "version": "2025.08+0",
+      "source": "https://github.com/supershadoe/delta",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.shadoe.delta"
+    },
+    {
+      "package": "dev.zwander.installwithoptions",
+      "status": "new_needs_role_review",
+      "name": "Install with Options",
+      "version": "0.9.2",
+      "source": "https://github.com/zacharee/InstallWithOptions",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.zwander.installwithoptions"
     },
     {
       "package": "dev.zwander.lemmyredirect",
@@ -458,10 +505,7 @@
     },
     {
       "package": "in.sunilpaulmathew.ashell",
-      "status": "existing_or_variant",
-      "matches": [
-        "in.sunilpaulmathew.ashell"
-      ],
+      "status": "new_needs_role_review",
       "name": "aShell",
       "version": "v0.32",
       "source": "https://gitlab.com/sunilpaulmathew/ashell",
@@ -477,10 +521,7 @@
     },
     {
       "package": "io.github.dorumrr.de1984",
-      "status": "existing_or_variant",
-      "matches": [
-        "io.github.dorumrr.de1984"
-      ],
+      "status": "new_needs_role_review",
       "name": "De1984",
       "version": "2.8.5",
       "source": "https://github.com/dorumrr/de1984",
@@ -488,10 +529,7 @@
     },
     {
       "package": "io.github.dorumrr.privacyflip",
-      "status": "existing_or_variant",
-      "matches": [
-        "io.github.dorumrr.privacyflip"
-      ],
+      "status": "new_needs_role_review",
       "name": "Privacy Flip",
       "version": "2.4.1",
       "source": "https://github.com/dorumrr/privacyFlip",
@@ -579,7 +617,7 @@
       "package": "org.elnix.dragonlauncher",
       "status": "new_needs_role_review",
       "name": "Dragon Launcher",
-      "version": "4.7.2 (Têtard)",
+      "version": "4.7.4 (Têtard)",
       "source": "https://github.com/Elnix90/Dragon-Launcher",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/org.elnix.dragonlauncher"
     },
@@ -633,6 +671,14 @@
       "version": "0.26.29",
       "source": "https://github.com/nktnet1/webview-kiosk",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/uk.nktnet.webviewkiosk"
+    },
+    {
+      "package": "vegabobo.languageselector",
+      "status": "new_needs_role_review",
+      "name": "Language Selector",
+      "version": "1.04",
+      "source": "https://github.com/VegaBobo/Language-Selector",
+      "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/vegabobo.languageselector"
     },
     {
       "package": "xtr.keymapper",

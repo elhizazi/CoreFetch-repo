@@ -1,13 +1,13 @@
 {
-  "snapshot": 1796672846494,
+  "snapshot": 1796923526231,
   "stats": {
     "status": "ok",
-    "indexRead": false,
-    "active": 34,
+    "indexRead": true,
+    "active": 0,
     "new": 0,
     "apkDownloads": 0,
-    "iconsAvailable": 41,
-    "reviewCount": 87,
+    "iconsAvailable": 0,
+    "reviewCount": 130,
     "verificationToolsAvailable": true,
     "lastSignedBuildRetained": 0
   },
@@ -26,6 +26,24 @@
       "fdroidUrl": "https://f-droid.org/packages/adb.captain/"
     },
     {
+      "package": "app.cliphistory",
+      "status": "new_needs_role_review",
+      "name": "ClipHistory",
+      "version": "1.4.9",
+      "source": "https://github.com/saroo98/cliphistory-android",
+      "repositoryUrl": "https://f-droid.org/packages/app.cliphistory/",
+      "fdroidUrl": "https://f-droid.org/packages/app.cliphistory/"
+    },
+    {
+      "package": "app.devswitch",
+      "status": "new_needs_role_review",
+      "name": "DevSwitch",
+      "version": "1.4",
+      "source": "https://github.com/retransmit/DevSwitch",
+      "repositoryUrl": "https://f-droid.org/packages/app.devswitch/",
+      "fdroidUrl": "https://f-droid.org/packages/app.devswitch/"
+    },
+    {
       "package": "app.flicky",
       "status": "new_needs_role_review",
       "name": "Flicky",
@@ -41,10 +59,22 @@
         "app.fluffy"
       ],
       "name": "Fluffy",
-      "version": "4.7.2",
+      "version": "4.7.3",
       "source": "https://github.com/mlm-games/fluffy",
       "repositoryUrl": "https://f-droid.org/packages/app.fluffy/",
       "fdroidUrl": "https://f-droid.org/packages/app.fluffy/"
+    },
+    {
+      "package": "app.local1st.files",
+      "status": "existing_or_variant",
+      "matches": [
+        "io.github.thomaszimmer13.xfiles"
+      ],
+      "name": "XFiles",
+      "version": "1.7.0",
+      "source": "https://github.com/Local1stDotApp/XFiles",
+      "repositoryUrl": "https://f-droid.org/packages/app.local1st.files/",
+      "fdroidUrl": "https://f-droid.org/packages/app.local1st.files/"
     },
     {
       "package": "app.pwhs.universalinstaller",
@@ -72,6 +102,33 @@
       "fdroidUrl": "https://f-droid.org/packages/app.simple.inure/"
     },
     {
+      "package": "arrowloop.halleluja.design",
+      "status": "new_needs_role_review",
+      "name": "ArrowLoop",
+      "version": "3.2.3",
+      "source": "https://github.com/junkerderprovinz/arrowloop",
+      "repositoryUrl": "https://f-droid.org/packages/arrowloop.halleluja.design/",
+      "fdroidUrl": "https://f-droid.org/packages/arrowloop.halleluja.design/"
+    },
+    {
+      "package": "be.casperverswijvelt.unifiedinternetqs",
+      "status": "new_needs_role_review",
+      "name": "Better Internet Tiles",
+      "version": "3.1.2-fdroid",
+      "source": "https://github.com/CasperVerswijvelt/Better-Internet-Tiles",
+      "repositoryUrl": "https://f-droid.org/packages/be.casperverswijvelt.unifiedinternetqs/",
+      "fdroidUrl": "https://f-droid.org/packages/be.casperverswijvelt.unifiedinternetqs/"
+    },
+    {
+      "package": "cc.skysparkle.sparkledns",
+      "status": "new_needs_role_review",
+      "name": "Skysparkle DNS",
+      "version": "1.4.1",
+      "source": "https://github.com/kalarina-bit/Sparkledns",
+      "repositoryUrl": "https://f-droid.org/packages/cc.skysparkle.sparkledns/",
+      "fdroidUrl": "https://f-droid.org/packages/cc.skysparkle.sparkledns/"
+    },
+    {
       "package": "cf.playhi.freezeyou",
       "status": "new_needs_role_review",
       "name": "FreezeYou!",
@@ -93,10 +150,22 @@
       "package": "cn.ac.lz233.tarnhelm",
       "status": "new_needs_role_review",
       "name": "Tarnhelm",
-      "version": "1.8.2",
+      "version": "1.8.3",
       "source": "https://github.com/lz233/Tarnhelm",
       "repositoryUrl": "https://f-droid.org/packages/cn.ac.lz233.tarnhelm/",
       "fdroidUrl": "https://f-droid.org/packages/cn.ac.lz233.tarnhelm/"
+    },
+    {
+      "package": "codes.swistak.batterymonitor",
+      "status": "existing_or_variant",
+      "matches": [
+        "codes.swistak.batterymonitor"
+      ],
+      "name": "Battery Monitor",
+      "version": "2.1.2",
+      "source": "https://github.com/tswistak/Battery-Monitor",
+      "repositoryUrl": "https://f-droid.org/packages/codes.swistak.batterymonitor/",
+      "fdroidUrl": "https://f-droid.org/packages/codes.swistak.batterymonitor/"
     },
     {
       "package": "com.absinthe.libchecker",
@@ -115,6 +184,24 @@
       "source": "https://github.com/sdex/ActivityManager",
       "repositoryUrl": "https://f-droid.org/packages/com.activitymanager/",
       "fdroidUrl": "https://f-droid.org/packages/com.activitymanager/"
+    },
+    {
+      "package": "com.adilhanney.no_more_background",
+      "status": "new_needs_role_review",
+      "name": "NoMoreBackground",
+      "version": "2.8.2",
+      "source": "https://github.com/adil192/no_more_background",
+      "repositoryUrl": "https://f-droid.org/packages/com.adilhanney.no_more_background/",
+      "fdroidUrl": "https://f-droid.org/packages/com.adilhanney.no_more_background/"
+    },
+    {
+      "package": "com.aefyr.sai.fdroid",
+      "status": "new_needs_role_review",
+      "name": "SAI",
+      "version": "4.5",
+      "source": "https://github.com/Aefyr/SAI",
+      "repositoryUrl": "https://f-droid.org/packages/com.aefyr.sai.fdroid/",
+      "fdroidUrl": "https://f-droid.org/packages/com.aefyr.sai.fdroid/"
     },
     {
       "package": "com.aistra.hail",
@@ -138,6 +225,45 @@
       "fdroidUrl": "https://f-droid.org/packages/com.akylas.enforcedoze/"
     },
     {
+      "package": "com.amanoteam.kahon",
+      "status": "new_needs_role_review",
+      "name": "Kahon",
+      "version": "0.20.9",
+      "source": "https://github.com/AmanoTeam/Kahon",
+      "repositoryUrl": "https://f-droid.org/packages/com.amanoteam.kahon/",
+      "fdroidUrl": "https://f-droid.org/packages/com.amanoteam.kahon/"
+    },
+    {
+      "package": "com.arslan.shizuwall",
+      "status": "existing_or_variant",
+      "matches": [
+        "com.arslan.shizuwall"
+      ],
+      "name": "ShizuWall",
+      "version": "4.7.2",
+      "source": "https://github.com/AhmetCanArslan/ShizuWall",
+      "repositoryUrl": "https://f-droid.org/packages/com.arslan.shizuwall/",
+      "fdroidUrl": "https://f-droid.org/packages/com.arslan.shizuwall/"
+    },
+    {
+      "package": "com.arthur.arcade",
+      "status": "new_needs_role_review",
+      "name": "Arcade",
+      "version": "1.3",
+      "source": "https://github.com/fattdonki/Arcade/",
+      "repositoryUrl": "https://f-droid.org/packages/com.arthur.arcade/",
+      "fdroidUrl": "https://f-droid.org/packages/com.arthur.arcade/"
+    },
+    {
+      "package": "com.aurora.adroid",
+      "status": "new_needs_role_review",
+      "name": "Aurora Droid",
+      "version": "2.0.1",
+      "source": "https://gitlab.com/AuroraOSS/auroradroid",
+      "repositoryUrl": "https://f-droid.org/packages/com.aurora.adroid/",
+      "fdroidUrl": "https://f-droid.org/packages/com.aurora.adroid/"
+    },
+    {
       "package": "com.aurora.store",
       "status": "new_needs_role_review",
       "name": "Aurora Store",
@@ -153,7 +279,7 @@
         "com.buge.appmanager"
       ],
       "name": "Buge App Manager",
-      "version": "14.98.169",
+      "version": "14.100.170",
       "source": "https://github.com/BugeStudioTeam/Buge-App-Manager",
       "repositoryUrl": "https://f-droid.org/packages/com.buge.appmanager/",
       "fdroidUrl": "https://f-droid.org/packages/com.buge.appmanager/"
@@ -165,7 +291,7 @@
         "com.buge.files"
       ],
       "name": "Buge Files",
-      "version": "2.43.75",
+      "version": "2.60.86",
       "source": "https://github.com/BugeStudioTeam/Buge-Files",
       "repositoryUrl": "https://f-droid.org/packages/com.buge.files/",
       "fdroidUrl": "https://f-droid.org/packages/com.buge.files/"
@@ -192,6 +318,27 @@
       "fdroidUrl": "https://f-droid.org/packages/com.deniscerri.ytdl/"
     },
     {
+      "package": "com.dhangofa.networktoggle",
+      "status": "existing_or_variant",
+      "matches": [
+        "com.dhangofa.networktoggle"
+      ],
+      "name": "NetToggle",
+      "version": "1.2.0",
+      "source": "https://github.com/Dhangofa/NetToggle",
+      "repositoryUrl": "https://f-droid.org/packages/com.dhangofa.networktoggle/",
+      "fdroidUrl": "https://f-droid.org/packages/com.dhangofa.networktoggle/"
+    },
+    {
+      "package": "com.drdisagree.colorblendr",
+      "status": "new_needs_role_review",
+      "name": "ColorBlendr",
+      "version": "v3.1.3",
+      "source": "https://github.com/Mahmud0808/ColorBlendr",
+      "repositoryUrl": "https://f-droid.org/packages/com.drdisagree.colorblendr/",
+      "fdroidUrl": "https://f-droid.org/packages/com.drdisagree.colorblendr/"
+    },
+    {
       "package": "com.eiyooooo.foldswitcher",
       "status": "new_needs_role_review",
       "name": "Fold Switcher",
@@ -207,7 +354,7 @@
         "com.ericlowry.dnstoggle"
       ],
       "name": "DNS Toggle",
-      "version": "3.2.1",
+      "version": "3.2.2",
       "source": "https://github.com/ELowry/DNSToggle",
       "repositoryUrl": "https://f-droid.org/packages/com.ericlowry.dnstoggle/",
       "fdroidUrl": "https://f-droid.org/packages/com.ericlowry.dnstoggle/"
@@ -240,6 +387,15 @@
       "fdroidUrl": "https://f-droid.org/packages/com.farmerbb.taskbar/"
     },
     {
+      "package": "com.flx_apps.digitaldetox",
+      "status": "new_needs_role_review",
+      "name": "DetoxDroid: Digital Detox by Default",
+      "version": "3.1.0",
+      "source": "https://github.com/flxapps/DetoxDroid",
+      "repositoryUrl": "https://f-droid.org/packages/com.flx_apps.digitaldetox/",
+      "fdroidUrl": "https://f-droid.org/packages/com.flx_apps.digitaldetox/"
+    },
+    {
       "package": "com.gent8.taison",
       "status": "new_needs_role_review",
       "name": "Taison",
@@ -247,6 +403,15 @@
       "source": "https://github.com/Gent8/Taison",
       "repositoryUrl": "https://f-droid.org/packages/com.gent8.taison/",
       "fdroidUrl": "https://f-droid.org/packages/com.gent8.taison/"
+    },
+    {
+      "package": "com.heykay.snapkeymap",
+      "status": "new_needs_role_review",
+      "name": "SnapKey Map",
+      "version": "1.2.0",
+      "source": "https://github.com/heykay-47/SnapKeyMap",
+      "repositoryUrl": "https://f-droid.org/packages/com.heykay.snapkeymap/",
+      "fdroidUrl": "https://f-droid.org/packages/com.heykay.snapkeymap/"
     },
     {
       "package": "com.imi.smartedge.sidebar.panel",
@@ -303,6 +468,24 @@
       "fdroidUrl": "https://f-droid.org/packages/com.keithvassallo.ncmediaprovider/"
     },
     {
+      "package": "com.kepat.unscopemydata",
+      "status": "new_needs_role_review",
+      "name": "UnscopeMyData",
+      "version": "0.14.0",
+      "source": "https://github.com/kepatotorica/UnscopeMyData",
+      "repositoryUrl": "https://f-droid.org/packages/com.kepat.unscopemydata/",
+      "fdroidUrl": "https://f-droid.org/packages/com.kepat.unscopemydata/"
+    },
+    {
+      "package": "com.kin.athena",
+      "status": "new_needs_role_review",
+      "name": "Athena: Firewall DNS AdBlocker",
+      "version": "1.80",
+      "source": "https://github.com/Kin69/Athena",
+      "repositoryUrl": "https://f-droid.org/packages/com.kin.athena/",
+      "fdroidUrl": "https://f-droid.org/packages/com.kin.athena/"
+    },
+    {
       "package": "com.kitsumed.shizucallrecorder",
       "status": "existing_or_variant",
       "matches": [
@@ -322,6 +505,15 @@
       "source": "https://github.com/leekleak/traffic-light",
       "repositoryUrl": "https://f-droid.org/packages/com.leekleak.trafficlight/",
       "fdroidUrl": "https://f-droid.org/packages/com.leekleak.trafficlight/"
+    },
+    {
+      "package": "com.looker.droidify",
+      "status": "new_needs_role_review",
+      "name": "Droid-ify",
+      "version": "0.7.8",
+      "source": "https://github.com/Droid-ify/client",
+      "repositoryUrl": "https://f-droid.org/packages/com.looker.droidify/",
+      "fdroidUrl": "https://f-droid.org/packages/com.looker.droidify/"
     },
     {
       "package": "com.lpw.graypause",
@@ -348,7 +540,7 @@
         "com.merxury.blocker"
       ],
       "name": "Blocker",
-      "version": "2.0.6447",
+      "version": "3.0.7029",
       "source": "https://github.com/lihenggui/blocker",
       "repositoryUrl": "https://f-droid.org/packages/com.merxury.blocker/",
       "fdroidUrl": "https://f-droid.org/packages/com.merxury.blocker/"
@@ -405,6 +597,15 @@
       "fdroidUrl": "https://f-droid.org/packages/com.notcvnt.rknhardering/"
     },
     {
+      "package": "com.novadial.phone",
+      "status": "new_needs_role_review",
+      "name": "NovaDial",
+      "version": "1.8.1",
+      "source": "https://github.com/dhilipmpms/NovaDial",
+      "repositoryUrl": "https://f-droid.org/packages/com.novadial.phone/",
+      "fdroidUrl": "https://f-droid.org/packages/com.novadial.phone/"
+    },
+    {
       "package": "com.oasisfeng.island.fdroid",
       "status": "new_needs_role_review",
       "name": "Insular",
@@ -412,6 +613,15 @@
       "source": "https://gitlab.com/secure-system/Insular",
       "repositoryUrl": "https://f-droid.org/packages/com.oasisfeng.island.fdroid/",
       "fdroidUrl": "https://f-droid.org/packages/com.oasisfeng.island.fdroid/"
+    },
+    {
+      "package": "com.odiousapps.mx3buttonmapper",
+      "status": "new_needs_role_review",
+      "name": "MX3 Button Mapper",
+      "version": "0.0.56",
+      "source": "https://github.com/evilbunny2008/MX3ButtonMapper",
+      "repositoryUrl": "https://f-droid.org/packages/com.odiousapps.mx3buttonmapper/",
+      "fdroidUrl": "https://f-droid.org/packages/com.odiousapps.mx3buttonmapper/"
     },
     {
       "package": "com.popovicialinc.gama",
@@ -433,6 +643,24 @@
       "source": "https://github.com/RBN-Apps/Quick-Tile-Settings",
       "repositoryUrl": "https://f-droid.org/packages/com.rbn.qtsettings/",
       "fdroidUrl": "https://f-droid.org/packages/com.rbn.qtsettings/"
+    },
+    {
+      "package": "com.rdevzph.fpsmeter",
+      "status": "new_needs_role_review",
+      "name": "FPS Meter",
+      "version": "4.0",
+      "source": "https://github.com/rdevz-ph/FPS-Meter-Android",
+      "repositoryUrl": "https://f-droid.org/packages/com.rdevzph.fpsmeter/",
+      "fdroidUrl": "https://f-droid.org/packages/com.rdevzph.fpsmeter/"
+    },
+    {
+      "package": "com.redtrigger",
+      "status": "new_needs_role_review",
+      "name": "RedTrigger",
+      "version": "3.0.15",
+      "source": "https://github.com/zampierilucas/RedTrigger",
+      "repositoryUrl": "https://f-droid.org/packages/com.redtrigger/",
+      "fdroidUrl": "https://f-droid.org/packages/com.redtrigger/"
     },
     {
       "package": "com.rosan.dhizuku",
@@ -462,6 +690,15 @@
       "fdroidUrl": "https://f-droid.org/packages/com.smoothie.wirelessDebuggingSwitch/"
     },
     {
+      "package": "com.soul_99.suIMD",
+      "status": "new_needs_role_review",
+      "name": "IMD - It's My Device (supercharged fork of Geto)",
+      "version": "3",
+      "source": "https://github.com/soul-99/SU_IMD",
+      "repositoryUrl": "https://f-droid.org/packages/com.soul_99.suIMD/",
+      "fdroidUrl": "https://f-droid.org/packages/com.soul_99.suIMD/"
+    },
+    {
       "package": "com.sysreadout.app",
       "status": "existing_or_variant",
       "matches": [
@@ -486,6 +723,30 @@
       "fdroidUrl": "https://f-droid.org/packages/com.sysreadoutmonitor.app/"
     },
     {
+      "package": "com.tideo.autobrightness",
+      "status": "existing_or_variant",
+      "matches": [
+        "com.tideo.autobrightness"
+      ],
+      "name": "Tideo Auto Brightness",
+      "version": "1.16.0",
+      "source": "https://github.com/faded-penguin021/Tideo-Auto-Brightness",
+      "repositoryUrl": "https://f-droid.org/packages/com.tideo.autobrightness/",
+      "fdroidUrl": "https://f-droid.org/packages/com.tideo.autobrightness/"
+    },
+    {
+      "package": "com.twig.app",
+      "status": "existing_or_variant",
+      "matches": [
+        "com.twig.app"
+      ],
+      "name": "Twig",
+      "version": "1.18.4",
+      "source": "https://github.com/dev2ex/twig",
+      "repositoryUrl": "https://f-droid.org/packages/com.twig.app/",
+      "fdroidUrl": "https://f-droid.org/packages/com.twig.app/"
+    },
+    {
       "package": "com.vanillify.app",
       "status": "existing_or_variant",
       "matches": [
@@ -496,6 +757,18 @@
       "source": "https://github.com/AndSni/vanillify",
       "repositoryUrl": "https://f-droid.org/packages/com.vanillify.app/",
       "fdroidUrl": "https://f-droid.org/packages/com.vanillify.app/"
+    },
+    {
+      "package": "com.voyagerfiles",
+      "status": "existing_or_variant",
+      "matches": [
+        "com.voyagerfiles"
+      ],
+      "name": "Voyager",
+      "version": "1.16.1",
+      "source": "https://github.com/AlanHuang99/Voyager",
+      "repositoryUrl": "https://f-droid.org/packages/com.voyagerfiles/",
+      "fdroidUrl": "https://f-droid.org/packages/com.voyagerfiles/"
     },
     {
       "package": "com.wasimaster.wmkeyboard",
@@ -514,6 +787,15 @@
       "source": "https://github.com/axel358/smartdock",
       "repositoryUrl": "https://f-droid.org/packages/cu.axel.smartdock/",
       "fdroidUrl": "https://f-droid.org/packages/cu.axel.smartdock/"
+    },
+    {
+      "package": "cz.mts.phone",
+      "status": "new_needs_role_review",
+      "name": "MTS Dialer (cz.mts.phone)",
+      "version": "11.7.2",
+      "source": "https://github.com/martintobola-cz/czmtsphone",
+      "repositoryUrl": "https://f-droid.org/packages/cz.mts.phone/",
+      "fdroidUrl": "https://f-droid.org/packages/cz.mts.phone/"
     },
     {
       "package": "de.marmaro.krt.ffupdater",
@@ -541,6 +823,24 @@
       "source": "https://gitlab.com/fmd-foss/fmd-android",
       "repositoryUrl": "https://f-droid.org/packages/de.nulide.findmydevice.edge/",
       "fdroidUrl": "https://f-droid.org/packages/de.nulide.findmydevice.edge/"
+    },
+    {
+      "package": "deltazero.amarok.foss",
+      "status": "new_needs_role_review",
+      "name": "Amarok",
+      "version": "0.9.3",
+      "source": "https://github.com/deltazefiro/Amarok-Hider",
+      "repositoryUrl": "https://f-droid.org/packages/deltazero.amarok.foss/",
+      "fdroidUrl": "https://f-droid.org/packages/deltazero.amarok.foss/"
+    },
+    {
+      "package": "dev.argus",
+      "status": "new_needs_role_review",
+      "name": "Argus",
+      "version": "0.8.0",
+      "source": "https://github.com/JackRushante/argus",
+      "repositoryUrl": "https://f-droid.org/packages/dev.argus/",
+      "fdroidUrl": "https://f-droid.org/packages/dev.argus/"
     },
     {
       "package": "dev.bikram.obtainx",
@@ -591,6 +891,18 @@
       "fdroidUrl": "https://f-droid.org/packages/dev.renkinProject.renkin/"
     },
     {
+      "package": "dev.xitee.sleeptimer",
+      "status": "existing_or_variant",
+      "matches": [
+        "dev.xitee.sleeptimer"
+      ],
+      "name": "SleepTimer",
+      "version": "1.5.0",
+      "source": "https://github.com/Xitee1/sleep-timer",
+      "repositoryUrl": "https://f-droid.org/packages/dev.xitee.sleeptimer/",
+      "fdroidUrl": "https://f-droid.org/packages/dev.xitee.sleeptimer/"
+    },
+    {
       "package": "eu.darken.sdmse",
       "status": "new_needs_role_review",
       "name": "SD Maid 2/SE - System Cleaner",
@@ -624,6 +936,15 @@
       "fdroidUrl": "https://f-droid.org/packages/in.hridayan.ashell/"
     },
     {
+      "package": "in.sunilpaulmathew.ashell",
+      "status": "new_needs_role_review",
+      "name": "aShell",
+      "version": "v0.28",
+      "source": "https://gitlab.com/sunilpaulmathew/ashell",
+      "repositoryUrl": "https://f-droid.org/packages/in.sunilpaulmathew.ashell/",
+      "fdroidUrl": "https://f-droid.org/packages/in.sunilpaulmathew.ashell/"
+    },
+    {
       "package": "in.sunilpaulmathew.izzyondroid",
       "status": "new_needs_role_review",
       "name": "IzzyOnDroid (unofficial)",
@@ -648,10 +969,37 @@
       "package": "io.github.capitan0n.droynis",
       "status": "new_needs_role_review",
       "name": "Droynis",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "source": "https://github.com/capitan0n/droynis",
       "repositoryUrl": "https://f-droid.org/packages/io.github.capitan0n.droynis/",
       "fdroidUrl": "https://f-droid.org/packages/io.github.capitan0n.droynis/"
+    },
+    {
+      "package": "io.github.dorumrr.de1984",
+      "status": "new_needs_role_review",
+      "name": "De1984",
+      "version": "2.8.5",
+      "source": "https://github.com/dorumrr/de1984",
+      "repositoryUrl": "https://f-droid.org/packages/io.github.dorumrr.de1984/",
+      "fdroidUrl": "https://f-droid.org/packages/io.github.dorumrr.de1984/"
+    },
+    {
+      "package": "io.github.dorumrr.privacyflip",
+      "status": "new_needs_role_review",
+      "name": "Privacy Flip",
+      "version": "2.4.1",
+      "source": "https://github.com/dorumrr/privacyflip",
+      "repositoryUrl": "https://f-droid.org/packages/io.github.dorumrr.privacyflip/",
+      "fdroidUrl": "https://f-droid.org/packages/io.github.dorumrr.privacyflip/"
+    },
+    {
+      "package": "io.github.hddq.restoid",
+      "status": "new_needs_role_review",
+      "name": "Restoid - Backup Tool",
+      "version": "1.0.0-beta.4",
+      "source": "https://github.com/hddq/restoid",
+      "repositoryUrl": "https://f-droid.org/packages/io.github.hddq.restoid/",
+      "fdroidUrl": "https://f-droid.org/packages/io.github.hddq.restoid/"
     },
     {
       "package": "io.github.jqssun.displayextend",
@@ -670,6 +1018,15 @@
       "source": "https://github.com/jqssun/android-display-mirror",
       "repositoryUrl": "https://f-droid.org/packages/io.github.jqssun.displaymirror/",
       "fdroidUrl": "https://f-droid.org/packages/io.github.jqssun.displaymirror/"
+    },
+    {
+      "package": "io.github.munzzyy.tern",
+      "status": "new_needs_role_review",
+      "name": "Tern",
+      "version": "0.8.1",
+      "source": "https://gitlab.com/Munzzyy/tern",
+      "repositoryUrl": "https://f-droid.org/packages/io.github.munzzyy.tern/",
+      "fdroidUrl": "https://f-droid.org/packages/io.github.munzzyy.tern/"
     },
     {
       "package": "io.github.probecat.airplanescheduler",
@@ -706,6 +1063,24 @@
       "fdroidUrl": "https://f-droid.org/packages/io.github.sds100.keymapper/"
     },
     {
+      "package": "io.github.takusan23.onstop2finishandremovetask",
+      "status": "new_needs_role_review",
+      "name": "OnStop2FinishAndRemoveTask",
+      "version": "2.0.6",
+      "source": "https://github.com/takusan23/OnStop2FinishAndRemoveTask",
+      "repositoryUrl": "https://f-droid.org/packages/io.github.takusan23.onstop2finishandremovetask/",
+      "fdroidUrl": "https://f-droid.org/packages/io.github.takusan23.onstop2finishandremovetask/"
+    },
+    {
+      "package": "io.github.ulysseszh.displaytoggle",
+      "status": "new_needs_role_review",
+      "name": "Display Toggle",
+      "version": "0.1.0",
+      "source": "https://github.com/UlyssesZh/DisplayToggle",
+      "repositoryUrl": "https://f-droid.org/packages/io.github.ulysseszh.displaytoggle/",
+      "fdroidUrl": "https://f-droid.org/packages/io.github.ulysseszh.displaytoggle/"
+    },
+    {
       "package": "io.github.wifi_password_manager",
       "status": "existing_or_variant",
       "matches": [
@@ -721,7 +1096,7 @@
       "package": "io.nekohasekai.sfa",
       "status": "new_needs_role_review",
       "name": "sing-box",
-      "version": "1.14.7",
+      "version": "1.14.8",
       "source": "https://github.com/SagerNet/sing-box",
       "repositoryUrl": "https://f-droid.org/packages/io.nekohasekai.sfa/",
       "fdroidUrl": "https://f-droid.org/packages/io.nekohasekai.sfa/"
@@ -793,6 +1168,24 @@
       "fdroidUrl": "https://f-droid.org/packages/moe.dic1911.autodnd/"
     },
     {
+      "package": "moe.reimu.catshare",
+      "status": "new_needs_role_review",
+      "name": "CatShare",
+      "version": "1.6",
+      "source": "https://github.com/kmod-midori/CatShare",
+      "repositoryUrl": "https://f-droid.org/packages/moe.reimu.catshare/",
+      "fdroidUrl": "https://f-droid.org/packages/moe.reimu.catshare/"
+    },
+    {
+      "package": "net.blumia.pineapple.lockscreen.oss",
+      "status": "new_needs_role_review",
+      "name": "Pineapple Lock Screen (OSS)",
+      "version": "3.2.1-oss",
+      "source": "https://github.com/BLumia/pineapple-lock-screen",
+      "repositoryUrl": "https://f-droid.org/packages/net.blumia.pineapple.lockscreen.oss/",
+      "fdroidUrl": "https://f-droid.org/packages/net.blumia.pineapple.lockscreen.oss/"
+    },
+    {
       "package": "net.xzos.upgradeall",
       "status": "new_needs_role_review",
       "name": "UpgradeAll",
@@ -832,7 +1225,7 @@
       "package": "org.elnix.dragonlauncher",
       "status": "new_needs_role_review",
       "name": "Dragon Launcher",
-      "version": "4.7.1 (Têtard)",
+      "version": "4.7.2 (Têtard)",
       "source": "https://github.com/Elnix90/Dragon-Launcher",
       "repositoryUrl": "https://f-droid.org/packages/org.elnix.dragonlauncher/",
       "fdroidUrl": "https://f-droid.org/packages/org.elnix.dragonlauncher/"
@@ -848,6 +1241,15 @@
       "source": "https://github.com/HuzaifaKhalid1311/DropSauce",
       "repositoryUrl": "https://f-droid.org/packages/org.haziffe.dropsauce/",
       "fdroidUrl": "https://f-droid.org/packages/org.haziffe.dropsauce/"
+    },
+    {
+      "package": "org.jarsi.devicewatch",
+      "status": "new_needs_role_review",
+      "name": "Device-Watch",
+      "version": "1.14.0",
+      "source": "https://github.com/jrs8205/Device-Watch",
+      "repositoryUrl": "https://f-droid.org/packages/org.jarsi.devicewatch/",
+      "fdroidUrl": "https://f-droid.org/packages/org.jarsi.devicewatch/"
     },
     {
       "package": "pw.dotto.netmanager.foss",
@@ -868,7 +1270,7 @@
         "takagi.ru.monica"
       ],
       "name": "Monica F-Droid",
-      "version": "1.0.332",
+      "version": "1.0.333",
       "source": "https://github.com/Monica-Pass/Monica-Fdroid",
       "repositoryUrl": "https://f-droid.org/packages/takagi.ru.monica.fdroid/",
       "fdroidUrl": "https://f-droid.org/packages/takagi.ru.monica.fdroid/"
@@ -893,6 +1295,15 @@
       "source": "https://github.com/VegaBobo/DSU-Sideloader",
       "repositoryUrl": "https://f-droid.org/packages/vegabobo.dsusideloader/",
       "fdroidUrl": "https://f-droid.org/packages/vegabobo.dsusideloader/"
+    },
+    {
+      "package": "zed.rainxch.githubstore",
+      "status": "new_needs_role_review",
+      "name": "Komi Store",
+      "version": "1.9.2",
+      "source": "https://github.com/komi-store/komi-store",
+      "repositoryUrl": "https://f-droid.org/packages/zed.rainxch.githubstore/",
+      "fdroidUrl": "https://f-droid.org/packages/zed.rainxch.githubstore/"
     }
   ]
 }
