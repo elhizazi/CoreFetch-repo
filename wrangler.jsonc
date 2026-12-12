@@ -1,5 +1,5 @@
 {
-  "name": "corefetch-v2",
+  "name": "corefetch-repo",
   "compatibility_date": "2025-04-01",
   "workers_dev": true,
   "keep_vars": true,
@@ -24,6 +24,6 @@
   },
   "observability": { "enabled": true },
   "d1_databases": [
-    { "binding": "ADS_DB", "database_name": "corefetch-v2-db", "database_id": "e66ed352-23ec-408f-bf6e-dda544ecc8d3" }
+    { "binding": "ADS_DB", "database_name": "corefetch-repo-db", "database_id": "e66ed352-23ec-408f-bf6e-dda544ecc8d3" }
   ]
 }
