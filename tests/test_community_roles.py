@@ -40,6 +40,15 @@ class CommunityRoleTests(unittest.TestCase):
         self.assertEqual((sub['role'], sub['communityApproved']), ('optional', 'yes'))
         self.assertEqual(st['repos']['5']['last'], 0)
 
+    def test_role_can_share_the_approve_comment(self):
+        for body in ('/approve https://github.com/JingMatrix/LSPatch optional',
+                     '/approve https://github.com/JingMatrix/LSPatch /role optional',
+                     '/approve https://github.com/JingMatrix/LSPatch role optional'):
+            total, st = self.run_pull([comment(1, body)])
+            self.assertEqual((total, st['repos']['5']['submission']['role']), (1, 'optional'), body)
+        _, st = self.run_pull([comment(1, '/approve https://github.com/JingMatrix/LSPatch')])
+        self.assertNotIn('submission', st['repos']['5'])
+
     def test_required_means_mandatory_and_other_users_are_ignored(self):
         _, st = self.run_pull([comment(1, '/approve https://github.com/JingMatrix/LSPatch'),
                                comment(2, '/role required')])

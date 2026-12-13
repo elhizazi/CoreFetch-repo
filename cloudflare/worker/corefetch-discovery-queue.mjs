@@ -15,7 +15,7 @@ export function localSlot(epoch){
 }
 export function approvedSlug(comment,owner){
   if(!Number.isSafeInteger(owner)||owner<=0||comment?.user?.id!==owner)return null;
-  const m=/^\/approve[ \t]+https:\/\/github\.com\/([^/\s]+\/[^/\s]+)\/?$/i.exec(String(comment.body||'').trim());
+  const m=/^\/approve[ \t]+https:\/\/github\.com\/([^/\s]+\/[^/\s]+?)\/?(?:[ \t]+(?:\/?role[ \t]+)?(?:mandatory|required|optional|secondary))?$/i.exec(String(comment.body||'').trim());
   return m&&valid(m[1])?m[1]:null;
 }
 const log=(status,fields={})=>{console.info('CoreFetch discovery',status,JSON.stringify(fields));return {status,...fields};};

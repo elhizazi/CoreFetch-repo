@@ -5,7 +5,8 @@ from urllib.parse import urlencode
 QUEUE = 'elhizazi1/CoreFetch-Community'
 APPROVE = re.compile(
     r'/approve[ \t]+https://github\.com/'
-    r'([a-z0-9][a-z0-9-]{0,38}/[a-z0-9_.-]{1,100})/?',
+    r'([a-z0-9][a-z0-9-]{0,38}/[a-z0-9_.-]{1,100})/?'
+    r'(?:[ \t]+(?:/?role[ \t]+)?(mandatory|required|optional|secondary))?',
     re.I,
 )
 
@@ -18,8 +19,9 @@ def declared_role(comment, owner_id):
     """Dependency role set by the repository owner with `/role mandatory|optional|secondary`."""
     if comment.get('user', {}).get('id') != owner_id:
         return None
-    match = ROLE.fullmatch((comment.get('body') or '').strip())
-    return ROLES[match[1].lower()] if match else None
+    body = (comment.get('body') or '').strip()
+    match = ROLE.fullmatch(body) or APPROVE.fullmatch(body)
+    return ROLES[match[match.lastindex].lower()] if match and match.lastindex and match[match.lastindex] and (match.re is ROLE or match.lastindex == 2) else None
 
 
 def approved_repo(comment, owner_id):
