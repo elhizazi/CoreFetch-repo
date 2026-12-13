@@ -10,6 +10,18 @@ APPROVE = re.compile(
 )
 
 
+ROLE = re.compile(r'/role[ \t]+(mandatory|required|optional|secondary)', re.I)
+ROLES = {'mandatory': 'mandatory', 'required': 'mandatory', 'optional': 'optional', 'secondary': 'secondary'}
+
+
+def declared_role(comment, owner_id):
+    """Dependency role set by the repository owner with `/role mandatory|optional|secondary`."""
+    if comment.get('user', {}).get('id') != owner_id:
+        return None
+    match = ROLE.fullmatch((comment.get('body') or '').strip())
+    return ROLES[match[1].lower()] if match else None
+
+
 def approved_repo(comment, owner_id):
     if comment.get('user', {}).get('id') != owner_id:
         return None
@@ -33,24 +45,29 @@ def pull(api, state, register, *, limit=10):
         if not issues:
             break
         for issue in issues:
-            if 'pull_request' in issue or str(issue['number']) in imported:
+            if 'pull_request' in issue:
+                continue
+            done = imported.get(str(issue['number']))
+            if done and done.get('updatedAt') == issue.get('updated_at'):
                 continue
             if not any(i.get('name') == 'catalog-approved' for i in issue.get('labels', [])):
                 continue
+            thread = []
             for cp in range(1, 6):
-                if cp > 1 and not comments:
-                    break
                 comments, _ = api.get(
                     f'/repos/{QUEUE}/issues/{issue["number"]}/comments?per_page=100&page={cp}')
-                match = next(((c, repo) for c in reversed(comments or [])
-                              if (repo := approved_repo(c, owner_id))), None)
-                if match:
-                    break
+                thread.extend(comments or [])
                 if len(comments or []) < 100:
                     break
+            match = next(((c, repo) for c in reversed(thread)
+                          if (repo := approved_repo(c, owner_id))), None)
             if not match:
                 continue
             comment, name = match
+            human_role = next((r for c in reversed(thread) if (r := declared_role(c, owner_id))), None)
+            if done and done.get('approvalId') == comment['id'] and done.get('role') == human_role:
+                done['updatedAt'] = issue.get('updated_at')
+                continue
             repo, _ = api.get('/repos/' + name)
             if (not repo or repo.get('private') or repo.get('archived')
                     or repo.get('full_name', '').casefold() != name.casefold()):
@@ -62,7 +79,12 @@ def pull(api, state, register, *, limit=10):
             row['last'] = 0
             row.pop('etag', None)
             row.pop('docDiscoveryOnly', None)
-            imported[str(issue['number'])] = {'repositoryId': repo['id'], 'approvalId': comment['id']}
+            if human_role:
+                row['submission'] = {
+                    'role': human_role, 'communityApproved': 'yes',
+                    'evidence': f'Owner-reviewed in community issue #{issue["number"]}: the dependency type was verified by a person.'}
+            imported[str(issue['number'])] = {'repositoryId': repo['id'], 'approvalId': comment['id'],
+                                              'role': human_role, 'updatedAt': issue.get('updated_at')}
             total += 1
             if total >= limit:
                 return total

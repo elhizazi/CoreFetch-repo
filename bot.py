@@ -560,6 +560,13 @@ def role(src,apk,submission):
     if obfuscated_only:
         evidence['dexCalls']=apk['obfuscatedCalls']
         evidence['dexCallBasis']='Obfuscated Shizuku service call from Android permission flow'
+    # A person who reviewed the app (the repository owner, through the community queue) sets the
+    # dependency type directly. The APK is still downloaded, so its package, signature and
+    # debuggable/split/test-only checks have already run before this point.
+    human=submission.get('role')
+    if submission.get('communityApproved') and human in {'mandatory','optional','secondary'} and submission.get('evidence','').strip():
+        evidence['roleBasis']='reviewed submission: '+submission['evidence'][:500]
+        return human,evidence
     used=bool((source_calls or evidence['dexCalls']) and (source_signals or apk['manifest'] or evidence['dexCalls']))
     if not used:
         return ('review' if (apk['manifest'] or source_signals or source_calls or not apk['dexComplete']) else 'no_signal'), evidence
