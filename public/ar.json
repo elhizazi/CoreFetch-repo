@@ -1,7 +1,7 @@
 {
   "roleRequired": "إلزامي",
   "roleOptional": "اختياري",
-  "roleExtra": "ميزة إضافية",
+  "roleExtra": "ثانوي",
   "roleUnverified": "الاعتماد غير مؤكّد",
   "sourceOpen": "مفتوح المصدر",
   "sourcePrivate": "لا مصدر علني متاح",

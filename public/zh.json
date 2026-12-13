@@ -1,7 +1,7 @@
 {
   "roleRequired": "必需",
   "roleOptional": "可选",
-  "roleExtra": "附加功能",
+  "roleExtra": "次要",
   "roleUnverified": "依赖类型未验证",
   "sourceOpen": "开源",
   "sourcePrivate": "无公开源码",
