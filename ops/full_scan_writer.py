@@ -15,7 +15,7 @@ from publish_details import release_index
 from pending_lists import augment_files
 
 SITE_FILES=('index.html','details.html','store.css','bootstrap.js','store.js','ar.json','en.json','zh.json',
-           'corefetch-icon.png','corefetch-social.png','robots.txt','sitemap.xml')
+           'corefetch-icon.png','corefetch-social.png','robots.txt','sitemap.xml','privacy.css','usage.html','about.html','contact.html')
 OUTPUTS=('catalog.json','open-source.json','no-source-found.json','source-unverified.json','review.json',
          'fdroid-review.json','izzy-review.json','report.json','runs.json','index.html','summary.md')
 

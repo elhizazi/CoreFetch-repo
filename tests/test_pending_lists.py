@@ -19,13 +19,21 @@ class PendingListTests(unittest.TestCase):
 
     def test_lists(self):
         lists = P.build(self.state(), [{'repository': 'o/published'}])
-        self.assertEqual([r['repository'] for r in lists['queueApps']], ['a/new'])
+        self.assertEqual(lists['queueApps'], [])
         self.assertEqual(lists['noApkApps'], [])
+        P.SHOW_QUEUE = True
+        try:
+            lists = P.build(self.state(), [{'repository': 'o/published'}])
+        finally:
+            P.SHOW_QUEUE = False
+        self.assertEqual([r['repository'] for r in lists['queueApps']], ['a/new'])
         P.SHOW_NO_APK = True
+        P.SHOW_QUEUE = True
         try:
             lists = P.build(self.state(), [{'repository': 'o/published'}])
         finally:
             P.SHOW_NO_APK = False
+            P.SHOW_QUEUE = False
         self.assertEqual([r['repository'] for r in lists['noApkApps']], ['o/noapk'])
         self.assertEqual(lists['noApkApps'][0]['shortDescription'], 'hi there')
 

@@ -8,6 +8,7 @@ SLUG = re.compile(r'^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_.-]{1,100}$')
 LIMIT = 500
 # Repositories without an APK are mostly libraries or lists, so they are not shown by default.
 SHOW_NO_APK = False
+SHOW_QUEUE = False
 
 
 def _text(value, limit):
@@ -40,7 +41,7 @@ def build(state, apps):
                        'license': _text(info.get('license'), 60)})
     no_apk.sort(key=lambda r: (-r['githubStars'], r['repository'].casefold()))
     queue.sort(key=lambda r: r['repository'].casefold())
-    return {'queueApps': queue[:LIMIT], 'noApkApps': no_apk[:LIMIT] if SHOW_NO_APK else []}
+    return {'queueApps': queue[:LIMIT] if SHOW_QUEUE else [], 'noApkApps': no_apk[:LIMIT] if SHOW_NO_APK else []}
 
 
 def augment(html, lists):
