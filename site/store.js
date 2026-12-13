@@ -146,6 +146,7 @@ function adapt(x){
     downloads:!fd&&!iz&&!playOnly?catalogCount(apt.downloadCount??apt.download_count):null,
     apkName:str(apt.name),category:str(a.category),time:Date.parse(str(a.publishedAt)),apk:playOnly?'':iz?izLink(apt.download,pk,true):fd?fdLink(apt.download,pk,true):ghRelease(apt.download),release:playOnly?'':iz?izLink(a.releaseUrl,pk,false):fd?fdLink(a.releaseUrl,pk,false):ghRelease(a.releaseUrl),size:bytes(apt.size),
     banner:artworkURL(a.banner),icon:artworkURL(a.icon),embeddedIcon:embeddedArtwork(a.embeddedIcon),shots:Array.isArray(a.screenshots)?a.screenshots.slice(0,12).map(v=>https(v)).filter(Boolean):[],
+    perms:Array.isArray(apt.manifestPermissions)?[...new Set(apt.manifestPermissions.map(x=>str(rec(x).name)).filter(n=>/^[A-Za-z0-9_.]{1,200}$/.test(n)))].slice(0,300):[],minSdk:Number.isInteger(apt.minSdkVersion)?apt.minSdkVersion:0,targetSdk:Number.isInteger(apt.targetSdkVersion)?apt.targetSdkVersion:0,
     variants:!playOnly&&Array.isArray(a.variants)?a.variants.slice(0,40).map(rec).filter(v=>ghRelease(v.download)):[],
     search:[n,pk,playOnly?'Google Play':iz?'IzzyOnDroid':fd?'F-Droid':'GitHub',play&&'Google Play '+play.package+' '+play.label,a.repository,a.category,a.shortDescription,apt.name].map(str).join(' ').toLocaleLowerCase()};o.cats=cats(o);return o;
 }
@@ -410,7 +411,13 @@ function openDetail(a,builds=[a],fromPicker=false){
   const facts=el('div','facts');for(const [k,v] of [[a.iz?t('izzyReference'):a.fd?t('fdroidReference'):t('githubTag'),a.tag],[t('reportedSize'),!a.size?size(a.providerReleaseSize):''],[t('developer'),a.providerPublisher],[t('releaseType'),a.providerChannel],[t('file'),a.apkName],['Version Code',a.code],[t('publishedDate'),time(a.time)],[t('license'),a.license]]){
     if(v){const f=el('div','fact');f.append(el('small','',k),el('bdi','',v));facts.append(f);}
   }
+  for(const [k,v] of [[t('minSdk'),a.minSdk],[t('targetSdk'),a.targetSdk]])if(v){const f=el('div','fact');f.append(el('small','',k),el('bdi','','API '+v));facts.append(f);}
   if(facts.childElementCount)box.append(el('h3','',t('detailTechnical')),facts);
+  if(a.perms.length){
+    const d=el('details','sec'),list=el('div','perm-list');d.append(el('summary','',t('permissions')+' ('+a.perms.length+')'),el('p','',t('permissionsNote')));
+    for(const n of a.perms){const sys=n.startsWith('android.permission.');const c=el('bdi','perm'+(sys?'':' perm-custom'),sys?n.slice(19):n);c.title=n;c.dir='ltr';list.append(c);}
+    d.append(list);box.append(d);
+  }
   if(a.iz)section(box,t('distribution'),t('izzyDistributionNote'));
   if(a.fd)section(box,t('distribution'),t('fdroidDistributionNote'));
   if(a.variants.length&&(!a.beta||!a.downloadReview)){
