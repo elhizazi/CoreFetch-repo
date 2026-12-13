@@ -1,52 +1,53 @@
 # CoreFetch
 
-مستودع واحد: **بوت الفحص + فهرس التطبيقات + Worker ديال Cloudflare**. كل شيء كيتدار من GitHub Actions، وCloudflare كينشر الفهرس فصفحة الويب والتطبيق.
+[العربية](README.ar.md) · [Web store](https://corefetch.siwane.xyz/) · [Suggest an app](https://github.com/elhizazi1/CoreFetch-Community/issues/new?template=suggest.yml)
 
-> هاد النسخة للتجربة **بجانب** المتجر الحالي. ما كتمس لا `corefetch.siwane.xyz` ولا المستودع القديم. الفهرس الجديد خاصو يعدي من المقارنة قبل ما تبدل الرابط فالتطبيق.
+CoreFetch is a free, independent catalog of Android apps that work with [Shizuku](https://shizuku.rikka.app/). Every listed app is classified from its own APK: the manifest and the compiled code are inspected, and repository topics are only used to discover projects. The catalog links to each publisher's own release; CoreFetch does not host APKs.
 
-## كيفاش كيخدم
+## What is in this repository
+
+| Part | Where | What it does |
+| --- | --- | --- |
+| Scanner bot | `bot.py`, `*.py`, `ops/` | Discovers repositories, downloads stable APKs, checks signatures and Shizuku usage, writes the catalog. |
+| Web store | `site/` | Static store pages (list, details, usage, about, contact, privacy) built on the catalog. |
+| Worker | `cloudflare/` | Cloudflare Worker and D1: serves the site, watches releases, dispatches scans, optional moderation panel. |
+| Contract tool | `tools/catalog_contract.py` | Compares two catalogs and fails if a key or field was lost. |
+| Tests | `tests/`, `cloudflare/worker/*.test.mjs` | Python and Node test suites run on every push. |
+
+Published data lives on the `shizuku-catalog-data` branch (written by GitHub Actions only). `main` holds the code.
+
+## The catalog format
+
+`public/catalog.json` has the keys `schemaVersion`, `generatedAt`, `apps` and `providers`. App identity is the pair `package` and `distribution`. Field names are a stable contract used by the Android app: they are never renamed, and `tools/catalog_contract.py compare OLD NEW` is the judge.
+
+```bash
+python tools/catalog_contract.py describe public/catalog.json
+python tools/catalog_contract.py compare old.json new.json   # exit 1 on a breaking change
 ```
-GitHub Actions (هاد المستودع)                 Cloudflare Worker + D1
- ├─ فحص كامل (كل 6 ساعات)      ──▶  فرع البيانات shizuku-catalog-data  ──▶  /catalog.json  ──▶  الموقع والتطبيق
- ├─ فحص الإصدارات الجديدة  ◀── Worker (كل دقيقة، D1 كيحفظ الطابور)
- └─ فحص التطبيقات الجديدة  ◀── Worker
+
+## How Shizuku apps are classified
+
+1. The release APK is downloaded and its manifest is read (`ShizukuProvider`, Shizuku API permissions).
+2. The compiled code is searched for real Shizuku calls (permission request, binder, user service).
+3. Matching source code is used as supporting evidence.
+4. The result is `mandatory`, `optional`, `secondary`, or it is held for review. An app that only bundles the library without using it is not listed.
+
+Role declarations are accepted from the publisher's `shizu_store.json` (only when usage is verified) or from a reviewed community submission (see below).
+
+## Suggest an app
+
+Open an issue in [CoreFetch-Community](https://github.com/elhizazi1/CoreFetch-Community). After the owner approves it with `/approve https://github.com/OWNER/REPO [mandatory|optional|secondary]`, the bot scans it first. When the owner states the dependency type, it is recorded as a human review.
+
+## Develop
+
+```bash
+python -m pip install -r requirements.txt
+COREFETCH_VERIFY_APK_SIGNATURE=0 python -m unittest discover -s tests -q
+node --test tests/*.test.cjs cloudflare/worker/*.test.mjs
 ```
-- الفرع `main`: الكود. الفرع `shizuku-catalog-data`: **البيانات** (كتكتبو الـ Actions بوحدها، ما تلمسوش).
-- Cloudflare كينشر من الفرع `shizuku-catalog-data`.
 
-## الخطوات (بالترتيب)
+Never commit tokens, `.env` or `.dev.vars` files. Secrets belong in GitHub Actions secrets and Cloudflare Worker secrets only.
 
-**1. GitHub: ارفع الكود.** صاوب مستودع جديد، دير `git push` للفرع `main`. بعدها شوف أن workflow **Bot tests** خدام.
+## License
 
-**2. GitHub: الأسرار والمتغيرات.** عمر `SECRETS.template.txt` وحطها فـ **Settings ← Secrets and variables ← Actions** (الأسرار فـ Secrets والباقي فـ Variables). ما ديرش `COREFETCH_WRITES=true` حتى تكمل الخطوة 3.
-
-**3. Cloudflare: قاعدة D1.** **Storage & databases ← D1 ← Create database**، سميها مثلا `corefetch-test-db`. انسخ **Database ID** وحطو فـ `COREFETCH_D1_ID`.
-(اختياري: لوحة الإدارة والتعليقات كتحتاج جداول، شغل فـ **Console** محتوى `cloudflare/worker/moderation.sql`.)
-
-**4. GitHub: نسخ البيانات الحالية (مرة وحدة).** بدون هادي ما كاين فهرس. حط `COREFETCH_SEED_REPOSITORY` و`COREFETCH_SEED_TOKEN`، ومن **Actions ← Seed data ← Run workflow**. كيدير فرع `shizuku-catalog-data` من نسخة المستودع القديم، وما كيمسحش والو فالقديم، وكيرفض إلا كان الفرع موجود.
-
-**5. GitHub: جهز ملفات Cloudflare.** دير `COREFETCH_WRITES=true`، ومن **Actions ← CoreFetch Storefront ← Run workflow**. كيكتب `wrangler.jsonc` وملفات الـ Worker فـ `shizuku-catalog-data`.
-
-**6. Cloudflare: اربط الـ Worker.** **Workers & Pages ← Create ← Import a repository**: اختار هاد المستودع، **Production branch = `shizuku-catalog-data`**، الاسم نفس `COREFETCH_WORKER_NAME`. من بعد **Settings ← Variables and Secrets** زيد `COREFETCH_GITHUB_TOKEN`.
-
-**7. جرب الموقع.** حل `https://<اسم-الWorker>.<حسابك>.workers.dev`. خاصك تشوف المتجر.
-
-**8. قارن بالفهرس القديم.** **Actions ← Compare catalogs ← Run workflow**، وحط فـ `new_url`:
-`https://<اسم-الWorker>.<حسابك>.workers.dev/catalog.json`.
-النتيجة **PASS** = نفس الحقول والأنواع، وما ضاع حتى تطبيق. **FAIL** = ما تبدلش الرابط فالتطبيق.
-
-**9. شغل الفحص.** `COREFETCH_FULL_SCAN_SCHEDULE=true`، ومن **Actions ← CoreFetch catalog batches ← Run workflow**: `trigger_source=full-scan`، `publish_full_scan` **مطفي** (معاينة فقط)، وشوف الملخص. إلا سلات مزيان عاودو بـ `publish_full_scan` مفعل.
-
-**10. التشغيل التلقائي.** أولاً حط `COREFETCH_CRONS` = `on` (خاص مكان فاضي في حد 5 cron ديال Cloudflare Free، ولا خطة Paid). حول `COREFETCH_DISCOVERY_MODE` و`COREFETCH_FAST_RELEASE_MODE` من `observe` لـ `live`، ومن بعد دير push ولا شغل **CoreFetch Storefront** مرة أخرى باش تتحدث.
-
-**11. التطبيق.** غير ملي تعدي المقارنة وتجربو فنسخة **تجريبية** من التطبيق، بدل الرابط فالنسخة الحقيقية.
-
-## ضمانات
-- الفهرس الجديد **ما كيحيد حتى تطبيق** منشور. فحص ناقص بزاف (أقل من نصف التطبيقات) كيتم رفضو.
-- تطبيق ما كيتبدلش إلا إلا كان نفس **توقيع** APK، و`versionCode` ماشي أقل.
-- الحقول `package`, `repository`, `versionCode`, `apk`... **ما كتبدلش أسماؤها**؛ أداة `tools/catalog_contract.py` هي الحكم.
-- الـ Worker منسوخ **كما هو** من النسخة المنشورة حاليا عندك، ما بدلت فيه والو.
-
-## مشاكل معروفة
-- ما كاينش فحص Google Play. كاين غير ما كان فالفهرس (تطبيق يدوي + روابط مراجعة).
-- فحص F-Droid وIzzy يكون جزء من الفحص الكامل، وأول تشغيل كيتطلب وقت.
+No license file has been added yet. Until one is added, all rights are reserved by the author.
