@@ -320,20 +320,24 @@ function isAndroidTouchDevice(platform,ua,touchPoints){
   if(platform&&/^android$/i.test(platform.trim()))return true;
   return /\bandroid\b/i.test(ua)&&!/Windows NT|Macintosh|CrOS/i.test(ua);
 }
-function setNativeLink(app){
-  if(!detailPage)return;
-  const bar=by('openNativeBar'),anchor=by('openNativeLink'),hint=by('openNativeHint');
-  bar.hidden=true;hint.hidden=true;anchor.removeAttribute('href');
+function nativeHref(app){
   const ua=navigator.userAgent||'',platform=navigator.userAgentData?.platform||'';
-  if(!androidPackageId(app?.pk)||location.origin!=='https://corefetch.siwane.xyz'||!isAndroidTouchDevice(platform,ua,navigator.maxTouchPoints))return;
+  if(!androidPackageId(app?.pk)||location.origin!=='https://corefetch.siwane.xyz'||!isAndroidTouchDevice(platform,ua,navigator.maxTouchPoints))return '';
   const web=detailAddress(app);web.searchParams.set('open','unavailable');
   const native=new URL('/app/open',location.origin);native.search=web.search;native.searchParams.delete('open');
   // Chrome's explicit, user-clicked handoff works independently of app-link verification.
   // Browsers that do not advertise Chromium use the standard Android App Link instead.
-  anchor.href=/Chrome|Chromium/i.test(ua)
+  return /Chrome|Chromium/i.test(ua)
     ?'intent://'+native.host+native.pathname+native.search+
       '#Intent;scheme=https;package=xyz.siwane.shizucorefetch;S.browser_fallback_url='+encodeURIComponent(web.href)+';end'
     :native.href;
+}
+function setNativeLink(app){
+  if(!detailPage)return;
+  const bar=by('openNativeBar'),anchor=by('openNativeLink'),hint=by('openNativeHint');
+  bar.hidden=true;hint.hidden=true;anchor.removeAttribute('href');
+  const href=nativeHref(app);if(!href)return;
+  anchor.href=href;
   hint.hidden=new URLSearchParams(location.search).get('open')!=='unavailable';
   bar.hidden=false;
 }
@@ -614,10 +618,12 @@ function summaryBadges(a,builds=[a],{grid=true,shortPending=false}={}){
   w.append(state,platforms);return w;
 }
 function lrow(p){
-  const a=p.primary,b=el('button','lr'),t=el('span','t');b.type='button';b.style.setProperty('--h',a.hue);
+  const a=p.primary,b=el('button','lr'),tx=el('span','t');b.type='button';b.style.setProperty('--h',a.hue);
   const nm=el('b','',a.n),ds=el('small','',a.short||a.pk);nm.dir=ds.dir='auto';
-  t.append(nm,ds,meta(a),summaryBadges(a,p.builds,{grid:false}));
-  b.append(appIcon(a),t);b.setAttribute('aria-label',a.n);b.addEventListener('click',()=>openDetail(a,p.builds));return b;
+  tx.append(nm,ds,meta(a),summaryBadges(a,p.builds,{grid:false}));
+  b.append(appIcon(a),tx);b.setAttribute('aria-label',a.n);b.addEventListener('click',()=>openDetail(a,p.builds));
+  const nh=nativeHref(a);if(!nh)return b;
+  const w=el('div','lrw'),o=el('a','open-app',t('openInApp'));o.href=nh;o.setAttribute('aria-label',t('openInApp')+': '+a.n);w.append(b,o);return w;
 }
 function pcard(p,i){
   const a=p.primary,b=el('button','pc'),n=el('b','',a.n);n.dir='auto';b.type='button';b.style.setProperty('--h',a.hue);b.style.setProperty('--i',Math.min(i,8));
