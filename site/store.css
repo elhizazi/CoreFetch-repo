@@ -814,3 +814,7 @@ html[data-market-loading] :is(.top,.details-top,#heroStatic,.foot,#detail,#openN
 .badge.badge-platform,.badge.detail-github,.badge.mandatory,.badge.optional,.badge.secondary,.badge.unclassified{display:inline-flex;align-items:center}
 .cf-info-links a .cf-copy-en,.cf-info-links a .cf-copy-ar,.cf-info-links a .cf-copy-zh{line-height:1.2}
 @media(max-width:480px){.cf-info-links a:last-child:nth-child(odd){grid-column:1/-1}}
+.badge-stack.badge-grid .badge-capsule{display:flex;justify-content:center;align-items:center;text-align:center}
+.badge-grid .badge-capsule.mandatory,.badge-grid .badge-capsule.optional,.badge-grid .badge-capsule.secondary,.badge-grid .badge-capsule.unclassified{white-space:nowrap;padding-inline:2px}
+.badge-grid .badge-capsule.mandatory::before,.badge-grid .badge-capsule.optional::before,.badge-grid .badge-capsule.secondary::before,.badge-grid .badge-capsule.unclassified::before{inline-size:.72em;block-size:.72em;margin-inline-end:.15em}
+@media(max-width:390px){.badge-grid .badge-capsule.mandatory::before,.badge-grid .badge-capsule.optional::before,.badge-grid .badge-capsule.secondary::before,.badge-grid .badge-capsule.unclassified::before{display:none}}

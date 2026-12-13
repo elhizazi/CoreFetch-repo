@@ -1,7 +1,7 @@
 {
   "roleRequired": "Required",
   "roleOptional": "Optional",
-  "roleExtra": "Extra feature",
+  "roleExtra": "Secondary",
   "roleUnverified": "Unverified dependency",
   "sourceOpen": "Open source",
   "sourcePrivate": "No public source",
