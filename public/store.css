@@ -808,3 +808,5 @@ html[data-market-loading] :is(.top,.details-top,#heroStatic,.foot,#detail,#openN
 .perm-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .perm{display:inline-block;max-width:100%;padding:3px 9px;border:1px solid var(--line,#d5dbe6);border-radius:999px;font-size:.78rem;font-family:ui-monospace,monospace;overflow-wrap:anywhere;background:rgba(127,127,127,.07)}
 .perm-custom{opacity:.8;border-style:dashed}
+.lrw{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}.lrw .lr{flex:1;min-width:0;border-bottom:0}
+.open-app{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 12px;border-radius:999px;background:var(--brand);color:#04201c;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap}
