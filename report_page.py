@@ -77,15 +77,15 @@ def render(out, stats, apps):
 
     rows = []
     for x in apps:
-        role = x['shizukuRole']
-        kind = x['sourceType']
+        role = x.get("shizukuRole") or ""
+        kind = x.get("sourceType") or ""
         rows.append(
             f'<tr data-role="{esc(role)}" data-kind="{esc(kind)}">'
             f'<td><strong>{esc(x["name"])}</strong><small dir="ltr">{esc(x["package"])}</small></td>'
             f'<td data-l="نوع الاعتماد"><span class="badge r-{esc(role)}">{esc(ROLE_AR.get(role, role))}</span></td>'
             f'<td data-l="السورس">{esc(KIND_AR.get(kind, kind))}</td>'
-            f'<td data-l="الإصدار" dir="ltr">{esc(x["releaseTag"])}</td>'
-            f'<td>{link(x.get("releaseUrl"), "الإصدار")} {link(x["apk"].get("download"), "APK")}</td></tr>')
+            f'<td data-l="الإصدار" dir="ltr">{esc(x.get("releaseTag") or x.get("version") or "")}</td>'
+            f'<td>{link(x.get("releaseUrl"), "الإصدار")} {link((x.get("apk") or {}).get("download"), "APK")}</td></tr>')
 
     count = stats['sourceTypes']
     roles = stats.get('roles', {})
