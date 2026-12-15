@@ -10,11 +10,14 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 API = 'https://gitlab.com/api/v4'
 TOPICS = ('shizuku', 'shizuku-api', 'rikka-shizuku')
 SEARCH = ('shizuku',)
 APK_HINTS = ('.apk',)
+DEADLINE = time.time() + 540  # stop checking releases after 9 minutes
+MAX_RELEASE_CHECKS = 400
 
 
 def get(path):
@@ -24,7 +27,7 @@ def get(path):
         request.add_header('PRIVATE-TOKEN', token)
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(request, timeout=30) as response:
+            with urllib.request.urlopen(request, timeout=20) as response:
                 return json.load(response)
         except urllib.error.HTTPError as error:
             if error.code == 429 and attempt < 2:
@@ -66,14 +69,24 @@ def main():
     for text in SEARCH:
         for p in projects('search=' + urllib.parse.quote(text)):
             seen.setdefault(p['id'], dict(p, via='search:' + text))
-    rows = []
-    for p in seen.values():
-        tag = release_has_apk(p['id'])
-        rows.append({'path': p['path_with_namespace'], 'via': p['via'], 'stars': p.get('star_count', 0),
-                     'lastActivity': (p.get('last_activity_at') or '')[:10], 'releaseWithApk': tag})
+    print(f'Found {len(seen)} candidate projects; checking releases...', flush=True)
+    ordered = sorted(seen.values(), key=lambda p: (not p['via'].startswith('topic'), p.get('last_activity_at') or ''), reverse=False)
+    ordered = [p for p in ordered if p['via'].startswith('topic')] + sorted(
+        [p for p in ordered if not p['via'].startswith('topic')], key=lambda p: p.get('last_activity_at') or '', reverse=True)
+    checked = ordered[:MAX_RELEASE_CHECKS]
+
+    def check(p):
+        tag = release_has_apk(p['id']) if time.time() < DEADLINE else None
+        return {'path': p['path_with_namespace'], 'via': p['via'], 'stars': p.get('star_count', 0),
+                'lastActivity': (p.get('last_activity_at') or '')[:10], 'releaseWithApk': tag or '',
+                'checked': tag is not None}
+    with ThreadPoolExecutor(6) as pool:
+        rows = list(pool.map(check, checked))
+    skipped = len(ordered) - len(checked)
     rows.sort(key=lambda r: (not r['releaseWithApk'], -r['stars']))
     with_apk = [r for r in rows if r['releaseWithApk']]
-    lines = [f'# GitLab probe', '', f'- Projects found: **{len(rows)}**',
+    unchecked = skipped + sum(1 for r in rows if not r['checked'])
+    lines = [f'# GitLab probe', '', f'- Projects found: **{len(seen)}** (releases not checked for {unchecked})',
              f'- With an APK attached to a release: **{len(with_apk)}**', '',
              '| Project | Found by | Stars | Last activity | Release with APK |', '| --- | --- | ---: | --- | --- |']
     lines += [f"| {r['path']} | {r['via']} | {r['stars']} | {r['lastActivity']} | {r['releaseWithApk'] or '-'} |"
