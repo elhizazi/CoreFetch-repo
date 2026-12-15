@@ -16,11 +16,16 @@ API = 'https://gitlab.com/api/v4'
 TOPICS = ('shizuku', 'shizuku-api', 'rikka-shizuku')
 SEARCH = ('shizuku',)
 APK_HINTS = ('.apk',)
-DEADLINE = time.time() + 540  # stop checking releases after 9 minutes
+DEADLINE = time.time() + 420  # stop checking releases after 7 minutes
 MAX_RELEASE_CHECKS = 400
 
 
+RATE_LIMITED = []
+
+
 def get(path):
+    if time.time() > DEADLINE and '/releases' in path:
+        return None
     request = urllib.request.Request(API + path, headers={'User-Agent': 'CoreFetch-probe'})
     token = os.environ.get('COREFETCH_GITLAB_TOKEN')
     if token:
@@ -31,7 +36,8 @@ def get(path):
                 return json.load(response)
         except urllib.error.HTTPError as error:
             if error.code == 429 and attempt < 2:
-                time.sleep(int(error.headers.get('Retry-After', '5')))
+                RATE_LIMITED.append(path)
+                time.sleep(min(int(error.headers.get('Retry-After', '5') or 5), 10))
                 continue
             if error.code in (401, 403, 404):
                 return None
@@ -80,13 +86,18 @@ def main():
         return {'path': p['path_with_namespace'], 'via': p['via'], 'stars': p.get('star_count', 0),
                 'lastActivity': (p.get('last_activity_at') or '')[:10], 'releaseWithApk': tag or '',
                 'checked': tag is not None}
-    with ThreadPoolExecutor(6) as pool:
-        rows = list(pool.map(check, checked))
+    rows = []
+    with ThreadPoolExecutor(4) as pool:
+        for done, row in enumerate(pool.map(check, checked), 1):
+            rows.append(row)
+            if done % 20 == 0:
+                print(f'  checked {done}/{len(checked)} (rate-limited calls so far: {len(RATE_LIMITED)})', flush=True)
     skipped = len(ordered) - len(checked)
     rows.sort(key=lambda r: (not r['releaseWithApk'], -r['stars']))
     with_apk = [r for r in rows if r['releaseWithApk']]
+    print(f'Rate-limited calls: {len(RATE_LIMITED)}', flush=True)
     unchecked = skipped + sum(1 for r in rows if not r['checked'])
-    lines = [f'# GitLab probe', '', f'- Projects found: **{len(seen)}** (releases not checked for {unchecked})',
+    lines = [f'# GitLab probe', '', f'- Projects found: **{len(seen)}** (releases not checked for {unchecked}; rate-limited calls: {len(RATE_LIMITED)})',
              f'- With an APK attached to a release: **{len(with_apk)}**', '',
              '| Project | Found by | Stars | Last activity | Release with APK |', '| --- | --- | ---: | --- | --- |']
     lines += [f"| {r['path']} | {r['via']} | {r['stars']} | {r['lastActivity']} | {r['releaseWithApk'] or '-'} |"
