@@ -1,0 +1,92 @@
+"""Read-only probe: how many Shizuku-related Android projects does GitLab host?
+
+Prints a Markdown summary and writes gitlab-probe.json. It changes nothing in the catalog.
+Optional COREFETCH_GITLAB_TOKEN (read_api) raises the rate limit.
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+API = 'https://gitlab.com/api/v4'
+TOPICS = ('shizuku', 'shizuku-api', 'rikka-shizuku')
+SEARCH = ('shizuku',)
+APK_HINTS = ('.apk',)
+
+
+def get(path):
+    request = urllib.request.Request(API + path, headers={'User-Agent': 'CoreFetch-probe'})
+    token = os.environ.get('COREFETCH_GITLAB_TOKEN')
+    if token:
+        request.add_header('PRIVATE-TOKEN', token)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code == 429 and attempt < 2:
+                time.sleep(int(error.headers.get('Retry-After', '5')))
+                continue
+            if error.code in (401, 403, 404):
+                return None
+            raise
+    return None
+
+
+def projects(query):
+    found, page = [], 1
+    while page <= 5:
+        rows = get(f'/projects?{query}&per_page=100&page={page}&simple=true&visibility=public&archived=false') or []
+        found.extend(rows)
+        if len(rows) < 100:
+            break
+        page += 1
+    return found
+
+
+def release_has_apk(project_id):
+    rows = get(f'/projects/{project_id}/releases?per_page=3') or []
+    for release in rows:
+        links = (release.get('assets') or {}).get('links') or []
+        sources = (release.get('assets') or {}).get('sources') or []
+        names = [str(x.get('name', '')) + str(x.get('url', '')) for x in links + sources]
+        if any(any(h in n.lower() for h in APK_HINTS) for n in names):
+            return release.get('tag_name') or 'release'
+    return ''
+
+
+def main():
+    seen = {}
+    for topic in TOPICS:
+        for p in projects('topic=' + urllib.parse.quote(topic)):
+            seen.setdefault(p['id'], dict(p, via='topic:' + topic))
+    for text in SEARCH:
+        for p in projects('search=' + urllib.parse.quote(text)):
+            seen.setdefault(p['id'], dict(p, via='search:' + text))
+    rows = []
+    for p in seen.values():
+        tag = release_has_apk(p['id'])
+        rows.append({'path': p['path_with_namespace'], 'via': p['via'], 'stars': p.get('star_count', 0),
+                     'lastActivity': (p.get('last_activity_at') or '')[:10], 'releaseWithApk': tag})
+    rows.sort(key=lambda r: (not r['releaseWithApk'], -r['stars']))
+    with_apk = [r for r in rows if r['releaseWithApk']]
+    lines = [f'# GitLab probe', '', f'- Projects found: **{len(rows)}**',
+             f'- With an APK attached to a release: **{len(with_apk)}**', '',
+             '| Project | Found by | Stars | Last activity | Release with APK |', '| --- | --- | ---: | --- | --- |']
+    lines += [f"| {r['path']} | {r['via']} | {r['stars']} | {r['lastActivity']} | {r['releaseWithApk'] or '-'} |"
+              for r in rows[:150]]
+    text = '\n'.join(lines) + '\n'
+    print(text)
+    with open('gitlab-probe.json', 'w', encoding='utf-8') as handle:
+        json.dump(rows, handle, ensure_ascii=False, indent=1)
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as handle:
+            handle.write(text)
+
+
+if __name__ == '__main__':
+    sys.exit(main())
