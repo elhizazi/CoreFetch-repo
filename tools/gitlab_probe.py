@@ -39,9 +39,15 @@ def get(path):
                 RATE_LIMITED.append(path)
                 time.sleep(min(int(error.headers.get('Retry-After', '5') or 5), 10))
                 continue
-            if error.code in (401, 403, 404):
-                return None
-            raise
+            if error.code in (500, 502, 503, 504) and attempt < 2:
+                time.sleep(2)
+                continue
+            return None
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+            if attempt < 2:
+                time.sleep(2)
+                continue
+            return None
     return None
 
 
