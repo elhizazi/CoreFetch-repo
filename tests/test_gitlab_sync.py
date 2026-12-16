@@ -58,3 +58,12 @@ class GitlabSyncTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class FlagTests(unittest.TestCase):
+    def test_true_and_on_both_enable(self):
+        import os
+        for value, expected in (('on', True), ('true', True), ('TRUE', True), ('off', False), ('', False)):
+            os.environ['COREFETCH_GITLAB'] = value
+            self.assertEqual(G.enabled(), expected, value)
+        os.environ.pop('COREFETCH_GITLAB')

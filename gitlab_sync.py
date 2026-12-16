@@ -1,4 +1,4 @@
-"""Optional GitLab provider. Off unless COREFETCH_GITLAB=on.
+"""Optional GitLab provider. Off unless COREFETCH_GITLAB is on (or true).
 
 Reuses the read-only preview analysis (gitlab_scan). Every APK is downloaded, signature-verified and run
 through the same role rules as GitHub releases. Verified Shizuku apps become catalog rows with
@@ -20,7 +20,7 @@ NEW_DOWNLOADS = 12
 
 
 def enabled():
-    return os.environ.get('COREFETCH_GITLAB', '').strip().lower() == 'on'
+    return os.environ.get('COREFETCH_GITLAB', '').strip().lower() in ('on', 'true', '1', 'yes')
 
 
 def release_url(project, tag):
