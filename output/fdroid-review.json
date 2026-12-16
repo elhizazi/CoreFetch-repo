@@ -460,7 +460,10 @@
     },
     {
       "package": "com.keithvassallo.ncmediaprovider",
-      "status": "new_needs_role_review",
+      "status": "existing_or_variant",
+      "matches": [
+        "com.keithvassallo.ncmediaprovider"
+      ],
       "name": "NC Media Provider",
       "version": "0.1.2",
       "source": "https://github.com/keithvassallomt/nc-media-provider",

@@ -674,16 +674,16 @@
   },
   {
     "name": "DualMonetFileManager",
-    "shortDescription": "双栏莫奈文件管理器 — Material 3 Monet 双栏 Android 文件管理、Shizuku/Dhizuku 特权、APK/DEX/ARSC/AXML 逆向与翻译插件工具箱",
-    "longDescription": "双栏莫奈文件管理器 — Material 3 Monet 双栏 Android 文件管理、Shizuku/Dhizuku 特权、APK/DEX/ARSC/AXML 逆向与翻译插件工具箱",
-    "changelog": "### 双栏莫奈文件（DualMonet File Manager）v1.0.24 (Build 25)\r\n- 3.49 MB R8 深度裁剪单 DEX Release 构建\r\n- 修复照片/视频/音频分享卡死与 `FileProvider` 路径缺失问题，内置音频面板新增直享按钮\r\n- 分类过滤栏支持多选标签叠加与点击取消选中\r\n- 完整支持 Shizuku / Dhizuku、SAF `Android/data`、ZIP/7Z/TAR/RAR、APK/ARSC/DEX/Smali 逆向及独立插件库 `plugin-repo/`",
+    "shortDescription": "现代 Material 3 莫奈动态取色 × MT 风格双栏高效操控 × APK 逆向与独立翻译插件生态",
+    "longDescription": "现代 Material 3 莫奈动态取色 × MT 风格双栏高效操控 × APK 逆向与独立翻译插件生态\n\n🤖 本项目由 Google Gemini（Gemini Agent） 开发构建，由 @huztr 策划维护与实机验证\n\n原生支持 ZIP（含 AES 加密）、7Z、TAR（.gz / .bz2 / .xz）、RAR\n\n解压弹窗支持「解压到当前目录 / 文件夹」及「基于另一窗口路径」\n\nAPK 深度检视：基于 apksig 校验 V1/V2/V3/V3.1 签名与 X.509 证书指纹，支持加固特征识别\n\n分包处理：支持 .apks / .xapk / .apkm 安装、合并与重签名\n\nAXML &amp; ARSC：二进制 AndroidManifest.xml 反编译、resources.arsc 字符串编辑与翻译模式\n\nDEX &amp; Smali：基于 smali/dexlib2 支持多 DEX 编辑、字符串池检索、Smali 互转与批量汉化\n\n打开 App 左侧抽屉 → `工具` → `插件` → `插件仓库`，添加以下订阅 URL 即可在线浏览、一键安装与更新：\n\nhttps://raw.githubusercontent.com/huztr/DualMonetFileManager/main/plugin-repo/index.json\n\nUI[\"🎨 Jetpack Compose UI\\nMaterial 3 Monet · 双栏视图\\n多选过滤 · 媒体/Hex/SQLite 查看器\"]\n\nVM[\"🧠 MainViewModel & State\\n双窗状态机 · 目录缓存 · 任务进度\"]",
+    "changelog": "### 双栏莫奈文件（DualMonet File Manager）v1.0.25 (Build 26)\r\n\r\n#### ✨ 新特性与交互升级\r\n- **新增 Root (`su`) 权限接口（Root / Shizuku / Dhizuku 三通道并存）**：\r\n  - 兼容 Magisk / KernelSU / APatch / SuperSU，自动协商 `su --mount-master` / `su -mm` 全局挂载命名空间，直访 `/`、`/data`、`/system`、`Android/data` 与 `chmod` / Root Shell。\r\n  - 设置页新增独立 Root 授权与断开卡片；APK 安装弹窗与长按工具菜单支持 Root (UID 0) 单包及分包静默安装（支持 `-r` / `-d` / `-g`）。\r\n- **主页上滑「最近 / 书签」1:1 实时跟手**：从底部操作栏上滑或展开后拖动栏框横条/标题栏，栏框顶部实时跟随手指位置并支持自由停靠与快速上抛/下滑收起。\r\n- **已安装应用改为拖动全屏**：移除顶部横条点击切换全屏，改为上下拖动顶部横条/标题栏平滑跟手展开至全屏或拖回半屏，保留列表下滑不关闭与点击外部关闭。\r\n- **设置页改为全屏仅返回键退出**：移除设置页面的下滑关闭与外部点击关闭手势，固定顶部返回按钮并仅通过返回键退出。\r\n\r\n#### 📦 安装包信息\r\n- 文件：`DualMonetFileManager-v1.0.25-release.apk`（3.50 MB · R8 单 DEX 裁剪 · 40/40 单元测试通过）\r\n- SHA-256：`A89D9B9A268395FC73C2820C54578EE9B05AEBD98993E4680D1A44A1382C6A29`",
     "icon": null,
-    "banner": null,
+    "banner": "https://raw.githubusercontent.com/huztr/DualMonetFileManager/606c3ab3d6ee492829b6c3fe6478f89cb670843b/assets/banner.svg",
     "declaredRequiresShizuku": null,
     "sources": {
-      "name": "README",
       "shortDescription": "README",
       "longDescription": "README",
+      "banner": "repository asset",
       "changelog": "GitHub Release"
     },
     "package": "com.dualmonet.filemanager",
@@ -699,33 +699,33 @@
         "Shizuku legacy permission"
       ],
       "dexCalls": [
-        "Lcom/dualmonet/filemanager/shizuku/H;->invokeSuspend",
+        "Lcom/dualmonet/filemanager/shizuku/N;->invokeSuspend",
         "Lcom/dualmonet/filemanager/shizuku/PrivilegedPackageInstaller;->createWrappedInstaller",
         "Lcom/dualmonet/filemanager/shizuku/PrivilegedPackageInstaller;->createWrappedInstaller$lambda$14",
-        "Lcom/dualmonet/filemanager/shizuku/h;->run",
-        "Lcom/dualmonet/filemanager/shizuku/m;->run"
+        "Lcom/dualmonet/filemanager/shizuku/m;->run",
+        "Lcom/dualmonet/filemanager/shizuku/r;->run"
       ],
       "otherEngines": {
         "dhizuku": [
-          "Lcom/dualmonet/filemanager/shizuku/A;->invokeSuspend"
+          "Lcom/dualmonet/filemanager/shizuku/F;->invokeSuspend"
         ]
       },
       "dexComplete": true,
       "roleBasis": "Other runtime engine detected; functional scope is inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRnIDAABXRUJQVlA4IGYDAABQGgCdASqwALAAPj0cjEMiIiGXDlQ8IAPEtLdur7eRxlIAAvWPyr/VesLXO/4D5VfZ0u9bjX9MdJP4waJ7/d+oNnq/oBnKH+3KopGq+o2hUdU/rj839wdXooHfgBrgZP/V0PZbzGotxRAMYpqE9hpHOZzRRkxIhecckkux1bbnKfAVmXQybZ7kfxzMiXLviaqYJX9TA2V9WNUYZORFOdJZaCNCQPmY8tArHWF14KiTMVTFHTv/q/BQ7cfTuZQnTqID1V4pTHiDCmwHhJZ+8lvg9Ltlgwemo2hUdOAA/vD6b60iGd/wbJFOHgAAAhuQ253GzQkWtBJT1mtqWQQv2QPEggMQtmkfBHeTN1jo6gMHGtSI9jvTw8QTg0z991Am7q78/uAiLEC7BswQveoRJHSVok7GEaWoSsp1cedU2ZT6WM3ZsPVbEzeT8yV1WtEkyPhH8f4wvomQshcXslwgeJ4rp/ZuoIO4ppS6pMAAbXowwEmxlhuBmDSu32Rj3DzKUCSYhAQZNucm9kVN6Id9FwS2CBgCgsAhdsyRRjf2B+Jqzzgazex+4Ii27keQpN5gMDsxta30gV5FmFyRH8T6w4Wf/h7wv7ZpZeTIy9Jqt4agSoZ4+aywRL+ZSHRRCpp52kHFPmEZYkk7hAHDViRaIsWUbfbdyng2m4b613sgWJU1/1cR11hGQORBm43eLxD4lYoxdaGc8KSwKFOXFPzHbtuN50iZaVA39Xq9hWynhwFYzIXlD7dIZFSCqLjTLJb5Xa/wj/Ij2Mkv6wiSi6ggCrPLb1u5+ZZfwyehs+pVZ2aT6wTi5pBcrVOU93vktiXEGUDD5I0CD1IEnDk8+4rU5XgAU5kHfIClmiy3tgq7WrbtREUTl7ntE9rjUV9Rqpx5fReDkQeMHxKygYSbNcLKGWOjs9wN7jsMBkOs8O4uNk17ZUUskI35W9+Y0GwTvMF083MvrEnmuB9XqfhlqS2sgLFrUhsQqTIKBdehGyqQvHFjHjJMpvy7SQOtZQqn5dDuqkYgo7nokjM3G34+z9Z9o6kMWSCtP1L64Pid/PQXDW/PmxpTROSP7hgCE8a06MhA296LU+kYSplT8IcQvRJk2bgNh3+pG+Agc76ygf+gCwMM92BEo3JGxAjH2kuy1YrrTAAAAAAAAAA=",
-    "releaseTag": "v1.0.24",
-    "version": "1.0.24",
-    "versionName": "1.0.24",
-    "versionCode": "25",
-    "releaseUrl": "https://github.com/huztr/DualMonetFileManager/releases/tag/v1.0.24",
-    "publishedAt": "2026-12-15T15:56:19Z",
+    "releaseTag": "v1.0.25",
+    "version": "1.0.25",
+    "versionName": "1.0.25",
+    "versionCode": "26",
+    "releaseUrl": "https://github.com/huztr/DualMonetFileManager/releases/tag/v1.0.25",
+    "publishedAt": "2026-12-16T11:57:01Z",
     "apk": {
-      "name": "DualMonetFileManager_v1.0.24_b25_20261214_210950_release.apk",
-      "id": 885880989,
-      "download": "https://github.com/huztr/DualMonetFileManager/releases/download/v1.0.24/DualMonetFileManager_v1.0.24_b25_20261214_210950_release.apk",
-      "size": 3657866,
-      "sha256": "608d07bc9c06af259f5f996f219ba4bc53a54369f19db11920f99bb69c01ee31",
+      "name": "DualMonetFileManager-v1.0.25-release.apk",
+      "id": 890250693,
+      "download": "https://github.com/huztr/DualMonetFileManager/releases/download/v1.0.25/DualMonetFileManager-v1.0.25-release.apk",
+      "size": 3674250,
+      "sha256": "a89d9b9a268395fc73c2820c54578ee9b05aebd98993e4680d1a44a1382c6a29",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "1b3b8f7d72fe5ccc5be54a9601f3a6ac42f464309a603b6d65f0cf7bc0bbaa26"
@@ -775,10 +775,69 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 7
+      "downloadCount": 2
     },
-    "variants": [],
-    "publisherMetadataMatched": false,
+    "variants": [
+      {
+        "name": "DualMonetFileManager_v1.0.25_b26_20261216_195307_release.apk",
+        "id": 890251160,
+        "download": "https://github.com/huztr/DualMonetFileManager/releases/download/v1.0.25/DualMonetFileManager_v1.0.25_b26_20261216_195307_release.apk",
+        "size": 3674250,
+        "sha256": "a89d9b9a268395fc73c2820c54578ee9b05aebd98993e4680d1a44a1382c6a29",
+        "versionCode": "26",
+        "versionName": "1.0.25",
+        "signatureStatus": "verified",
+        "signerSha256Set": [
+          "1b3b8f7d72fe5ccc5be54a9601f3a6ac42f464309a603b6d65f0cf7bc0bbaa26"
+        ],
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "android.permission.QUERY_ALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.READ_EXTERNAL_STORAGE",
+            "maxSdk": 32
+          },
+          {
+            "name": "android.permission.READ_MEDIA_AUDIO"
+          },
+          {
+            "name": "android.permission.READ_MEDIA_IMAGES"
+          },
+          {
+            "name": "android.permission.READ_MEDIA_VIDEO"
+          },
+          {
+            "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+            "maxSdk": 29
+          },
+          {
+            "name": "com.dualmonet.filemanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "com.rosan.dhizuku.permission.API"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 26,
+        "targetSdkVersion": 35,
+        "downloadCount": 1
+      }
+    ],
     "githubStars": 0
   },
   {
@@ -891,7 +950,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 34
+      "downloadCount": 35
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -1177,7 +1236,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 75
+      "downloadCount": 79
     },
     "variants": [],
     "publisherMetadataMatched": false,
