@@ -21,7 +21,7 @@ def release_index(data):
         url = app.get("releaseUrl") or ""
         if app.get("shizukuRole") not in ("mandatory", "optional", "secondary"):
             continue
-        if app.get("distribution") in ("fdroid","izzy","google_play"):
+        if app.get("distribution") in ("fdroid","izzy","gitlab","google_play"):
             continue
         if not isinstance(repo,str) or not _RELEASE_REPO.fullmatch(repo) or repo.rsplit("/",1)[1] in (".",".."):
             continue

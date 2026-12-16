@@ -87,6 +87,10 @@ def build(state, apps):
     queue.sort(key=lambda r: r['repository'].casefold())
     packages = {str(a.get('package', '')) for a in apps}
     hidden = unconfirmed(repos, packages, published) if SHOW_UNCONFIRMED else []
+    if SHOW_UNCONFIRMED and (state.get('gitlab') or {}).get('results'):
+        import gitlab_sync
+        taken = packages | {r['package'] for r in hidden}
+        hidden = hidden + gitlab_sync.unconfirmed(state['gitlab'], taken)
     return {'queueApps': queue[:LIMIT] if SHOW_QUEUE else [], 'noApkApps': no_apk[:LIMIT] if SHOW_NO_APK else [],
             'unconfirmedApps': hidden[:LIMIT]}
 

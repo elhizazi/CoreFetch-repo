@@ -76,6 +76,8 @@ jobs:
           CF_DISCOVERY: ${{ inputs.discovery_repo }}
           GH_TOKEN: ${{ github.token }}
           COREFETCH_REQUIRE_APK_SIGNATURE: '1'
+          COREFETCH_GITLAB: ${{ vars.COREFETCH_GITLAB }}
+          COREFETCH_GITLAB_TOKEN: ${{ secrets.COREFETCH_GITLAB_TOKEN }}
         run: |
           set -euo pipefail
           umask 077

@@ -147,7 +147,8 @@ def candidates(client):
 def analyse(client, project, release, link):
     import bot  # the same analyzer and role rules as GitHub releases
     from apk_signatures import verify_signers, signing_fields
-    row = {'project': project['path_with_namespace'], 'projectId': project['id'], 'stars': project.get('star_count', 0),
+    row = {'project': project['path_with_namespace'], 'name': project.get('name'), 'description': project.get('description'),
+           'released': release.get('released_at'), 'projectId': project['id'], 'stars': project.get('star_count', 0),
            'tag': release.get('tag_name'), 'asset': link['name'], 'url': link['url']}
     with tempfile.TemporaryDirectory() as folder:
         path = Path(folder) / 'app.apk'
@@ -159,6 +160,9 @@ def analyse(client, project, release, link):
         binary.update(signing_fields(verified))
     row.update(package=binary.get('package'), versionName=binary.get('versionName'),
                signature=binary.get('signatureStatus'), manifest=binary.get('manifest'),
+               versionCode=binary.get('versionCode'), signers=binary.get('signerSha256Set') or [],
+               sdk={k: binary[k] for k in ('minSdkVersion', 'targetSdkVersion') if isinstance(binary.get(k), int)},
+               permissions=binary.get('manifestPermissions') or [], size=binary.get('size') or None,
                calls=sorted(binary.get('calls') or [])[:12], dexComplete=binary.get('dexComplete'))
     role, evidence = bot.role({'modules': {}}, binary, {})
     row['role'] = role

@@ -36,7 +36,22 @@ def secure_url(value, download=False):
         return None
     return value
 
+GITLAB_PATH=re.compile(r'/[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+')
+
+def gitlab_url(value,download):
+    if not secure_url(value):
+        return None
+    p=urlsplit(value)
+    if p.netloc!='gitlab.com' or p.query or p.fragment or p.port or '..' in p.path or '//' in p.path:
+        return None
+    if download:
+        return value if p.path.lower().endswith('.apk') and GITLAB_PATH.fullmatch(p.path) else None
+    head,sep,tag=p.path.partition('/-/releases/')
+    return value if sep and tag and '/' not in tag and GITLAB_PATH.fullmatch(head) else None
+
 def distribution_url(value,package,download=False,source='fdroid'):
+    if source=='gitlab':
+        return gitlab_url(value,download) if re.fullmatch(r'[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z0-9_]+)+',package) else None
     if source not in ('fdroid','izzy'):
         return None
     if not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+',package) or not secure_url(value):
@@ -93,7 +108,7 @@ def build(source, dest):
             if value:=web_art(row.get(key)):
                 app[key]=value
         distribution=row.get("distribution")
-        external=distribution in ("fdroid","izzy")
+        external=distribution in ("fdroid","izzy","gitlab")
         pkg=row["package"] if external else None
         if external:app["distribution"]=distribution
         if value:=(distribution_url(row.get("releaseUrl"),pkg,source=distribution) if external else secure_url(row.get("releaseUrl"),True)):

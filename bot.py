@@ -1436,6 +1436,19 @@ def refresh_fdroid(st,source='fdroid'):
         print(source+' refresh skipped: '+type(e).__name__,file=sys.stderr)
 
 
+def refresh_gitlab(st):
+    """Optional GitLab provider (COREFETCH_GITLAB=on). Keeps the last results if GitLab is unreachable."""
+    import gitlab_sync
+    if not gitlab_sync.enabled():
+        return
+    old=st.get('gitlab') or {}
+    try:
+        st['gitlab']=gitlab_sync.refresh(old)
+    except (OSError,ValueError,KeyError,subprocess.SubprocessError) as e:
+        st['gitlab']={**old,'stats':{**old.get('stats',{}),'status':'cached' if old.get('results') else 'unavailable','error':type(e).__name__}}
+        print('gitlab refresh skipped: '+type(e).__name__,file=sys.stderr)
+
+
 def coverage_checkpoint(st,run):
     def window(track):
         pending=track.get('jobs') or []
@@ -1557,6 +1570,10 @@ def emit(st,out,run,repo_renames=None):
         source_data[source]=data
         source_stats[source]={**data.get('stats',{}),'active':len(rows)}
     apps=distribution_choices(apps,signed_options)
+    if st.get('gitlab',{}).get('results'):
+        import gitlab_sync
+        taken={a['package'] for a in apps}|{p['package'] for p in fdroid_overlap_rows(st)[1]}
+        apps.extend(gitlab_sync.rows(st['gitlab'],taken))
     fdroid_stats,izzy_stats=source_stats['fdroid'],source_stats['izzy']
     visible_pending={}
     known={a['package'] for a in apps}
@@ -1756,6 +1773,7 @@ def main():
             refresh_fdroid(st)
         if args.izzy:
             refresh_fdroid(st,'izzy')
+        refresh_gitlab(st)
         emit(st,root/'output',run,repo_renames)
         save(state,st)
     return 2 if run['status'].startswith('Run stopped') else 0
