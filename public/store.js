@@ -84,7 +84,7 @@ addEventListener('pagehide',()=>{
 });
 const count=new Intl.NumberFormat(language),collator=new Intl.Collator(language,{numeric:true,sensitivity:'base'});
 const stamp=new Intl.DateTimeFormat(language,{dateStyle:'medium'});
-let catalog=null,pendingCatalog=[],betaCatalog=[],statusCatalog=[],queueCatalog=[],noApkCatalog=[],providerCatalog=[],limit=24,generationTime=null,roleFilter='';
+let catalog=null,pendingCatalog=[],betaCatalog=[],statusCatalog=[],queueCatalog=[],noApkCatalog=[],unconfirmedCatalog=[],providerCatalog=[],limit=24,generationTime=null,roleFilter='';
 const roleButtons=Array.from(by('roleFilters')?.querySelectorAll('[data-role]')||[]);
 function setRole(value){
   roleFilter=value;
@@ -139,7 +139,7 @@ function adapt(x){
   const apt=rec(a.apk), providedRole=str(a.shizukuRole),providedSource=str(a.sourceType);
   const fd=a.distribution==='fdroid',iz=a.distribution==='izzy',play=playListing(a.googlePlay),playOnly=a.distribution==='google_play'&&!!play,n=str(a.name)||pk,role=has(labelRole,providedRole)?providedRole:'unclassified',source=has(labelSource,providedSource)?providedSource:'source_unverified';
   let long,short,log;
-  const o={pk,n,role,source,fd,iz,play,playOnly,beta:a.betaRelease===true,statusOnly:a.statusOnly===true,queued:a.queued===true,noApk:a.noApk===true,awaitingStable:a.awaitingStable===true,publisherMetadataDeclared:a.publisherMetadataDeclared===true,providerKind:['official','fork'].includes(a.providerKind)?a.providerKind:'',providerNote:clean(a.providerNote).slice(0,300),providerPublisher:str(a.providerPublisher),providerChannel:a.providerChannel==='rc'?t('releaseCandidate'):'',providerReleaseSize:bytes(a.providerReleaseSize),pendingReview:a.pendingReview===true,usageNotes:rec(a.usageNotes),otherReviewReleases:Array.isArray(a.otherReviewReleases)?a.otherReviewReleases.slice(0,20).map(rec):[],roleSource:['publisher','release_docs'].includes(a.roleSource)?a.roleSource:'',usageScope:rec(a.shizukuUsageScope),publisherMetadataMatched:a.publisherMetadataMatched===true,hue:hue(pk),get short(){return short??=shortOf(a,()=>o.long);},get long(){return long??=clean(a.longDescription);},get log(){return log??=clean(a.changelog);},repo:str(a.repository),
+  const o={pk,n,role,source,fd,iz,play,playOnly,beta:a.betaRelease===true,statusOnly:a.statusOnly===true,queued:a.queued===true,noApk:a.noApk===true,unconfirmed:a.unconfirmed===true,awaitingStable:a.awaitingStable===true,publisherMetadataDeclared:a.publisherMetadataDeclared===true,providerKind:['official','fork'].includes(a.providerKind)?a.providerKind:'',providerNote:clean(a.providerNote).slice(0,300),providerPublisher:str(a.providerPublisher),providerChannel:a.providerChannel==='rc'?t('releaseCandidate'):'',providerReleaseSize:bytes(a.providerReleaseSize),pendingReview:a.pendingReview===true,usageNotes:rec(a.usageNotes),otherReviewReleases:Array.isArray(a.otherReviewReleases)?a.otherReviewReleases.slice(0,20).map(rec):[],roleSource:['publisher','release_docs'].includes(a.roleSource)?a.roleSource:'',usageScope:rec(a.shizukuUsageScope),publisherMetadataMatched:a.publisherMetadataMatched===true,hue:hue(pk),get short(){return short??=shortOf(a,()=>o.long);},get long(){return long??=clean(a.longDescription);},get log(){return log??=clean(a.changelog);},repo:str(a.repository),
     version:str(a.versionName)||str(a.version)||str(a.releaseTag),tag:str(a.releaseTag),license:str(a.license),code:['string','number'].includes(typeof a.versionCode)?String(a.versionCode):'',
     downloadReview:a.downloadReview===true,certificate:signerSet(apt),otherDistributions:!playOnly&&Array.isArray(a.otherDistributions)?a.otherDistributions.slice(0,2).map(v=>distributionOption(v,pk)).filter(Boolean):[],
     stars:catalogCount(a.githubStars??a.stargazers_count),
@@ -347,7 +347,7 @@ function openDetail(a,builds=[a],fromPicker=false){
   if(cardPlatforms(a).includes('github'))labels.prepend(el('span','badge detail-github','GitHub'));
   labels.classList.add('detail-badges');
   box.replaceChildren(identity(a,true),labels);
-  if(a.awaitingStable)box.append(el('p','pending-notice',a.queued?t('queueNote'):a.noApk?t('noApkNote'):a.statusOnly?t('onlyExperimentalUnverified'):t('noStablePublished')));
+  if(a.awaitingStable)box.append(el('p','pending-notice',a.unconfirmed?t('unconfirmedNote'):a.queued?t('queueNote'):a.noApk?t('noApkNote'):a.statusOnly?t('onlyExperimentalUnverified'):t('noStablePublished')));
   if(a.beta)box.append(el('p','pending-notice',t('betaDetailNote')));
   if(!a.icon&&!a.embeddedIcon)box.append(el('p','mt',t('originalIconUnavailable')));
   if(a.providerKind)box.append(el('p','pending-notice',a.providerNote||t('providerCompatibility')));
@@ -393,7 +393,7 @@ function openDetail(a,builds=[a],fromPicker=false){
   if(a.downloadReview)box.append(el('p','pending-notice',t('primaryDownloadHold')));
   else if(a.certificate)box.append(el('p','mt',t('signatureChecked')));
   if(play)links.append(link(t('openPlay'),play.url,a.apk?'btn':'btn primary'));
-  if((a.queued||a.noApk)&&/^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(a.repo))sources.append(link(t('repository'),'https://github.com/'+a.repo,'btn primary'));
+  if((a.queued||a.noApk||a.unconfirmed)&&/^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(a.repo))sources.append(link(t('repository'),'https://github.com/'+a.repo,'btn primary'));
   if(a.release&&!a.statusOnly)sources.append(link(a.iz?t('izzyPage'):a.fd?t('fdroidPage'):t('viewRelease'),a.release,(a.pendingReview||a.providerKind)&&!a.apk&&!a.play?'btn primary':'btn'));
   // Keep the primary action near the app identity; the beta confirmation remains adjacent.
   if(links.childElementCount){
@@ -548,13 +548,13 @@ function render(){
   const g=by('cards');g.hidden=grouped;g.classList.toggle('list',view==='list');
   g.classList.remove('layout-rail');g.classList.toggle('result-rails',view==='store'&&!grouped);
   by('sentinel').hidden=grouped||view==='store';
-  for(const k of ['pending','beta','status','queue','noapk'])by(k+'Intro').hidden=section!==k;
+  for(const k of ['pending','beta','status','unconfirmed','queue','noapk'])by(k+'Intro').hidden=section!==k;
   const shelfMatches=panels.providers?markProviderMatches(q,terms):0;
   const category=CATS.some(([key])=>key===section)?section:'';
   const includePending=role==='unclassified'&&(category||['open','recent','light'].includes(section));
   const pool=section==='pending'?pendingCatalog:includePending?[...catalog,...pendingCatalog].filter(
     p=>section!=='light'||p.builds.some(a=>a.size>0)):chosen?chosen.items:
-    q&&!role&&!section?[...catalog,...pendingCatalog,...betaCatalog,...statusCatalog,...queueCatalog,...noApkCatalog]:catalog;
+    q&&!role&&!section?[...catalog,...pendingCatalog,...betaCatalog,...statusCatalog,...unconfirmedCatalog,...queueCatalog,...noApkCatalog]:catalog;
   // Home previews already use the grouped sections; don't match/sort the whole list again.
   // In simple view, a search can still find alternatives, as ordinary rows.
   const candidates=view==='list'&&terms.length&&!section?[...pool,...providerCatalog]:pool;
@@ -592,7 +592,7 @@ function summaryBadges(a,builds=[a],{grid=true,shortPending=false}={}){
   if(a.providerKind){
     put(providerLabel(a),'publisher-metadata');
     if(a.providerChannel)put('RC','beta');
-  }else if(a.statusOnly)put(a.queued?t('inQueue'):a.noApk?t('noStableApk'):t('waitingForApk'),'awaiting');
+  }else if(a.statusOnly)put(a.unconfirmed?t('unconfirmedBadge'):a.queued?t('inQueue'):a.noApk?t('noStableApk'):t('waitingForApk'),'awaiting');
   else if(a.beta)put('Beta','beta');
   else if(shortPending){
     const pill=el('bdi','badge badge-capsule unclassified',t('unverifiedShort'));
@@ -737,6 +737,7 @@ function sections(){
     ...CATS.map(([key,title])=>[key,title,recent.filter(p=>p.builds.some(a=>a.cats.includes(key)))]),
     ['status',CATL.status,statusCatalog],
     ['pending',t('pendingHeading'),pendingCatalog],
+    ['unconfirmed',t('categoryUnconfirmed'),unconfirmedCatalog],
     ['queue',t('categoryQueue'),queueCatalog],
     ['noapk',t('categoryNoApk'),noApkCatalog],
     ['beta',t('betaHeading'),[...betaCatalog].sort(byTime)]
@@ -859,7 +860,7 @@ function openSharedApp(){
   const query=new URLSearchParams(location.search),ids=query.getAll('id');
   const id=ids.length===1?ids[0]:'';
   if(androidPackageId(id)||repoOnlyId(id)){
-    const projects=query.get('edition')==='beta'?betaCatalog:[...catalog,...providerCatalog,...pendingCatalog,...statusCatalog,...queueCatalog,...noApkCatalog,...betaCatalog];
+    const projects=query.get('edition')==='beta'?betaCatalog:[...catalog,...providerCatalog,...pendingCatalog,...statusCatalog,...unconfirmedCatalog,...queueCatalog,...noApkCatalog,...betaCatalog];
     for(const project of projects){
       const app=project.builds.find(build=>build.pk===id);
       if(app){openDetail(app,project.builds);return;}
@@ -888,7 +889,7 @@ function ingest(raw,origin){
   providerCatalog=[...providers.values()].sort((a,b)=>Number(b.providerKind==='official')-Number(a.providerKind==='official')||collator.compare(a.n,b.n)).map(a=>({primary:a,builds:[a]}));
   const normal=next.filter(a=>!a.beta&&!providers.has(providerKey(a)));
   catalog=groupProjects(normal);
-  const existing=new Set(normal.map(a=>a.pk));pendingCatalog=[];betaCatalog=[];statusCatalog=[];queueCatalog=[];noApkCatalog=[];
+  const existing=new Set(normal.map(a=>a.pk));pendingCatalog=[];betaCatalog=[];statusCatalog=[];queueCatalog=[];noApkCatalog=[];unconfirmedCatalog=[];
   try{const pending=JSON.parse(by('cfPendingData').textContent||'null');
     if(pending&&compatibleReviewSnapshot(pending.generatedAt,raw.generatedAt)){
       if(Array.isArray(pending.apps))pendingCatalog=pending.apps.map(adapt).filter(a=>a?.pendingReview&&!a.beta&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
@@ -898,11 +899,12 @@ function ingest(raw,origin){
           statusOnly:true,awaitingStable:true,publisherMetadataDeclared:true}))
         .filter(a=>a&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
       const listed=(rows,flag)=>rows.slice(0,500).map(a=>adapt({package:a?.package,name:a?.name,repository:a?.repository,
-          shortDescription:a?.shortDescription,githubStars:a?.githubStars,license:a?.license,
+          shortDescription:a?.shortDescription,githubStars:a?.githubStars,license:a?.license,releaseTag:a?.releaseTag,
           statusOnly:true,awaitingStable:true,[flag]:true}))
         .filter(a=>a&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
       if(Array.isArray(pending.queueApps))queueCatalog=listed(pending.queueApps,'queued');
       if(Array.isArray(pending.noApkApps))noApkCatalog=listed(pending.noApkApps,'noApk');
+      if(Array.isArray(pending.unconfirmedApps))unconfirmedCatalog=listed(pending.unconfirmedApps,'unconfirmed');
       if(Array.isArray(pending.betaApps)){
         const unique=new Map();
         for(const a of pending.betaApps.map(adapt))if(a?.beta&&a.apk&&!a.downloadReview&&!providers.has(providerKey(a))){
