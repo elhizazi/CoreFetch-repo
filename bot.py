@@ -1140,7 +1140,23 @@ def refresh_icon_sources(api,rows,stamp,max_checks=8):
                 app.pop('iconSourceRejected',None)
 
 
-def refresh_missing_artwork(api,rows,max_apps=10,max_bytes=240*1024**2,for_review=False):
+def unconfirmed_icon_targets(row):
+    """Icon-less APKs of topic-tagged repositories shown as 'dependency unconfirmed'."""
+    info=row.get('repo') or {}
+    name=str(info.get('name',''))
+    if 'shizuku' not in [str(t).casefold() for t in info.get('topics') or []] or row.get('apps') or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+',name):
+        return
+    assets={str(m[2]):m for m in (row.get('workMarker') or row.get('marker') or []) if isinstance(m,list) and len(m)>=7}
+    for key,b in (row.get('binaryCache') or {}).items():
+        m=assets.get(str(key))
+        if (m and isinstance(b,dict) and not b.get('error') and not b.get('debuggable') and not b.get('split') and not b.get('testOnly')
+                and isinstance(b.get('package'),str) and not embedded_icon(b.get('embeddedIcon'))
+                and isinstance(m[6],str) and isinstance(m[1],str) and type(m[5]) is int):
+            yield {'package':b['package'],'apk':{'sha256':b.get('sha256',''),'size':m[5],'id':key,
+                   'download':f'https://github.com/{name}/releases/download/{m[1]}/{m[6]}'}}
+
+
+def refresh_missing_artwork(api,rows,max_apps=10,max_bytes=240*1024**2,for_review=False,for_unconfirmed=False):
     """Backfill official APK icons a few per round; never re-run APK classification."""
     pending=[]
     seeds=obj(ROOT/'artwork-seeds.json',{})
@@ -1150,7 +1166,7 @@ def refresh_missing_artwork(api,rows,max_apps=10,max_bytes=240*1024**2,for_revie
         rows=list(rows)
         published={a['package'] for r in rows for a in r.get('apps',[])}
     for row in rows:
-        targets=(review_card(row,e) for e in rc.eligible_entries(row) if e['package'] not in published) if for_review else row.get('apps',[])
+        targets=(review_card(row,e) for e in rc.eligible_entries(row) if e['package'] not in published) if for_review else unconfirmed_icon_targets(row) if for_unconfirmed else row.get('apps',[])
         for app in targets:
             if not app or embedded_icon(app.get('embeddedIcon')):
                 continue
@@ -1759,6 +1775,7 @@ def main():
         run['permissionsBackfilled']=refresh_manifest_permissions(api,st['repos'].values())
         run['iconsRecovered']=refresh_missing_artwork(api,st['repos'].values(),max_apps=8,max_bytes=120*1024**2)
         run['pendingIconsRecovered']=refresh_missing_artwork(api,st['repos'].values(),max_apps=10,max_bytes=120*1024**2,for_review=True)
+        run['unconfirmedIconsRecovered']=refresh_missing_artwork(api,st['repos'].values(),max_apps=25,max_bytes=250*1024**2,for_unconfirmed=True)
         refresh_publisher_badges(api,st['repos'].values())
     except Stop as e:
         run['status']=str(e)

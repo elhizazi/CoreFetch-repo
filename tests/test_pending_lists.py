@@ -76,3 +76,19 @@ class UnconfirmedDownloadTests(unittest.TestCase):
         self.assertTrue(item['unconfirmed'])
         row['binaryCache']['2']['signatureStatus'] = 'invalid'
         self.assertEqual(P.unconfirmed([row], set(), set()), [])
+
+
+class UnconfirmedIconTargetTests(unittest.TestCase):
+    def test_only_iconless_topic_apks_are_targeted(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        import bot
+        row = {'repo': {'name': 'a/b', 'topics': ['shizuku']},
+               'workMarker': [[1, 'v1', 2, '', 'x', 1000, 'app.apk']],
+               'binaryCache': {'2': {'package': 'a.b.app', 'sha256': 'c' * 64}}}
+        got = list(bot.unconfirmed_icon_targets(row))
+        self.assertEqual(got[0]['apk']['download'], 'https://github.com/a/b/releases/download/v1/app.apk')
+        row['binaryCache']['2']['debuggable'] = True
+        self.assertEqual(list(bot.unconfirmed_icon_targets(row)), [])
+        row['binaryCache']['2'].pop('debuggable')
+        row['repo']['topics'] = []
+        self.assertEqual(list(bot.unconfirmed_icon_targets(row)), [])
