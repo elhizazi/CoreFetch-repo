@@ -108,6 +108,7 @@ const providerKey=a=>JSON.stringify([a.repo.toLowerCase(),a.pk]);
 const providerLabel=a=>a.providerKind==='official'?t('providerOfficial'):t('providerAlternative');
 function izLink(value,pk,file){const h=https(value,new Set(['apt.izzysoft.de']));if(!h)return '';const u=new URL(h);const p='/fdroid/repo/'+pk+'_';return !u.search&&!u.hash&&(file?u.pathname.startsWith(p)&&/^[0-9]+[.]apk$/.test(u.pathname.slice(p.length)):u.pathname==='/fdroid/index/apk/'+pk)?h:'';}
 function fdLink(value,pk,file){const h=https(value,new Set(['f-droid.org']));if(!h)return '';const u=new URL(h);return !u.search&&!u.hash&&(file?u.pathname.startsWith('/repo/'+pk+'_')&&/^[0-9]+[.]apk$/.test(u.pathname.slice(7+pk.length)):u.pathname==='/packages/'+pk+'/')?h:'';}
+function glLink(value,file){const h=https(value,new Set(['gitlab.com']));if(!h)return '';const u=new URL(h);if(u.search||u.hash||u.port||u.pathname.includes('//')||u.pathname.includes('..'))return '';return file?(/[.]apk$/i.test(u.pathname)?h:''):(/^\/[^/]+(?:\/[^/]+)+\/-\/releases\/[^/]+$/.test(u.pathname)?h:'');}
 function note(s,kind=''){const n=by('status');n.textContent=s;n.className='status '+kind;}
 function size(n){return n>=1048576?(n/1048576).toFixed(1)+' MB':n>0?(n/1024).toFixed(0)+' KB':'';}
 function time(t){return Number.isFinite(t)?stamp.format(t):'';}
@@ -137,18 +138,18 @@ function adapt(x){
   const raw=rec(x),pk=str(raw.package);if(!pk)return null;
   const a=storeText(raw);
   const apt=rec(a.apk), providedRole=str(a.shizukuRole),providedSource=str(a.sourceType);
-  const fd=a.distribution==='fdroid',iz=a.distribution==='izzy',play=playListing(a.googlePlay),playOnly=a.distribution==='google_play'&&!!play,n=str(a.name)||pk,role=has(labelRole,providedRole)?providedRole:'unclassified',source=has(labelSource,providedSource)?providedSource:'source_unverified';
+  const fd=a.distribution==='fdroid',iz=a.distribution==='izzy',gl=a.distribution==='gitlab',play=playListing(a.googlePlay),playOnly=a.distribution==='google_play'&&!!play,n=str(a.name)||pk,role=has(labelRole,providedRole)?providedRole:'unclassified',source=has(labelSource,providedSource)?providedSource:'source_unverified';
   let long,short,log;
-  const o={pk,n,role,source,fd,iz,play,playOnly,beta:a.betaRelease===true,statusOnly:a.statusOnly===true,queued:a.queued===true,noApk:a.noApk===true,unconfirmed:a.unconfirmed===true,awaitingStable:a.awaitingStable===true,publisherMetadataDeclared:a.publisherMetadataDeclared===true,providerKind:['official','fork'].includes(a.providerKind)?a.providerKind:'',providerNote:clean(a.providerNote).slice(0,300),providerPublisher:str(a.providerPublisher),providerChannel:a.providerChannel==='rc'?t('releaseCandidate'):'',providerReleaseSize:bytes(a.providerReleaseSize),pendingReview:a.pendingReview===true,usageNotes:rec(a.usageNotes),otherReviewReleases:Array.isArray(a.otherReviewReleases)?a.otherReviewReleases.slice(0,20).map(rec):[],roleSource:['publisher','release_docs'].includes(a.roleSource)?a.roleSource:'',usageScope:rec(a.shizukuUsageScope),publisherMetadataMatched:a.publisherMetadataMatched===true,hue:hue(pk),get short(){return short??=shortOf(a,()=>o.long);},get long(){return long??=clean(a.longDescription);},get log(){return log??=clean(a.changelog);},repo:str(a.repository),
+  const o={pk,n,role,source,fd,iz,gl,play,playOnly,beta:a.betaRelease===true,statusOnly:a.statusOnly===true,queued:a.queued===true,noApk:a.noApk===true,unconfirmed:a.unconfirmed===true,awaitingStable:a.awaitingStable===true,publisherMetadataDeclared:a.publisherMetadataDeclared===true,providerKind:['official','fork'].includes(a.providerKind)?a.providerKind:'',providerNote:clean(a.providerNote).slice(0,300),providerPublisher:str(a.providerPublisher),providerChannel:a.providerChannel==='rc'?t('releaseCandidate'):'',providerReleaseSize:bytes(a.providerReleaseSize),pendingReview:a.pendingReview===true,usageNotes:rec(a.usageNotes),otherReviewReleases:Array.isArray(a.otherReviewReleases)?a.otherReviewReleases.slice(0,20).map(rec):[],roleSource:['publisher','release_docs'].includes(a.roleSource)?a.roleSource:'',usageScope:rec(a.shizukuUsageScope),publisherMetadataMatched:a.publisherMetadataMatched===true,hue:hue(pk),get short(){return short??=shortOf(a,()=>o.long);},get long(){return long??=clean(a.longDescription);},get log(){return log??=clean(a.changelog);},repo:str(a.repository),
     version:str(a.versionName)||str(a.version)||str(a.releaseTag),tag:str(a.releaseTag),license:str(a.license),code:['string','number'].includes(typeof a.versionCode)?String(a.versionCode):'',
     downloadReview:a.downloadReview===true,certificate:signerSet(apt),otherDistributions:!playOnly&&Array.isArray(a.otherDistributions)?a.otherDistributions.slice(0,2).map(v=>distributionOption(v,pk)).filter(Boolean):[],
     stars:catalogCount(a.githubStars??a.stargazers_count),
-    downloads:!fd&&!iz&&!playOnly?catalogCount(apt.downloadCount??apt.download_count):null,
-    apkName:str(apt.name),category:str(a.category),time:Date.parse(str(a.publishedAt)),apk:playOnly?'':iz?izLink(apt.download,pk,true):fd?fdLink(apt.download,pk,true):ghRelease(apt.download),release:playOnly?'':iz?izLink(a.releaseUrl,pk,false):fd?fdLink(a.releaseUrl,pk,false):ghRelease(a.releaseUrl),size:bytes(apt.size),
+    downloads:!fd&&!iz&&!gl&&!playOnly?catalogCount(apt.downloadCount??apt.download_count):null,
+    apkName:str(apt.name),category:str(a.category),time:Date.parse(str(a.publishedAt)),apk:playOnly?'':iz?izLink(apt.download,pk,true):fd?fdLink(apt.download,pk,true):gl?glLink(apt.download,true):ghRelease(apt.download),release:playOnly?'':iz?izLink(a.releaseUrl,pk,false):fd?fdLink(a.releaseUrl,pk,false):gl?glLink(a.releaseUrl,false):ghRelease(a.releaseUrl),size:bytes(apt.size),
     banner:artworkURL(a.banner),icon:artworkURL(a.icon),embeddedIcon:embeddedArtwork(a.embeddedIcon),shots:Array.isArray(a.screenshots)?a.screenshots.slice(0,12).map(v=>https(v)).filter(Boolean):[],
     perms:Array.isArray(apt.manifestPermissions)?[...new Set(apt.manifestPermissions.map(x=>str(rec(x).name)).filter(n=>/^[A-Za-z0-9_.]{1,200}$/.test(n)))].slice(0,300):[],minSdk:Number.isInteger(apt.minSdkVersion)?apt.minSdkVersion:0,targetSdk:Number.isInteger(apt.targetSdkVersion)?apt.targetSdkVersion:0,
     variants:!playOnly&&Array.isArray(a.variants)?a.variants.slice(0,40).map(rec).filter(v=>ghRelease(v.download)):[],
-    search:[n,pk,playOnly?'Google Play':iz?'IzzyOnDroid':fd?'F-Droid':'GitHub',play&&'Google Play '+play.package+' '+play.label,a.repository,a.category,a.shortDescription,apt.name].map(str).join(' ').toLocaleLowerCase()};o.cats=cats(o);return o;
+    search:[n,pk,playOnly?'Google Play':iz?'IzzyOnDroid':fd?'F-Droid':gl?'GitLab':'GitHub',play&&'Google Play '+play.package+' '+play.label,a.repository,a.category,a.shortDescription,apt.name].map(str).join(' ').toLocaleLowerCase()};o.cats=cats(o);return o;
 }
 const editionLabels={tv:'Android TV',phone:t('phoneEdition'),mobile:t('phoneEdition'),play:t('playVariant'),github:t('githubVariant'),fdroid:t('fdroidVariant'),foss:t('fossVariant'),rustore:t('rustoreVariant')};
 const pulseEditions=Object.freeze({
@@ -242,7 +243,7 @@ function publisherBadge(a){
   b.title=a.publisherMetadataMatched?t('publisherVerifiedNote'):t('publisherDeclaredNote');
   return b;
 }
-function badges(a){const w=el('div','badges');w.append(a.providerKind?el('span','badge publisher-metadata',providerLabel(a)):el('span','badge '+a.role,roleText(a)),el('span','badge '+a.source,labelSource[a.source]));if(a.play&&!a.beta)w.prepend(el('span','badge publisher-metadata','Google Play'));if(a.beta)w.prepend(el('span','badge beta','Beta'));if(a.iz)w.prepend(el('span','badge publisher-metadata','IzzyOnDroid'));if(a.fd)w.prepend(el('span','badge publisher-metadata','F-Droid'));if(a.statusOnly)w.replaceChildren(el('span','badge awaiting',t('noDownload')));
+function badges(a){const w=el('div','badges');w.append(a.providerKind?el('span','badge publisher-metadata',providerLabel(a)):el('span','badge '+a.role,roleText(a)),el('span','badge '+a.source,labelSource[a.source]));if(a.play&&!a.beta)w.prepend(el('span','badge publisher-metadata','Google Play'));if(a.beta)w.prepend(el('span','badge beta','Beta'));if(a.iz)w.prepend(el('span','badge publisher-metadata','IzzyOnDroid'));if(a.gl)w.prepend(el('span','badge publisher-metadata','GitLab'));if(a.fd)w.prepend(el('span','badge publisher-metadata','F-Droid'));if(a.statusOnly)w.replaceChildren(el('span','badge awaiting',t('noDownload')));
 const pb=publisherBadge(a);if(pb)w.append(pb);if(a.category)w.append(el('span','badge',a.category));return w;}
 function button(text,cb,cls='btn'){const b=el('button',cls,text);b.type='button';b.addEventListener('click',cb);return b;}
 function link(text,url,cls='btn',download=false){const a=el('a',cls);a.href=url;a.rel='noopener noreferrer';a.target='_blank';if(download)a.append(glyph('arrow'));a.append(document.createTextNode(text));return a;}
@@ -394,7 +395,8 @@ function openDetail(a,builds=[a],fromPicker=false){
   else if(a.certificate)box.append(el('p','mt',t('signatureChecked')));
   if(play)links.append(link(t('openPlay'),play.url,a.apk?'btn':'btn primary'));
   if((a.queued||a.noApk||a.unconfirmed)&&/^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(a.repo))sources.append(link(t('repository'),'https://github.com/'+a.repo,'btn primary'));
-  if(a.release&&!a.statusOnly)sources.append(link(a.iz?t('izzyPage'):a.fd?t('fdroidPage'):t('viewRelease'),a.release,(a.pendingReview||a.providerKind)&&!a.apk&&!a.play?'btn primary':'btn'));
+  if(a.unconfirmed&&a.gl&&a.release)sources.append(link(t('gitlabPage'),a.release,'btn primary'));
+  if(a.release&&!a.statusOnly)sources.append(link(a.iz?t('izzyPage'):a.fd?t('fdroidPage'):a.gl?t('gitlabPage'):t('viewRelease'),a.release,(a.pendingReview||a.providerKind)&&!a.apk&&!a.play?'btn primary':'btn'));
   // Keep the primary action near the app identity; the beta confirmation remains adjacent.
   if(links.childElementCount){
     for(const b of links.querySelectorAll('.primary'))b.classList.add('action-wide');
@@ -412,7 +414,7 @@ function openDetail(a,builds=[a],fromPicker=false){
   section(box,t('aboutApp'),a.long||a.short);
   if(a.shots.length){const strip=el('div','shots');a.shots.forEach((u,i)=>strip.append(image(u,t('screenshotPrefix')+(i+1))));box.append(el('h3','',t('screenshots')),strip);}
   section(box,t('whatsNew'),a.log);
-  const facts=el('div','facts');for(const [k,v] of [[a.iz?t('izzyReference'):a.fd?t('fdroidReference'):t('githubTag'),a.tag],[t('reportedSize'),!a.size?size(a.providerReleaseSize):''],[t('developer'),a.providerPublisher],[t('releaseType'),a.providerChannel],[t('file'),a.apkName],['Version Code',a.code],[t('publishedDate'),time(a.time)],[t('license'),a.license]]){
+  const facts=el('div','facts');for(const [k,v] of [[a.iz?t('izzyReference'):a.fd?t('fdroidReference'):a.gl?t('gitlabReference'):t('githubTag'),a.tag],[t('reportedSize'),!a.size?size(a.providerReleaseSize):''],[t('developer'),a.providerPublisher],[t('releaseType'),a.providerChannel],[t('file'),a.apkName],['Version Code',a.code],[t('publishedDate'),time(a.time)],[t('license'),a.license]]){
     if(v){const f=el('div','fact');f.append(el('small','',k),el('bdi','',v));facts.append(f);}
   }
   for(const [k,v] of [[t('minSdk'),a.minSdk],[t('targetSdk'),a.targetSdk]])if(v){const f=el('div','fact');f.append(el('small','',k),el('bdi','','API '+v));facts.append(f);}
@@ -424,6 +426,7 @@ function openDetail(a,builds=[a],fromPicker=false){
   }
   if(a.iz)section(box,t('distribution'),t('izzyDistributionNote'));
   if(a.fd)section(box,t('distribution'),t('fdroidDistributionNote'));
+  if(a.gl)section(box,t('distribution'),t('gitlabDistributionNote'));
   if(a.variants.length&&(!a.beta||!a.downloadReview)){
     box.append(el('h3','',a.beta?t('otherBetaFiles'):t('otherApkFiles')));
     for(const [i,v] of a.variants.entries()){
@@ -575,7 +578,7 @@ function render(){
 let spotTimer=0,spotlightReady=false;
 function tile(p){const a=p.primary,b=el('button','tile');b.type='button';b.style.setProperty('--h',a.hue);const t=el('span','t');t.append(el('b','',a.n),el('small','',[a.version,size(a.size)].filter(Boolean).join(' · ')||a.pk));b.append(appIcon(a),t);b.addEventListener('click',()=>openDetail(a,p.builds));return b;}
 const meta=(a,withRole=false)=>{const m=el('span','mt'),v=el('bdi','',[a.version,size(a.size||a.providerReleaseSize)].filter(Boolean).join(' · ')||(!a.statusOnly?a.pk:''));v.dir='ltr';m.append(v);if(withRole)m.append(document.createTextNode(' · '+roleText(a)));return m;};
-const platformNames={github:'GitHub',fdroid:'F-Droid',play:'Google Play',izzy:'IzzyOnDroid'};
+const platformNames={github:'GitHub',fdroid:'F-Droid',play:'Google Play',izzy:'IzzyOnDroid',gitlab:'GitLab'};
 function cardPlatforms(a){
   const git=u=>typeof u==='string'&&/^https:\/\/github\.com\/[^/]+\/[^/]+\/releases\//i.test(u);
   const alt=a.otherDistributions||[];
@@ -584,6 +587,7 @@ function cardPlatforms(a){
   if(a.fd||alt.some(v=>v.name==='F-Droid'))sources.push('fdroid');
   if(a.play)sources.push('play');
   if(a.iz||alt.some(v=>v.name==='IzzyOnDroid'))sources.push('izzy');
+  if(a.gl)sources.push('gitlab');
   return sources;
 }
 function summaryBadges(a,builds=[a],{grid=true,shortPending=false}={}){
@@ -900,6 +904,7 @@ function ingest(raw,origin){
         .filter(a=>a&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
       const listed=(rows,flag)=>rows.slice(0,500).map(a=>adapt({package:a?.package,name:a?.name,repository:a?.repository,
           shortDescription:a?.shortDescription,githubStars:a?.githubStars,license:a?.license,releaseTag:a?.releaseTag,
+          ...(a?.distribution==='gitlab'?{distribution:'gitlab',releaseUrl:a.releaseUrl}:{}),
           statusOnly:true,awaitingStable:true,[flag]:true}))
         .filter(a=>a&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
       if(Array.isArray(pending.queueApps))queueCatalog=listed(pending.queueApps,'queued');
