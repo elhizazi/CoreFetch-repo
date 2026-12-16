@@ -1,8 +1,8 @@
 {
-  "snapshot": 1796923526231,
+  "snapshot": 1797187083672,
   "stats": {
     "status": "ok",
-    "indexRead": false,
+    "indexRead": true,
     "active": 0,
     "new": 0,
     "apkDownloads": 0,
@@ -47,7 +47,7 @@
       "package": "app.flicky",
       "status": "new_needs_role_review",
       "name": "Flicky",
-      "version": "4.6.4",
+      "version": "4.6.6",
       "source": "https://github.com/mlm-games/flicky",
       "repositoryUrl": "https://f-droid.org/packages/app.flicky/",
       "fdroidUrl": "https://f-droid.org/packages/app.flicky/"
@@ -219,7 +219,7 @@
       "package": "com.akylas.enforcedoze",
       "status": "new_needs_role_review",
       "name": "EnforceDoze",
-      "version": "1.10.2",
+      "version": "1.10.3",
       "source": "https://github.com/farfromrefug/EnforceDoze",
       "repositoryUrl": "https://f-droid.org/packages/com.akylas.enforcedoze/",
       "fdroidUrl": "https://f-droid.org/packages/com.akylas.enforcedoze/"
@@ -462,7 +462,7 @@
       "package": "com.keithvassallo.ncmediaprovider",
       "status": "new_needs_role_review",
       "name": "NC Media Provider",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "source": "https://github.com/keithvassallomt/nc-media-provider",
       "repositoryUrl": "https://f-droid.org/packages/com.keithvassallo.ncmediaprovider/",
       "fdroidUrl": "https://f-droid.org/packages/com.keithvassallo.ncmediaprovider/"
@@ -846,7 +846,7 @@
       "package": "dev.bikram.obtainx",
       "status": "new_needs_role_review",
       "name": "ObtainX",
-      "version": "2.35.01",
+      "version": "2.36.0",
       "source": "https://github.com/bikram-agarwal/ObtainX",
       "repositoryUrl": "https://f-droid.org/packages/dev.bikram.obtainx/",
       "fdroidUrl": "https://f-droid.org/packages/dev.bikram.obtainx/"
@@ -1225,7 +1225,7 @@
       "package": "org.elnix.dragonlauncher",
       "status": "new_needs_role_review",
       "name": "Dragon Launcher",
-      "version": "4.7.2 (Têtard)",
+      "version": "4.7.4 (Têtard)",
       "source": "https://github.com/Elnix90/Dragon-Launcher",
       "repositoryUrl": "https://f-droid.org/packages/org.elnix.dragonlauncher/",
       "fdroidUrl": "https://f-droid.org/packages/org.elnix.dragonlauncher/"
@@ -1237,7 +1237,7 @@
         "org.haziffe.dropsauce"
       ],
       "name": "DropSauce",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "source": "https://github.com/HuzaifaKhalid1311/DropSauce",
       "repositoryUrl": "https://f-droid.org/packages/org.haziffe.dropsauce/",
       "fdroidUrl": "https://f-droid.org/packages/org.haziffe.dropsauce/"
@@ -1270,7 +1270,7 @@
         "takagi.ru.monica"
       ],
       "name": "Monica F-Droid",
-      "version": "1.0.333",
+      "version": "1.0.334",
       "source": "https://github.com/Monica-Pass/Monica-Fdroid",
       "repositoryUrl": "https://f-droid.org/packages/takagi.ru.monica.fdroid/",
       "fdroidUrl": "https://f-droid.org/packages/takagi.ru.monica.fdroid/"

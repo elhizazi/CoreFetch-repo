@@ -1,8 +1,8 @@
 {
-  "snapshot": 1797015125000,
+  "snapshot": 1797360867000,
   "stats": {
     "status": "ok",
-    "indexRead": false,
+    "indexRead": true,
     "active": 0,
     "new": 0,
     "apkDownloads": 0,
@@ -38,7 +38,7 @@
         "app.pwhs.universalinstaller"
       ],
       "name": "Universal Installer",
-      "version": "2.1.0",
+      "version": "2.2.4",
       "source": "https://github.com/pass-with-high-score/universal-installer",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/app.pwhs.universalinstaller"
     },
@@ -74,7 +74,7 @@
       "package": "com.akylas.enforcedoze",
       "status": "new_needs_role_review",
       "name": "EnforceDoze",
-      "version": "1.10.3",
+      "version": "1.10.4",
       "source": "https://github.com/Akylas/EnforceDoze",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.akylas.enforcedoze"
     },
@@ -155,7 +155,7 @@
         "com.ericlowry.dnstoggle"
       ],
       "name": "DNS Toggle",
-      "version": "3.2.2",
+      "version": "3.2.3",
       "source": "https://github.com/ELowry/DNSToggle",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.ericlowry.dnstoggle"
     },
@@ -263,7 +263,7 @@
         "com.rbn.qtsettings"
       ],
       "name": "QuickTile Settings",
-      "version": "1.5.1",
+      "version": "2.0.0",
       "source": "https://github.com/RBN-Apps/Quick-Tile-Settings",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.rbn.qtsettings"
     },
@@ -363,7 +363,7 @@
       "package": "com.zaneschepke.wireguardautotunnel",
       "status": "new_needs_role_review",
       "name": "WG Tunnel",
-      "version": "5.12.0",
+      "version": "5.13.0",
       "source": "https://github.com/wgtunnel/android",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/com.zaneschepke.wireguardautotunnel"
     },
@@ -432,7 +432,7 @@
         "dev.zwander.peertuberedirect"
       ],
       "name": "Lemmy Redirect",
-      "version": "1.16.5",
+      "version": "1.16.6",
       "source": "https://github.com/zacharee/MastodonRedirect",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.zwander.lemmyredirect"
     },
@@ -445,7 +445,7 @@
         "dev.zwander.peertuberedirect"
       ],
       "name": "Mastodon Redirect",
-      "version": "1.16.5",
+      "version": "1.16.6",
       "source": "https://github.com/zacharee/MastodonRedirect",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.zwander.mastodonredirect"
     },
@@ -458,7 +458,7 @@
         "dev.zwander.peertuberedirect"
       ],
       "name": "PeerTube Redirect",
-      "version": "1.16.5",
+      "version": "1.16.6",
       "source": "https://github.com/zacharee/MastodonRedirect",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/dev.zwander.peertuberedirect"
     },
@@ -466,7 +466,7 @@
       "package": "eu.darken.sdmse",
       "status": "new_needs_role_review",
       "name": "SD Maid 2/SE - System Cleaner",
-      "version": "2.2.3-rc0",
+      "version": "2.3.0-rc0",
       "source": "https://github.com/d4rken-org/sdmaid-se",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/eu.darken.sdmse"
     },
@@ -507,7 +507,7 @@
       "package": "in.sunilpaulmathew.ashell",
       "status": "new_needs_role_review",
       "name": "aShell",
-      "version": "v0.32",
+      "version": "v0.33",
       "source": "https://gitlab.com/sunilpaulmathew/ashell",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/in.sunilpaulmathew.ashell"
     },
@@ -668,7 +668,7 @@
         "uk.nktnet.webviewkiosk"
       ],
       "name": "Webview Kiosk",
-      "version": "0.26.29",
+      "version": "0.26.30",
       "source": "https://github.com/nktnet1/webview-kiosk",
       "repositoryUrl": "https://apt.izzysoft.de/fdroid/index/apk/uk.nktnet.webviewkiosk"
     },

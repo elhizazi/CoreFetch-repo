@@ -1,83 +1,82 @@
 {
-  "at": "2026-12-12T15:29:02.638199+00:00",
-  "checked": 492,
+  "at": "2026-12-16T08:50:55.461023+00:00",
+  "checked": 267,
   "results": {
-    "no_release_apk": 143,
-    "indexed": 60,
-    "review": 13,
-    "no_signal": 12,
-    "unchanged": 262,
-    "partial": 2
+    "no_release_apk": 75,
+    "review": 31,
+    "unchanged": 88,
+    "indexed": 66,
+    "no_signal": 7
   },
   "status": "Run budget reached; unfinished work will resume",
   "githubDocs": {
     "status": "ok",
-    "candidates": 29,
+    "candidates": 0,
     "enrolled": 12,
-    "searchRequests": 1,
+    "searchRequests": 0,
     "repoProbes": 12,
     "errors": 0,
     "historicalSearchRequests": 0,
     "historicalCandidates": 0,
-    "queue": 343,
+    "queue": 331,
     "searchPending": 5
   },
   "providerScan": {
-    "probes": 0,
-    "downloads": 0,
-    "newVerified": 0,
-    "cached": 0,
+    "probes": 9,
+    "downloads": 1,
+    "newVerified": 1,
+    "cached": 8,
     "held": 0,
     "errors": 0,
     "verifiedAvailable": 9,
-    "forksToReview": 87
+    "forksToReview": 90
   },
   "publisherIntake": {
     "checked": 18,
-    "waiting": 28,
-    "matched": 11,
+    "waiting": 210,
+    "matched": 6,
     "unconfirmedHints": 1
   },
   "catalogStatsChecked": 20,
   "betaScan": {
     "downloads": 8,
     "maxDownloads": 8,
-    "newVerified": 6,
+    "newVerified": 4,
     "errors": 0
   },
-  "publisherPrioritySelected": 2,
-  "apiRequests": 649,
-  "newRepositories": 12,
-  "newApps": 2,
-  "knownRepositories": 2175,
-  "totalApps": 739,
+  "publisherPrioritySelected": 7,
+  "apiRequests": 450,
+  "newRepositories": 66,
+  "newApps": 29,
+  "knownRepositories": 2241,
+  "totalApps": 765,
   "sourceTypes": {
-    "open_source": 286,
-    "source_available": 421,
-    "source_unverified": 26,
-    "no_source_found": 6
+    "open_source": 301,
+    "source_available": 430,
+    "source_unverified": 25,
+    "no_source_found": 9
   },
   "roles": {
-    "mandatory": 590,
-    "optional": 145,
+    "mandatory": 613,
+    "optional": 148,
     "secondary": 4
   },
   "bootstrapComplete": true,
   "discoveryPending": 0,
   "unscanned": 0,
-  "artworkAvailable": 703,
-  "pendingArtworkTracked": 161,
-  "pendingArtworkAvailable": 141,
+  "artworkAvailable": 729,
+  "pendingArtworkTracked": 167,
+  "pendingArtworkAvailable": 149,
   "publisherClassified": 1,
-  "reviewEntries": 452,
-  "verifiedGitHubAPKs": 476,
-  "pendingVerifiedDownloads": 161,
-  "betaVerifiedBuilds": 113,
+  "reviewEntries": 466,
+  "verifiedGitHubAPKs": 508,
+  "pendingVerifiedDownloads": 167,
+  "betaVerifiedBuilds": 115,
   "separateSignedSources": 0,
   "coverageWarnings": [],
   "coverage": {
     "topicFullSweepCompletedThrough": "2026-12-12",
-    "topicRecentCompletedThrough": "2026-12-12",
+    "topicRecentCompletedThrough": "2026-12-16",
     "topicPartitionsRemaining": 0,
     "docsTracks": {
       "readme": {
@@ -99,13 +98,13 @@
         }
       }
     },
-    "docsCandidateQueue": 343,
+    "docsCandidateQueue": 331,
     "docSearchErrors": 0,
     "knownCoverageWarnings": 0
   },
   "fdroid": {
     "status": "ok",
-    "indexRead": false,
+    "indexRead": true,
     "active": 0,
     "new": 0,
     "apkDownloads": 0,
@@ -116,7 +115,7 @@
   },
   "izzy": {
     "status": "ok",
-    "indexRead": false,
+    "indexRead": true,
     "active": 0,
     "new": 0,
     "apkDownloads": 0,
