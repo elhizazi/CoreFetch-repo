@@ -110,16 +110,36 @@ def rows(state, taken):
     return list(out.values())
 
 
+def _apk(item):
+    apk = {'download': item['url'], 'name': _text(item.get('asset'), 120) or 'app.apk', 'sha256': item.get('sha256') or ''}
+    if item.get('signature') == 'verified':
+        apk.update(signatureStatus='verified',
+                   signerSha256Set=[x for x in item.get('signers') or [] if re.fullmatch('[0-9a-f]{64}', str(x))])
+    apk.update(item.get('sdk') or {})
+    if isinstance(item.get('size'), int):
+        apk['size'] = item['size']
+    if item.get('permissions'):
+        apk['manifestPermissions'] = item['permissions']
+    return apk
+
+
 def unconfirmed(state, taken):
-    """Display rows (existing store keys only) for GitLab APKs without a confirmed Shizuku role."""
+    """Cards (existing store keys only) for GitLab APKs without a confirmed Shizuku role, with their download."""
     out = {}
     for item in sorted((state.get('results') or {}).values(), key=lambda r: -(r.get('stars') or 0)):
         if not usable(item) or item.get('package') in taken or item['package'] in out:
             continue
         if item.get('role') in ROLES and item.get('signature') == 'verified':
             continue
-        out[item['package']] = {'package': item['package'], 'repository': '', 'name': _text(item.get('name'), 80) or item['project'].split('/')[-1],
-                                'shortDescription': _text(item.get('description'), 280), 'githubStars': 0,
-                                'license': '', 'releaseTag': item['tag'], 'releaseUrl': release_url(item['project'], item['tag']),
-                                'distribution': 'gitlab'}
+        blurb = _text(item.get('description'), 400)
+        card = {'package': item['package'], 'repository': '', 'distribution': 'gitlab', 'unconfirmed': True,
+                'pendingReview': True, 'shizukuRole': 'unclassified', 'sourceType': 'source_unverified',
+                'name': _text(item.get('name'), 80) or item['project'].split('/')[-1],
+                'shortDescription': blurb[:280], 'longDescription': blurb, 'githubStars': 0, 'license': '',
+                'versionName': _text(item.get('versionName'), 60) or item['tag'], 'releaseTag': item['tag'],
+                'releaseUrl': release_url(item['project'], item['tag']), 'apk': _apk(item),
+                'publishedAt': _text(item.get('released'), 40)}
+        if isinstance(item.get('versionCode'), (int, str)):
+            card['versionCode'] = item['versionCode']
+        out[item['package']] = card
     return list(out.values())

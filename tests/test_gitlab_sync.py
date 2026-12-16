@@ -67,3 +67,17 @@ class FlagTests(unittest.TestCase):
             os.environ['COREFETCH_GITLAB'] = value
             self.assertEqual(G.enabled(), expected, value)
         os.environ.pop('COREFETCH_GITLAB')
+
+
+class ExtrasAndDownloadTests(unittest.TestCase):
+    def test_unconfirmed_gitlab_card_has_download(self):
+        card = G.unconfirmed({'results': {'u/a': item(role='review')}}, set())[0]
+        self.assertTrue(card['apk']['download'].startswith('https://gitlab.com/'))
+        self.assertTrue(card['unconfirmed'] and card['pendingReview'])
+        self.assertIn('signatureStatus', card['apk'])
+        card = G.unconfirmed({'results': {'u/a': item(role='review', signature='unverified')}}, set())[0]
+        self.assertNotIn('signatureStatus', card['apk'])
+
+    def test_extra_project_list_is_read(self):
+        import gitlab_scan as S
+        self.assertIn('AuroraOSS/AuroraStore', S.extra_projects())

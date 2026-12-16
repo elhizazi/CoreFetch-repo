@@ -396,7 +396,7 @@ function openDetail(a,builds=[a],fromPicker=false){
   else if(a.certificate)box.append(el('p','mt',t('signatureChecked')));
   if(play)links.append(link(t('openPlay'),play.url,a.apk?'btn':'btn primary'));
   if((a.queued||a.noApk||(a.unconfirmed&&a.statusOnly))&&/^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(a.repo))sources.append(link(t('repository'),'https://github.com/'+a.repo,'btn primary'));
-  if(a.unconfirmed&&a.gl&&a.release)sources.append(link(t('gitlabPage'),a.release,'btn primary'));
+  if(a.unconfirmed&&a.gl&&a.release&&a.statusOnly)sources.append(link(t('gitlabPage'),a.release,'btn primary'));
   if(a.release&&!a.statusOnly)sources.append(link(a.iz?t('izzyPage'):a.fd?t('fdroidPage'):a.gl?t('gitlabPage'):t('viewRelease'),a.release,(a.pendingReview||a.providerKind)&&!a.apk&&!a.play?'btn primary':'btn'));
   // Keep the primary action near the app identity; the beta confirmation remains adjacent.
   if(links.childElementCount){
@@ -910,8 +910,7 @@ function ingest(raw,origin){
       if(Array.isArray(pending.queueApps))queueCatalog=listed(pending.queueApps,'queued');
       if(Array.isArray(pending.noApkApps))noApkCatalog=listed(pending.noApkApps,'noApk');
       if(Array.isArray(pending.unconfirmedApps)){const have=new Set(pendingCatalog.map(x=>x.primary.pk));
-        const more=pending.unconfirmedApps.slice(0,500).map(a=>adapt({...a,unconfirmed:true,pendingReview:true,shizukuRole:'unclassified',statusOnly:false,awaitingStable:false,
-          ...(a?.distribution==='gitlab'&&!a.apk?{statusOnly:true,awaitingStable:true}:{})}))
+        const more=pending.unconfirmedApps.slice(0,500).map(a=>adapt({...a,unconfirmed:true,pendingReview:true,shizukuRole:'unclassified',statusOnly:false,awaitingStable:false,}))
           .filter(a=>a&&!have.has(a.pk)&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
         pendingCatalog=[...pendingCatalog,...more];}
       if(Array.isArray(pending.betaApps)){
