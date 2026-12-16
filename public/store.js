@@ -348,11 +348,12 @@ function openDetail(a,builds=[a],fromPicker=false){
   if(cardPlatforms(a).includes('github'))labels.prepend(el('span','badge detail-github','GitHub'));
   labels.classList.add('detail-badges');
   box.replaceChildren(identity(a,true),labels);
+  if(a.unconfirmed&&!a.statusOnly){box.append(el('p','pending-notice',t('unconfirmedNote')));if(!a.certificate)box.append(el('p','mt',t('unconfirmedUnsigned')));}
   if(a.awaitingStable)box.append(el('p','pending-notice',a.unconfirmed?t('unconfirmedNote'):a.queued?t('queueNote'):a.noApk?t('noApkNote'):a.statusOnly?t('onlyExperimentalUnverified'):t('noStablePublished')));
   if(a.beta)box.append(el('p','pending-notice',t('betaDetailNote')));
   if(!a.icon&&!a.embeddedIcon)box.append(el('p','mt',t('originalIconUnavailable')));
   if(a.providerKind)box.append(el('p','pending-notice',a.providerNote||t('providerCompatibility')));
-  else if(a.pendingReview)showReviewNotice(box,a);
+  else if(a.pendingReview&&!a.unconfirmed)showReviewNotice(box,a);
   if(a.roleSource==='publisher')box.append(el('p','mt',t('roleFromPublisher')));
   if(a.roleSource==='release_docs')box.append(el('p','mt',t('roleFromRelease')));
   if(a.usageScope.scope==='additional_feature'||a.usageScope.scope==='core'){
@@ -394,7 +395,7 @@ function openDetail(a,builds=[a],fromPicker=false){
   if(a.downloadReview)box.append(el('p','pending-notice',t('primaryDownloadHold')));
   else if(a.certificate)box.append(el('p','mt',t('signatureChecked')));
   if(play)links.append(link(t('openPlay'),play.url,a.apk?'btn':'btn primary'));
-  if((a.queued||a.noApk||a.unconfirmed)&&/^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(a.repo))sources.append(link(t('repository'),'https://github.com/'+a.repo,'btn primary'));
+  if((a.queued||a.noApk||(a.unconfirmed&&a.statusOnly))&&/^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/.test(a.repo))sources.append(link(t('repository'),'https://github.com/'+a.repo,'btn primary'));
   if(a.unconfirmed&&a.gl&&a.release)sources.append(link(t('gitlabPage'),a.release,'btn primary'));
   if(a.release&&!a.statusOnly)sources.append(link(a.iz?t('izzyPage'):a.fd?t('fdroidPage'):a.gl?t('gitlabPage'):t('viewRelease'),a.release,(a.pendingReview||a.providerKind)&&!a.apk&&!a.play?'btn primary':'btn'));
   // Keep the primary action near the app identity; the beta confirmation remains adjacent.
@@ -908,7 +909,11 @@ function ingest(raw,origin){
         .filter(a=>a&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
       if(Array.isArray(pending.queueApps))queueCatalog=listed(pending.queueApps,'queued');
       if(Array.isArray(pending.noApkApps))noApkCatalog=listed(pending.noApkApps,'noApk');
-      if(Array.isArray(pending.unconfirmedApps)){const have=new Set(pendingCatalog.map(x=>x.primary.pk));pendingCatalog=[...pendingCatalog,...listed(pending.unconfirmedApps,'unconfirmed').filter(x=>!have.has(x.primary.pk))];}
+      if(Array.isArray(pending.unconfirmedApps)){const have=new Set(pendingCatalog.map(x=>x.primary.pk));
+        const more=pending.unconfirmedApps.slice(0,500).map(a=>adapt({...a,unconfirmed:true,pendingReview:true,shizukuRole:'unclassified',statusOnly:false,awaitingStable:false,
+          ...(a?.distribution==='gitlab'&&!a.apk?{statusOnly:true,awaitingStable:true}:{})}))
+          .filter(a=>a&&!have.has(a.pk)&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
+        pendingCatalog=[...pendingCatalog,...more];}
       if(Array.isArray(pending.betaApps)){
         const unique=new Map();
         for(const a of pending.betaApps.map(adapt))if(a?.beta&&a.apk&&!a.downloadReview&&!providers.has(providerKey(a))){
