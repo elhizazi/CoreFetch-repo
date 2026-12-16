@@ -774,7 +774,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 6
+      "downloadCount": 7
     },
     "variants": [],
     "githubStars": 0
@@ -1049,7 +1049,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 4,
+      "downloadCount": 10,
       "minSdkVersion": 24,
       "targetSdkVersion": 36
     },

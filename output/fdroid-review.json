@@ -2,7 +2,7 @@
   "snapshot": 1797187083672,
   "stats": {
     "status": "ok",
-    "indexRead": true,
+    "indexRead": false,
     "active": 0,
     "new": 0,
     "apkDownloads": 0,
@@ -1148,10 +1148,7 @@
     },
     {
       "package": "me.zhanghai.android.files",
-      "status": "existing_or_variant",
-      "matches": [
-        "com.y.om"
-      ],
+      "status": "new_needs_role_review",
       "name": "Material Files",
       "version": "1.7.5",
       "source": "https://github.com/zhanghai/MaterialFiles",
