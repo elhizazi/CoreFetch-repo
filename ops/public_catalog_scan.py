@@ -35,7 +35,7 @@ def main():
         return 1
     (Path(stage)/'plan.json').write_text(json.dumps({'kind':kind,'repos':list(repos)}))
     safe={'PATH','LANG','LC_ALL','HOME','GH_TOKEN','COREFETCH_REQUIRE_APK_SIGNATURE',
-          'VIRTUAL_ENV','JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT'}
+          'COREFETCH_GITLAB','COREFETCH_GITLAB_TOKEN','VIRTUAL_ENV','JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT'}
     env={k:v for k,v in os.environ.items() if k in safe}
     return subprocess.run([sys.executable,str(ROOT/args[0]),*args[1:]],env=env,check=False,timeout=limit).returncode
 
