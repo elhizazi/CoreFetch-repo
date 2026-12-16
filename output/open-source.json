@@ -239,7 +239,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 28,
-      "downloadCount": 48
+      "downloadCount": 71
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -649,9 +649,9 @@
     "name": "Aura Island",
     "shortDescription": "Material 3 Expressive Dynamic Island with live cards & pixel pet companions",
     "longDescription": "Aura Island brings a Material 3 Expressive Dynamic Island to Android 12+ with zero-flicker dual-window physics, dynamic album-art colors, status-bar-safe clearance, and optional pixel-art pet companions.\n\nCore Features:\n- Material 3 Expressive Dual-Window Overlay: Zero-flicker dual-window architecture with spring-physics pill morphing, dynamic Palette accent extraction from album art, status-bar-safe 4-icon clearance, and 5 tactile haptic patterns.\n- 11 Live Card Integrations:\n  * Media Player with squiggly seekbar, spinning vinyl art, multi-app swipe carousel, and audio output switcher\n  * Notifications with minimized/expanded modes, inline RemoteInput quick-reply, per-app allowlist with search, silent filtering, custom auto-collapse timer, and swipe-to-dismiss\n  * Clock timers and live stopwatch\n  * Turn-by-turn navigation (Google Maps & Waze)\n  * AMOLED-safe pulsing and shimmering charging ring around the pill (automatically dims to an overnight breath when full or at an 80% charge limit) plus a liquid-wave charging card\n  * Flashlight status and API 33+ brightness slider\n  * Download, app install, upload, and file copy progress bars\n  * Voice recorder elapsed timer and waveform\n  * Bluetooth earbuds battery popup and quick audio route switching\n  * Pinned persistent quick notes\n  * Extensible Custom Card API for Tasker, MacroDroid, Termux, and ADB\n- Multi-Activity Split Pill: Displays two live activities side-by-side; swipe horizontally across the pill to cycle through stacked cards.\n- Smart Context Rules & Cutout Tuner: Auto-hides in fullscreen video, landscape orientation, games, or Do Not Disturb. Tune X/Y offset, width, height, and corner radius with 1dp precision or one-tap Auto-Detect Display Cutout.\n- Shizuku & Shevery Integration: Optional non-root elevated support for one-tap permission setup and suppressing duplicate stock heads-up banners.\n\nOptional Island Pet Companion Add-On:\n- Two placement modes: Perched on Pill (sits, naps, snacks, juggles, strolls, bikes, or unicycles along the top edge) or Inside Pill (roams both wings and ducks behind the camera lens).\n- Strictly one pet on screen at a time, leaping smoothly into the topmost expanded card (DJ headphones on Media, golden surfboard on the Charging wave) and returning cleanly on collapse.\n- 14 unlockable 12x10 pixel species: Mochi Cat, Yuzu Shiba, Pip Axolotl, Kitsune Fox, Boba Panda, Mallow Bunny, Pingu Penguin, Matcha Frog, Maple Red Panda, Biscuit Corgi, Nori Otter, Ignis Dragon, Hoot Owl, and Nova Star Slime, plus hats and accessories.\n- Step tracking via hardware sensor and Android Health Connect (READ_STEPS), 7-day streaks, Care playpen, Step Shop, and Island Jump mini-game.\n\n100% Offline & Private:\n- Requests zero INTERNET permission, contains zero trackers or analytics, and keeps all preferences and pet progress locally on your device.\n- Open source under the MIT License.\n\nDisclaimer:\n- Shamelessly built completely with AI — created from an idea with zero prior coding experience. Code reviews, bug reports, and contributions are very welcome!",
-    "changelog": "v1.0.1 bug-fix release:\n- Fix Android 14-17 Health Connect manifest compliance (move VIEW_PERMISSION_USAGE to START_VIEW_PERMISSION_USAGE activity-alias)\n- Remove unused SYSTEM_ALERT_WINDOW (\"Display over other apps\") permission\n- Add in-app Restricted Settings unlock guide with one-tap Open App Info button for sideloaded GitHub / GrapheneOS installs",
-    "icon": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/70653e3fe3509fcf28aa369878806488418225a0/fastlane/metadata/android/en-US/images/icon.png",
-    "banner": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/70653e3fe3509fcf28aa369878806488418225a0/fastlane/metadata/android/en-US/images/featureGraphic.png",
+    "changelog": "- 4 unlockable Pet Room habitats: Cozy Bedroom, Sunlit Desk, Starlight Rooftop & Moonlit Pond\n- Redesigned 3-shelf Pet Shop (Pets, Hats, Rooms) with live Try-On preview & Buy confirmation\n- Plush Chibi polish for all 14 Real pets, flush hat placement, petting hand & 3-bite cookie treats\n- Rebalanced coin economy across pets, hats, rooms, steps & mini-games\n- Material You monochrome icon & 3 launcher shortcuts (Pet Room, Look, Cards)",
+    "icon": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/icon.png",
+    "banner": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/featureGraphic.png",
     "declaredRequiresShizuku": null,
     "sources": {
       "name": "Fastlane",
@@ -669,11 +669,11 @@
       }
     },
     "screenshots": [
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/70653e3fe3509fcf28aa369878806488418225a0/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/70653e3fe3509fcf28aa369878806488418225a0/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/70653e3fe3509fcf28aa369878806488418225a0/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/70653e3fe3509fcf28aa369878806488418225a0/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/70653e3fe3509fcf28aa369878806488418225a0/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
     ],
     "package": "app.auraisland",
     "repository": "pixelpulsegb/aura-island",
@@ -693,25 +693,25 @@
       ],
       "dexCalls": [
         "LD1/o;->a",
-        "LE1/u0;->a"
+        "LE1/y0;->a"
       ],
       "otherEngines": {},
       "dexComplete": true,
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRsYDAABXRUJQVlA4ILoDAACQGACdASqAAIAAPj0ai0OiIaEXivRcIAPEsoBo2Dy+U3wzdSzgHndZAB0sOAwf2btf/r/IBHsSIj+8ZKt9J/0X2NfSVKDGSNCbz37A36t/6zgXQorI5Pj2GcKNeh66FziwowQEvWz6pgB9qpqDWy8U8nG2nncKoqUIfIvVBI68QKmX9WghIrsjWQjtWbnM4fizJfSMGdA7aIX6k857kjaGOfCicfQrD4JaL5XFjBN5J6Vj+gm4IYjaer3XkW18QJS/A2WCM1KnGg/cjsr4AP7pgk4ZUdEwqbm0WS8oNwVxg9cVSi4sPBQ+vAQE/Vtt3LRA+sjiLJ2+A9lSJc/VEP5/FbtcT1MniaWfpdRpyMuc8X2QAAw6iBrwQi0qT9Kf8L6TDxBssEmj3UZF9fqzQtzjHUvDqzAhfVFF8Mvd1c8wweo7U0lDWrk9YwC2hp87uBhdwR7jpWz5ntTxdYDVDmtcS0n3KuWXleTeZyvyc5DLxO3KreFpanPKkqYSXgLW+/z34N7OhGxBTN1OKJ6FYGR9AmN7DQy44yeWCJTFxZv8kl34Ab+cfDt/4olvJPzvYTbuHP/+3y2AHzOxz0xvoT/HomvqwqgLmLPaeCN7yb0h23+0zwZS4ObPT8xv1v3J/qlP9iVh9qaiRsFnUrMvKXVQDPajIz1Hlbh2c2ZSt4G/CXoAroJtAMcxReR9IleEfnrLIk6bL3h3QzIU1Jnv2HYOa4D+C1ZHSJgqmO4GXUtHTlk3mRI03ttText0QFCQd9D2cQh8Tk2xGOMmebywafX+WRNoKBkA5yVQkENeq9gZY1vruO2+uh6dkCik9KWxMZ4MunN8nSzg/UEVCtfuyAn/Dz3/WDeec45JxayhMEhW/tQFY0tUbyWnTTk6mr6/XnHYCma466oiOBuaDbFHKR7dxGPF7cmj88genf5X/FxXNI1hPH3Fg42QxTldu/dNU9llq8aXhjh9LLu0O4kP9f/ZF0QX3Dk6Lu2dMSFhlvFFmdUGeZFu75kgGzfyN941nv+Fek0n5iZvyBIT4VR54ekzI1bjJsflLFyERigofjAFrPj3cmPpLn1s1Mb8NCBW2y6EqUAMbtFQyEVK+NbSG+8+XqFp6j28/o0Bnd1b08tccOiv09WzzR2LM0eliJUegWabvTvFOqsKxPkuv6U0RKYOeaWyJagEoR/1OV1LO/Sw9LJBBgAAKSAB8znFnKUiJ5Wfv7gAvOxlzdIc6AJcy3CVCi8AD1dEr0NtG7lgRtU80/58rW81Em7IAAA=",
-    "releaseTag": "v1.0.1",
-    "version": "1.0.1",
-    "versionName": "1.0.1",
-    "versionCode": "2",
-    "releaseUrl": "https://github.com/pixelpulsegb/aura-island/releases/tag/v1.0.1",
-    "publishedAt": "2026-12-11T07:45:12Z",
+    "releaseTag": "v1.2.0",
+    "version": "1.2.0",
+    "versionName": "1.2.0",
+    "versionCode": "7",
+    "releaseUrl": "https://github.com/pixelpulsegb/aura-island/releases/tag/v1.2.0",
+    "publishedAt": "2026-12-14T19:43:03Z",
     "apk": {
-      "name": "AuraIsland-v1.0.1.apk",
-      "id": 864306460,
-      "download": "https://github.com/pixelpulsegb/aura-island/releases/download/v1.0.1/AuraIsland-v1.0.1.apk",
-      "size": 2977264,
-      "sha256": "36883e35116d14c0c30bbf0c8ee696b6549f17baf4854c2e3e42101365f05241",
+      "name": "AuraIsland-v1.2.0.apk",
+      "id": 881416048,
+      "download": "https://github.com/pixelpulsegb/aura-island/releases/download/v1.2.0/AuraIsland-v1.2.0.apk",
+      "size": 3146984,
+      "sha256": "5f76cb32cb159ec2ae3209102256566437e2095cf1bd2925edba0971a17796b5",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "0c1c1f1595d72d95b0ada57d31d7b7131ad6b7d27f96cedbf179436be54b3dc2"
@@ -756,7 +756,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 35,
-      "downloadCount": 72
+      "downloadCount": 42
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -955,7 +955,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 5
+    "githubStars": 6
   },
   {
     "name": "DSH Mobile · DeepSeek Harness for Android",
@@ -1238,6 +1238,135 @@
     "variants": [],
     "publisherMetadataMatched": false,
     "githubStars": 29
+  },
+  {
+    "name": "headlink",
+    "shortDescription": "English · [Español](README.es.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md)",
+    "longDescription": "English · [Español](README.es.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md)\n\nMany Chinese cars ship head units that only speak **CarbitLink / EasyConn**, a closed projection protocol, instead of\n\nAndroid Auto or CarPlay. Headlink is an open-source Android app that speaks that protocol from the phone side, so the\n\nhead unit shows **a dashboard built for the car and the real apps on your phone**: Google Maps, Waze, YouTube,\n\nSpotify, anything you have installed. It works over **USB or Wi‑Fi**, while your phone's screen stays off.\n\ntouch, pinch-to-zoom and an on-screen keyboard.\n\nthe clock, next turn, your apps, Split / Full screen, voice and Home. Drag Home across the screen to move the bar\n\n800×480…), with an adjustable interface size on the phone.\n\nphone keeps its own internet. H.264 at 30 fps with near-zero latency.\n\nPhone                                                       Head unit (CarbitLink / EasyConn)\n\n┌──────────────────────────────────────────┐                ┌─────────────────────────────┐\n\n│ Dashboard + native apps                  │                │                             │",
+    "changelog": "Headlink 0.2.0: the car UI now fits **any screen size**, a new **side bar** to switch apps like Android Auto, and\n**2.4 GHz Wi‑Fi** for older head units. It includes everything from the 0.1.0 release candidates\n([rc1](https://github.com/headlink-app/headlink/releases/tag/v0.1.0-rc1),\n[rc2](https://github.com/headlink-app/headlink/releases/tag/v0.1.0-rc2)); thanks to the first community request,\n[#10](https://github.com/headlink-app/headlink/issues/10).\n\n## What's new since v0.1.0-rc1\n\n### Fits your head unit's screen\n\n- Until now the car UI was laid out for 1920×720 only, and on other screens the panels overlapped. It now adapts to\n  the resolution the head unit asks for: the cards, the voice button, the album art, the notifications and the app\n  bar resize to use the whole screen.\n- **Almost-square screens** (4:3, 1304×920) get their own **two-column layout**: voice and shortcuts on the left,\n  music and notifications on the right. Portrait screens use it too.\n- Tested at 13 resolutions, from 800×480 to 1920×1080; 1920×720 looks exactly as before. See the\n  [supported screens](https://github.com/headlink-app/headlink#supported-screens), with example head units.\n- **Interface size in the car** (phone → *Interface size in the car*): Automatic, 90, 80 or 70 %. With the car\n  connected it applies right away.\n\n### Side bar, like Android Auto\n\n- An alternative to the floating bubble. Choose it on the phone under *App menu in the car* (bubble, bar on the\n  left or bar on the right). The bar shows the clock, the next turn, your apps, voice and Home.\n- Tapping another app splits the screen; tapping an app that is already on screen makes it full screen, and tapping\n  it again brings the pair back.\n- **Drag the divider** between two apps to resize them (⅓ · ½ · ⅔), or against an edge to keep one app full screen,\n  same as with the bubble.\n- **Split / Full screen button**: with one app it brings back its pair (or your last pair); with two it makes the last\n  one you touched full screen.\n- **Move the bar to the other side** by dragging Home across the screen. It also moves on its own when you change the\n  side on the phone.\n\n### Wi‑Fi\n\n- **Wi‑Fi band for the car** (phone → *Wi‑Fi band for the car*): 5 GHz (default), 2.4 GHz for older head units that\n  don't see 5 GHz networks, or automatic. The session log and the compatibility report show the real frequency.\n\n### Other changes\n\n- Fixed a crash when the head unit reconnected asking for a different screen size.\n- The bubble menus switch language without reconnecting the car.\n- Removed waking the phone with the fingerprint sensor: it needed to read raw touch input.\n\n## Known issues\n\n- Portrait screens work with the two-column layout, but everything is small on narrow ones (600×1024); a layout made\n  for portrait comes next ([ADR 0011](https://github.com/headlink-app/headlink/blob/main/docs/adr/0011-adaptive-car-ui.md)).\n- 2.4 GHz has more interference than 5 GHz; if the video stutters, try 5 GHz or automatic.\n- Wi‑Fi: some head units only look for known networks right after booting. Open Headlink **before** starting the\n  car; otherwise joining can take from 15 s to a few minutes.\n- Plugging in USB during a Wi‑Fi session once froze the reference head unit. Use one transport at a time.\n- If the head unit cuts the projection several times in a row (for example the turn-signal camera), it may hang and\n  take a few minutes to reconnect. This happens on the head unit side.\n- On some Samsung phones, **Auto Blocker** stops Shizuku; turn it off if native apps stop opening.\n- Voice commands are Spanish only.\n\nIs your car not in the [supported screens](https://github.com/headlink-app/headlink#supported-screens)? Please\n[send a head unit report](https://github.com/headlink-app/headlink/issues/new?template=head_unit_report.yml).\n\n## Install\n\nDownload `headlink-<version>.apk` below and install it (Android 10+). Then follow the [README](https://github.com/headlink-app/headlink#install).\n\n## Checksums\n\n```\nheadlink-0.2.0.apk  SHA-256 9f52d4d97d796f414acac28685ee20a061dd9c7e057d89699946b339428e7ce8\nsigning certificate  SHA-256 aa89d9106fcfc189f75bfe1d8341864dc8b961be5651600f3c4198a1d651ca2b\n```\n\nHow to verify: [SECURITY.md](https://github.com/headlink-app/headlink/blob/main/SECURITY.md#verifying-a-release-apk).",
+    "icon": "https://raw.githubusercontent.com/headlink-app/headlink/38d299e950cf89870169672085c39930517e69b2/app/app/src/main/res/drawable-nodpi/logo_headlink.png",
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "shortDescription": "README",
+      "longDescription": "README",
+      "icon": "repository asset",
+      "changelog": "GitHub Release"
+    },
+    "package": "app.headlink",
+    "repository": "headlink-app/headlink",
+    "sourceType": "open_source",
+    "license": "Apache-2.0",
+    "shizukuRole": "mandatory",
+    "evidence": {
+      "sourceCalls": [
+        "app/app/src/main/kotlin/headlink/app/ShizukuBridge.kt"
+      ],
+      "sourceManifest": [
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [
+        "Lheadlink/app/ShizukuBridge;->bind",
+        "Lheadlink/app/ShizukuBridge;->requestPermission"
+      ],
+      "otherEngines": {},
+      "dexComplete": true,
+      "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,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",
+    "releaseTag": "v0.2.0",
+    "version": "0.2.0",
+    "versionName": "0.2.0",
+    "versionCode": "3",
+    "releaseUrl": "https://github.com/headlink-app/headlink/releases/tag/v0.2.0",
+    "publishedAt": "2026-12-14T23:18:54Z",
+    "apk": {
+      "name": "headlink-0.2.0.apk",
+      "id": 882252597,
+      "download": "https://github.com/headlink-app/headlink/releases/download/v0.2.0/headlink-0.2.0.apk",
+      "size": 1530346,
+      "sha256": "9f52d4d97d796f414acac28685ee20a061dd9c7e057d89699946b339428e7ce8",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "aa89d9106fcfc189f75bfe1d8341864dc8b961be5651600f3c4198a1d651ca2b"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_FINE_LOCATION",
+          "maxSdk": 32
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.ACCESS_WIFI_STATE"
+        },
+        {
+          "name": "android.permission.BLUETOOTH_CONNECT"
+        },
+        {
+          "name": "android.permission.CALL_PHONE"
+        },
+        {
+          "name": "android.permission.CHANGE_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+        },
+        {
+          "name": "android.permission.CHANGE_WIFI_STATE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.NEARBY_WIFI_DEVICES"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.READ_CONTACTS"
+        },
+        {
+          "name": "android.permission.RECORD_AUDIO"
+        },
+        {
+          "name": "android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND"
+        },
+        {
+          "name": "android.permission.REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND"
+        },
+        {
+          "name": "android.permission.REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 26,
+      "targetSdkVersion": 36,
+      "downloadCount": 19
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 1
   },
   {
     "name": "Mihon",
@@ -9441,8 +9570,8 @@
     "name": "Floryx",
     "shortDescription": "Floryx · Android 端侧自主多模态 AI 智能体",
     "longDescription": "Floryx · Android 端侧自主多模态 AI 智能体\n\nAndroid 8.0+ (API 26+)&nbsp; • &nbsp;\n\nKotlin · Jetpack Compose&nbsp; • &nbsp;\n\n不同于只停留在文字聊天的 AI 客户端，Floryx 将多模型推理、屏幕视觉理解、系统级交互操作、本地 Linux 运行时与手机文件工作区融合进同一条任务执行链路：说清目标，即可在单次任务内完成观察、定位、输入、运算、校对与结果汇报。\n\n从 [GitHub Releases](https://github.com/vvjee799-tech/Floryx/releases/latest) 获取正式版安装包与校验文件：\n\n打开「侧边栏 → 设置 → 服务商」，选择预设服务商（如 DeepSeek、Gemini、OpenAI、Claude 等）或自定义兼容接口，填入 API Key 并勾选需要使用的模型。\n\n环境要求：**JDK 21**、**Android SDK 35**（在 `local.properties` 配置 `sdk.dir` 或设置 `ANDROID_HOME`）。\n\n.\\gradlew.bat :app:testDebugUnitTest\n\n.\\gradlew.bat :app:lintDebug :app:lintRelease\n\npython tools/check_lint_delta.py\n\n.\\gradlew.bat :app:assembleDebug\n\n正式 Release 构建需要本地签名配置 `keystore.properties`（已被 `.gitignore` 忽略），完整构建与校验步骤见 [正式版发布指南](docs/releasing.md)。",
-    "changelog": "## Floryx v1.2.0\n\n焕新开屏与空白页品牌视觉及正俯视三维弧长顺时针花苞绽开动效，新增会话预设方案与默认预设融合管理，并升级结构化多轮时间线、Codex 风格折叠输出及前台返回稳定性优化。\n\n### 新增与优化 (Added & Improved)\n\n- **开屏与空白页视觉焕新**：采用仓库品牌同色 `Floryx` 字标（浅色 `#345644` / 深色 `#E5E9D9`）与无小字极简构图，并同步空白对话页「温润印记」保持无缝落位；重写开屏动效为正俯视三维弧长展瓣花苞动效（花苞与字标同步浮现，六瓣自花苞态按顺时针依次逐瓣舒展，辅以随高度消散的柔淡纸面阴影，零穿模并最终落回扁平暖纸花朵）。\n- **会话预设方案与默认预设融合（数据库 v17 → v19）**：新增可复用会话预设（名称、助手昵称、头像显示与自定义头像、系统提示词、最大输出 Token 等，附带 Room 增量迁移 `MIGRATION_17_18` 与 `MIGRATION_18_19`），支持胶囊拖动排序、拖入「默认」液体融合、双击弹出与一键管理删除。\n- **结构化多轮时间线与 Codex 风格折叠输出（数据库 v19 → v20）**：新增 `MessageBlock` 结构化消息块与 Room 增量迁移 `MIGRATION_19_20`，工具调用采用自然语义化摘要；参考 Codex 优化回复节奏（先开场说明、再分批执行与阶段反馈），自动将两段正文间夹杂的多轮思考与工具步骤折叠为单行 `ActivityGroupRow`（默认收起并显示最后一次操作，点击可展开查看完整过程），中间阶段回复改用清晰正文样式呈现。\n- **任务执行与停止体验优化**：修复操作手机或执行命令期间切回 Floryx 前台（及悬浮球 `ACTION_OUTSIDE` 外部触碰）自动中断任务的问题；移除手动停止或意外暂停时追加的系统性提示文本及聊天页底部的「继续任务 / 结束任务」恢复按钮，同时避免暂停或预算耗尽状态下阻塞后续发送消息与识屏。\n- **设置项精简**：将行为规范选项整理为更直观的「清空内置提示词」。\n\n### 安装与升级说明\n\n- **普通用户**：仅需下载并安装 **`Floryx-v1.2.0.apk`**（包名 `com.floryx.app`，`versionCode = 5`）；已安装 `v1.0.0 – v1.2.0` 的用户可直接覆盖升级，聊天记录、模型配置与授权状态不会丢失。\n- **可选实验语音桥接模块**：仅限具备 **Root + LSPosed（Xposed API 102）** 且宿主为官方签名 `com.vivo.ai.copilot` `6.11.1.1` 的设备使用，需与主应用配对安装 **`Floryx-VoiceBridge-v1.2.0.apk`**。\n\n### 校验文件 (SHA-256)\n\n| 文件 | SHA-256 |\n| --- | --- |\n| `Floryx-v1.2.0.apk` | `61b14aac9e323b2b0219da086d8d0deef11c30db71e945890ae5ca6e17edf943` |\n| `Floryx-VoiceBridge-v1.2.0.apk` | `e1f82cd0728860e52e9bb59a02e5c67eb4c1ca954399465b222a31e8d5d3f8a6` |",
-    "icon": "https://raw.githubusercontent.com/vvjee799-tech/Floryx/a2c5febb9bc4a1070ef0bffa9c0dc6dcf7494e28/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "changelog": "## Floryx v1.4.1\n\n稳定性、安全性与数据一致性维护更新，集中修复悬浮窗输入隔离、答题识屏恢复、流式与模型协议边界、数据库事务原子性及头像加载竞态等 13 项问题。\n\n### 修复与改进 (Fixed & Improved)\n\n- **交互与任务状态**：\n  - 隔离悬浮窗输入与主聊天编辑器状态，发送悬浮窗文字时不再覆写主框草稿或误带主框未发附件，同时保留悬浮窗手动输入的定时任务资格。\n  - 修复答题识屏在尚未成功启动前提前清除已暂停设备任务快照的问题，识屏失败或取消后仍可正常恢复原任务。\n  - 引入 `AvatarLoadState` 统一管理会话预设与自选头像异步复制代次，防止慢回调覆盖新头像；同步修复头像加载期间按返回键弹出确认框时仍可点击保存的问题。\n- **模型流式、协议与安全**：\n  - 修复正文与思考块交错输出时，流式收尾可能重复拼接历史正文的问题。\n  - 修复原生 Anthropic 接口触发 `max_tokens` 或 `model_context_window_exceeded` 截断时被误判为正常完成的问题。\n  - 当模型单批返回空或重复工具调用 ID 时整批拦截并提示重试，避免时间线覆盖与结果错位。\n  - 为 OpenAI 兼容客户端全部报错通路补齐 API Key 字面脱敏，同时保留外层真实 HTTP 状态码。\n- **数据一致性、工作区与内存保护**：\n  - 修复手机文件夹工作区文件「另存」后再重导时仍对照旧基线判断冲突的问题，改为以最近保存的输出版本为准。\n  - 将预设默认项切换/重排及消息写入/会话活跃时间更新包裹进 Room `@Transaction` 事务，避免中途异常留下不一致状态。\n  - 原生语音桥接完成回执改为按消息主键精准查询单条消息，避免加载整段聊天历史。\n  - 屏幕截图编码改用带 4 MiB 硬上限的 `ScreenshotOutputStream`，超限时直接丢弃当前格式并降级重试。\n\n### 安装与升级说明\n\n- **普通用户**：仅需下载并安装 **`Floryx-v1.4.1.apk`**（包名 `com.floryx.app`，`versionCode = 8`）；已安装 `v1.0.0 – v1.4.0` 的用户可直接覆盖升级，聊天记录、模型配置与授权状态不会丢失。\n- **可选实验语音桥接模块**：仅限具备 **Root + LSPosed（Xposed API 102）** 且宿主为官方签名 `com.vivo.ai.copilot` `6.11.1.1` 的设备使用，需与主应用配对安装 **`Floryx-VoiceBridge-v1.4.1.apk`**。\n\n### 校验文件 (SHA-256)\n\n| 文件 | SHA-256 |\n| --- | --- |\n| `Floryx-v1.4.1.apk` | `72f7ce57a75e27b880d34d1294d5de03cb6a93a2195f4a235ed59adf541fac23` |\n| `Floryx-VoiceBridge-v1.4.1.apk` | `a60185eb40efef489ccd8c57dd97b9c15e55c16ba54bcb367671dda178181e7c` |",
+    "icon": "https://raw.githubusercontent.com/vvjee799-tech/Floryx/e5a44948cd9d992a11a4ad83ce201edf48873a10/app/src/main/res/mipmap-hdpi/ic_launcher.png",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -9473,18 +9602,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRrIEAABXRUJQVlA4IKYEAAAQHACdASqwALAAPj0ejUUiIaEQ+SSYIAPEs7dwuPBlIM5uAABtyfMB57foQ3ivefq4j+l8p77KZOZ8rwg7W/9v/KTgbMhcSGkCmT/9X/D/2z9o/ab9D/9f3Df1a/1HrZ+ub9w/Yz/ZUTb2hm0M2hm0M2hm0M25N3//CfKUnv8Sxir5bxiftLdW2P0CbgaLCjgjYe00YU/kPx6fb7GRrzLVdxXawUmRKX4KdUSq1Ve66TLMWDt7QsPCfHsnJKyOTtZybfcnwftf4LasKxqz6pOxbR9Q54wXYfAlRZfiGbs9g6VImNsPnRiEAAD+/5rWeXJH8ABXlOhXkrQlfp9Bc7IA/F8NZArHoQQjgAzoEkC8sAG9ufOfiahedBziZgKWhu9Z92I59gcZpWlps5wbbIBrcJmX4cLgdUGLIcd9Nf9qg156dBi1DWZ737h76v5gfkFicbvTc6hcNkVuqpmTtM5qtnlr/KM1WvHqYoOYkVNiZ6Hj43jMmJsfBJKNxAlsorseWixfSvqxuVAPSNSyjlL/lP7T34OrKtI0GUJ4HGvmmFOxc5KHbQGkfF181WXXrKjIebJaWXUTmD9w6IofwW0FFdTnHiAv7pkwFNjeViWogdWwYHn0+NbfRTCXNLYmy6gU3mBum6gLg62CUO1OedRAN4tHV3zzd06oHstXuOKRCor70hGVRXEeeB4Drum9yDpgnHIYfEqum3+qQfJiQUmijlDRBNzLPWZx9WpJTDRIPPCNWZC8y74/LGTsPvGfU31snHSGn47fgvv7v1bmVKGmJX16QrvQz5x0j7Xn5vE5T8D3DlramgtHQKh4OkRnNUueDMGFg89RgjBLyF/nhxZyNAGQAEE9o0Pl4Sed1eK/0e70y148KbUewFVGLHRRN/da5kM6S8etLjkqZNSUHy4XvoE6aBkltVn83SWe7peFX7bhhK//9DiIOcLrWHYiKY+lqwKKssox/4nD80LVjtrwtgKExmr/eyqKiOwK9KDa6KPmTDDk5tPlW9pRDCUep7EMtgg1SUGE2Qu5MxHLPJAN4fN+x78l4XcbUUsxiVmWKJcti1IReR/z2cpWS3hGZyQ2qWXF8EOcL6t3/Q7Y5GBllNEzutXyC22QYvW1AqeeDEIPVyT0na6dRTDY1EzPBvM9mhqMu5ySQSgt5tJ+Y/ubJa4Pgbl71J/TWE75aKTigm86Y1Qyd/JPOTDdfXnv3C8Ocif2dEV6DJXW/3XGTw3kuA+ERkTTWF649VeIP3cvyS5uS5XEa/I1ssSNNZTuPJiq2E3Ck7eg+WqK8yeRwQG00Qfw7KYBx/hsB4EIHpu5vR3ZiAWRGDq48IbQHt+JPQb4AZmymVlp79liLW/6sa357xbO8kFqEi3fea7cduL3wgp5j9rv69MXQeVBTqaapQSkUMjrVgq8FbjbceEc5XI7BCgWkXZYrQ4X4cdCx/dbhvAseadnb0TufApnV383JsNpxanKfF0/Q7RM74V/P323dF/R8T7/Ppiwwbjd/VSV7FyleSKY/+E2on5sYLXZ7OMZ/XXUVOE9HQPPYlAb3IHaRqR/Y6MxZ3XNkdy/gzl2q64AAAAAAA==",
-    "releaseTag": "v1.2.0",
-    "version": "1.2.0",
-    "versionName": "1.2.0",
-    "versionCode": "5",
-    "releaseUrl": "https://github.com/vvjee799-tech/Floryx/releases/tag/v1.2.0",
-    "publishedAt": "2026-12-08T16:24:50Z",
+    "releaseTag": "v1.4.1",
+    "version": "1.4.1",
+    "versionName": "1.4.1",
+    "versionCode": "8",
+    "releaseUrl": "https://github.com/vvjee799-tech/Floryx/releases/tag/v1.4.1",
+    "publishedAt": "2026-12-15T15:02:13Z",
     "apk": {
-      "name": "Floryx-v1.2.0.apk",
-      "id": 854528866,
-      "download": "https://github.com/vvjee799-tech/Floryx/releases/download/v1.2.0/Floryx-v1.2.0.apk",
-      "size": 19503963,
-      "sha256": "61b14aac9e323b2b0219da086d8d0deef11c30db71e945890ae5ca6e17edf943",
+      "name": "Floryx-v1.4.1.apk",
+      "id": 885655244,
+      "download": "https://github.com/vvjee799-tech/Floryx/releases/download/v1.4.1/Floryx-v1.4.1.apk",
+      "size": 19743376,
+      "sha256": "72f7ce57a75e27b880d34d1294d5de03cb6a93a2195f4a235ed59adf541fac23",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "00511c4600bc0a9141fa954fa3a27457f0f78f0e4dad5cc653d0daa7ebbdac75"
@@ -9509,7 +9638,13 @@
           "name": "android.permission.POST_NOTIFICATIONS"
         },
         {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
           "name": "android.permission.RECORD_AUDIO"
+        },
+        {
+          "name": "android.permission.SCHEDULE_EXACT_ALARM"
         },
         {
           "name": "android.permission.SYSTEM_ALERT_WINDOW"
@@ -9526,7 +9661,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 21
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -12186,7 +12321,7 @@
       "download": "https://github.com/Samantha-fd/Freezer/releases/download/v2.0.0/freezer-v2.0.0-release.apk",
       "size": 7213962,
       "sha256": "bd64aa9f722fff2a5adf3eac872fc94fe7bbc1ebff06b8c14789b321049ba2af",
-      "downloadCount": 516,
+      "downloadCount": 578,
       "manifestPermissions": [
         {
           "name": "android.permission.QUERY_ALL_PACKAGES"
@@ -12836,7 +12971,7 @@
       "download": "https://github.com/MohamedBechirMejri/kishi-controller-bridge/releases/download/v0.1.0/kishi-controller-bridge.apk",
       "size": 107479,
       "sha256": "ec7f96e058ef85de8ffa6065faed3ff34dc09a6b2b20de5c0444007f457bee9c",
-      "downloadCount": 264,
+      "downloadCount": 288,
       "manifestPermissions": [
         {
           "name": "moe.shizuku.manager.permission.API_V23"
@@ -14296,6 +14431,92 @@
     "githubStars": 1
   },
   {
+    "name": "PixelVolumeMixer",
+    "shortDescription": "Per-app media volume control for Android, with a floating overlay pill. No root needed: it uses [Shizuku](https://shizuku.rikka.app/) to reach the hidden audio APIs.",
+    "longDescription": "Per-app media volume control for Android, with a floating overlay pill. No root needed: it uses [Shizuku](https://shizuku.rikka.app/) to reach the hidden audio APIs.\n\nAndroid has one media volume for all apps. PixelVolumeMixer lets you set the volume of each app on its own, so you can keep music quiet while a video stays loud, or mute one game without touching the rest.\n\nThe mixer is tested on a Pixel 9 with Android 16.\n\nTo install without building, download the APK from [Releases](https://github.com/mahirxspencer/PixelVolumeMixer/releases/latest) and follow [Use](#use). The APK is signed with a self-signed key, so Android shows the usual sideload warning. You still need Shizuku.\n\nIf the debug build is installed, uninstall it first: the two builds use different keys. Uninstalling also clears the saved volumes.\n\nFor a local debug build, with no signing key:\n\ngit clone https://github.com/mahirxspencer/PixelVolumeMixer.git\n\nadb install app/build/outputs/apk/debug/app-debug.apk\n\nOn Windows, use `gradlew.bat assembleDebug`.\n\nThe build needs JDK 17 or newer and Android SDK 37. If Gradle cannot find the SDK, create `local.properties` with `sdk.dir=`.\n\nTo build the release APK, run `./gradlew assembleRelease`. Gradle signs it with the keystore named in a local `signing.properties` file (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`). That file and the keystore are git-ignored. Without them the release APK is unsigned.\n\n1. Install and start Shizuku on the device.",
+    "changelog": "Per-app volume control for Android, with a floating pill. No root; it uses [Shizuku](https://shizuku.rikka.app/).\n\n**File:** `PixelVolumeMixer-1.0.apk` — 23,540,463 bytes  \n**SHA-256:** `8d9349261fdfe518c5009f7fa2f5f0bb759a99026e3c9bc3c428f8591ad96228`\n\n## Install\n\n1. Install [Shizuku](https://shizuku.rikka.app/) and start it. Android 11 or newer can use wireless debugging; a computer with ADB also works.\n2. Install `PixelVolumeMixer-1.0.apk`. Android asks you to allow installs from this source, then shows a Play Protect warning because the key is self-signed.\n3. Open the app and allow Shizuku access.\n4. Turn on **Background Mixer Service**.\n5. Turn on **Floating Edge Overlay** and allow \"Display over other apps\". A small pill appears on the right edge. Drag it, or tap it for the quick mixer.\n6. Tap **+ Add App** to pick apps and set their volume.\n\n## Notes\n\n- Android 10 (API 29) or newer. The app is developed and tested on a Pixel 9 with Android 16.\n- Shizuku must run for the mixer to work. It uses hidden audio APIs, so there is no fallback.\n- Uninstall an older debug build first: the signatures differ and the install fails. Uninstalling clears saved volumes.\n- Source and build steps: [README](https://github.com/mahirxspencer/PixelVolumeMixer#readme).",
+    "icon": "https://raw.githubusercontent.com/mahirxspencer/PixelVolumeMixer/f9641680abb24d556e24bbe44038680b01e24570/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "README",
+      "shortDescription": "README",
+      "longDescription": "README",
+      "icon": "repository asset",
+      "changelog": "GitHub Release"
+    },
+    "package": "com.mahirxspencer.pixelvolumemixer",
+    "repository": "mahirxspencer/PixelVolumeMixer",
+    "sourceType": "open_source",
+    "license": "MIT",
+    "shizukuRole": "mandatory",
+    "evidence": {
+      "sourceCalls": [
+        "app/src/main/java/com/mahirxspencer/pixelvolumemixer/VolumeMixerManager.kt"
+      ],
+      "sourceManifest": [
+        "Shizuku legacy permission",
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [
+        "Lcom/mahirxspencer/pixelvolumemixer/VolumeMixerManager$rebindUserService$2;->invokeSuspend",
+        "Lcom/mahirxspencer/pixelvolumemixer/VolumeMixerManager;->bindUserService",
+        "Lcom/mahirxspencer/pixelvolumemixer/VolumeMixerManager;->requestShizukuPermission"
+      ],
+      "otherEngines": {},
+      "dexComplete": true,
+      "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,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",
+    "releaseTag": "v1.0",
+    "version": "1.0",
+    "versionName": "1.0",
+    "versionCode": "1",
+    "releaseUrl": "https://github.com/mahirxspencer/PixelVolumeMixer/releases/tag/v1.0",
+    "publishedAt": "2026-12-13T06:54:03Z",
+    "apk": {
+      "name": "PixelVolumeMixer-1.0.apk",
+      "id": 873457858,
+      "download": "https://github.com/mahirxspencer/PixelVolumeMixer/releases/download/v1.0/PixelVolumeMixer-1.0.apk",
+      "size": 23540463,
+      "sha256": "8d9349261fdfe518c5009f7fa2f5f0bb759a99026e3c9bc3c428f8591ad96228",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "01ff485b537d2dafb6bcf291f7656ff5b25a68be3f9a6efca10be4b9fa6d491c"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "com.mahirxspencer.pixelvolumemixer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 29,
+      "targetSdkVersion": 35,
+      "downloadCount": 13
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 0
+  },
+  {
     "name": "MC Chat Bridge",
     "shortDescription": "An Android, on-device chat reader for Minecraft Bedrock / NetEase mobile. It captures the game screen with MediaProjection, runs offline Chinese OCR, reconstructs chat lines, store",
     "longDescription": "An Android, on-device chat reader for Minecraft Bedrock / NetEase mobile. It captures the game screen with MediaProjection, runs offline Chinese OCR, reconstructs chat lines, stores them locally, and exposes a small local HTTP/JSON API. No root required.\n\nMinecraft mobile chat is drawn as pixels, not as accessible text. Existing tools usually need root, a PC-side capture card, or manual screenshots. This project keeps everything on the phone:\n\n`api.php` and `admin.php` are only **route names** served by the built-in Android HTTP server. There is no PHP interpreter on the phone.\n\nThe repository does **not** contain a signing keystore or passwords. Build a debug APK with Android Studio, or build a signed release by supplying environment variables:\n\nexport JAVA_HOME=/path/to/jdk-17\n\nexport ANDROID_HOME=/path/to/Android/Sdk\n\nexport ANDROID_SDK_ROOT=$ANDROID_HOME\n\nexport MCBRIDGE_KEYSTORE=/absolute/path/to/your.jks\n\nexport MCBRIDGE_STOREPASS='your-store-password'\n\nexport MCBRIDGE_KEY_ALIAS='your-key-alias'\n\nexport MCBRIDGE_KEYPASS='your-key-password'\n\nIf `MCBRIDGE_KEYSTORE` is absent or the passwords are empty, the release build is left unsigned instead of failing. The Gradle wrapper is not committed; use Gradle 8.14.x or open the project in Android Studio.",
@@ -14404,7 +14625,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 28
+      "downloadCount": 30
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -15024,7 +15245,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 152
+      "downloadCount": 222
     },
     "variants": [
       {
@@ -15082,7 +15303,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 376
+        "downloadCount": 524
       }
     ],
     "publisherMetadataMatched": false,
@@ -15589,7 +15810,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 32
+      "downloadCount": 49
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -18256,7 +18477,7 @@
       "download": "https://github.com/sameerasw/essentials/releases/download/v22.0/app-release.apk",
       "size": 21654978,
       "sha256": "4e373fda8ef7a542cb8fa7e9005dd9c9d05409e4139e9874e7b14b3b3ca74ff7",
-      "downloadCount": 31950,
+      "downloadCount": 33601,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
@@ -19226,7 +19447,17 @@
         "signerSha256Set": [
           "a6f09251b1fcfe6e362a5a34e85f344f006948a2eebc71dd2324d0d844b1090f"
         ],
-        "downloadCount": 3
+        "downloadCount": 3,
+        "manifestPermissions": [
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 34,
+        "targetSdkVersion": 35
       }
     ],
     "publisherMetadataMatched": false,
@@ -21912,7 +22143,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 3076
+    "githubStars": 3079
   },
   {
     "name": "Quick Settings Actions",
@@ -23199,7 +23430,7 @@
       "download": "https://github.com/SAKTHIVEL280/wallhue/releases/download/v1.0.1/Wallhue-v1.0.1.apk",
       "size": 52700508,
       "sha256": "369f58308f078992ee3b1815149f4af681caed0fca6eb75ee171e74384831262",
-      "downloadCount": 86
+      "downloadCount": 98
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -23896,7 +24127,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 7
+      "downloadCount": 9
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -25108,7 +25339,7 @@
       "download": "https://github.com/Mirochill/Phone-MCP/releases/download/v0.19.0/Phone-MCP-0.19.0.apk",
       "size": 3651555,
       "sha256": "5be0cec79eab589aa1f9d2545659c860f37427505b0c57d532637c84b66cf06f",
-      "downloadCount": 229,
+      "downloadCount": 266,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -26706,7 +26937,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 16
+      "downloadCount": 18
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -27015,11 +27246,11 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 37,
-      "downloadCount": 13
+      "downloadCount": 26
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 56
+    "githubStars": 59
   },
   {
     "name": "tempest",
@@ -27073,7 +27304,35 @@
       "download": "https://github.com/david-x3d/tempest/releases/download/v1.6.0/Tempest-1.6.0.apk",
       "size": 51927617,
       "sha256": "ca908adc7452ea09de2df5bc6facc9825da93fd5ac6c1689c353eaab31361243",
-      "downloadCount": 63
+      "downloadCount": 63,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.USE_FULL_SCREEN_INTENT"
+        },
+        {
+          "name": "io.github.davidx3d.tempest.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 31,
+      "targetSdkVersion": 36
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -27683,7 +27942,7 @@
     "variants": [],
     "publisherMetadataMatched": false,
     "embeddedIcon": "data:image/webp;base64,UklGRtQGAABXRUJQVlA4IMgGAADQIgCdASqAAIAAPj0cjEQiIaGVC5xcIAPEsQBrrLi/bvxA11zyn5Iey9T36t9/uF+jPzheOP9D/XvyV9+/qA8wD9N/9Z/b/7F+uXcQ8wH6s/st7x3oN/vXqAfzf/GdYB6AH7h+mZ+4Hwhftp+5fwG/s7//84b/pfZt/guVhko9rGZX7bfquFHa03QjIfEdpGphvjQ+mvYP/Wf0dvX7+yPsyfroWCcNuqryfSD3zPM0GFKlsESQ+OnBMmhah827Rw7QwpXdfm5hQZ2MPCaXCDIR39YIfg8jQXDi0LwrErmIJD2f0V3+qW8LVImgxdpshASNUgdUrICdzrKM8D1Mswmkru0DeG4zd0bbsKn2zDdITY3LP5e+AFobzeT6QfABsAD+6ezpG/4Cb+Am8BNWXfhPfhPFjAAAFXSzpv9uMm1/CoPe3sQfJ66u8rfOiHzQ0noBV80O9Vwmx4fZzaCOPst8MogBX63OesGMZOrPM92UytozrfHJEmKGTwtRx/YtWz+87gnrksbp8lC0amFfS2p3df/unwlK2cksX0C4cKgZiwbK1dyLcEYSkXKhxQkwquCtmheqf8Iy89C+j1D/kdBrIjPGDvfXo7/HqU9+gKLkZNdw3h6u3SbX8wvC2UY3rqVzuba/X9R2DB2fzoVC7RpLSPv2e8gvRId/b2oZ5ztxRrFYJAhUhasnFPBpOtQ519Kr8pbYbv09+EvjMjl4Pln+OsC5PfeYYFtGVsXRxLH5JCM8DvodQ6B8vnrq8C7x7NM/5b81r5i0J9T8fh6c0JOeHc/5Ffs/pSke0vVVYuW/WzhhbzyrrFM+RyOxmovmpW2Am+CZRVx4aEhjgMaZiYAs6uecGchybf5xkoXTL0z72GoERS2CmJm1fwiM6lDn8oNWqfk9pNxPu7oKbEzjk+r20+hNVaXuZMDf8LAKlQvLO1qEIHt1rbeSLt2QX0fugzWo5mBG/1v9R1FcSM24C1nbfN9i/R5Ej8il9SSBk1YA/cRfx5i9yrxy4V5/sXCzInPWWj8W22UNyytxJaKzAwhYekpfqF/bcRowDliUF5xiVwbXXEvfEXSkdVij61AqYANdCQMYuQfG6V/S+fXrjHfU6bWhYYUAWrAmjKqe4/71sp4UJxqfKZ58K8N4BmbYzR9/uR+xFzcchjDs728rtnIBNmcYmAZlmM+qslsP23D/M7/IbCgNyuCiF/tf3wuvDw3WH17MT19b8KC9obUdCcXoeUedUbZVCtY63nVqzz10ke3U+KqaTQbFpLux/oW2O+eGeL2LP2Htz/Z/IoR33+fepciNsLDDGd36Tb9InzY/3Ge9jn7iXkPxMkS+yoG3pzg1FFSWdvdGwJJkKSAikJntKrQ3Pivb9lX5MlxE+fjRzbJOy4E/e2qGrpEvu47lNAMXUvhGBFt+rPzpNWwIDK387rqEGWzTr7dtKgVvXSECv01NUACchRUjSmRM7NeMt8n79Buv0UEnn5KZzGT66i8sugqFqzQtDwz9zyIuXpi6bRri2oiuK2vI9AYNLOMXU5OkGZbviSkykQ3X1/VpL4FHB/9cq7siyAuo3OKK4AWWcr6W+VkzcPUeW9HmSIvySstdHHEqmHzpcELTTJBc/SO70/097w1VtY4xVYtizkCl4JUCwaq+tjr0JuJ76DD8JlR8BYyGpTzce5pcB8JPUgcAuCz4o/M/KxdnWl1yJbA5G80J/Obc8H1Gd7D5VA35rOIUD3rkx9ph5sXKp0N84YudQmNxszvy8IgSHUI7aj1KNRvOt3PcCB4+SWNhwGcEOf458celF4HAiSVLxjjMXWtRqlFPFZemRABbvneSe2eJZyET1ATmz03hx7CCL3zU76nZy7xeNZxeGnYkwoHzrBBNS/zif86COwImp/YiE+I1Advx5QAol5+eyuWD1wcxetyGsBUwAa9yQrMeLuzd6wQtSnN6/npmOwiqb4AONiw7QmtKP67qSDlOxvRU3agyt4mYKXYnVG9LBrIdFg0UHZRck/GJXY+SUbXlivj4U/L3yBE4eBFahnGfvPS8Vib6yJVRvA8fp3h+qxTk8yzDhvtlXnK/QEXyNVwLXjpFYYHJeYdGN/5C5BGaMbY64kFJg0Vk0N3bVJk6ADFs5wbXMi6kiPkI5fANalM4+aBxGrvqyZXxNZ9xTXoowQvEwe/3d2gR8WI4B2QEG0B7D9gV6gTmrm3C7zUXK2Eega5elIbTaokQWMecgVPh8OOVwSXjRK41OMXCeER+tOvVIgYkN4o/DbAGOuDz24evHoBJzO/N+K09Bcj5ResdAz9QmVckAAMXzLwAAAAAAA==",
-    "githubStars": 1213
+    "githubStars": 1214
   },
   {
     "name": "Call Recorder",
@@ -28061,7 +28320,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 440
+    "githubStars": 442
   },
   {
     "name": "EmuTran",
