@@ -92,3 +92,27 @@ class UnconfirmedIconTargetTests(unittest.TestCase):
         row['binaryCache']['2'].pop('debuggable')
         row['repo']['topics'] = []
         self.assertEqual(list(bot.unconfirmed_icon_targets(row)), [])
+
+
+class UnconfirmedDisplayTests(unittest.TestCase):
+    def test_saved_readme_and_fastlane_fields_are_used_when_current(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        import bot
+        row = {'repo': {'name': 'a/b', 'topics': ['shizuku'], 'branch': 'main'},
+               'workMarker': [[1, 'v1', 2, '', 'x', 1000, 'app.apk']],
+               'binaryCache': {'2': {'package': 'a.b.app'}}}
+        row['displayRefresh'] = {'a.b.app': {'key': bot.display_key(row, 'v1'), 'fields': {
+            'longDescription': 'Long text', 'icon': 'https://raw.githubusercontent.com/a/b/main/icon.png',
+            'screenshots': ['https://raw.githubusercontent.com/a/b/main/s1.png', 'javascript:alert(1)']}}}
+        item = P.unconfirmed([row], set(), set())[0]
+        self.assertEqual(item['longDescription'], 'Long text')
+        self.assertEqual(item['screenshots'], ['https://raw.githubusercontent.com/a/b/main/s1.png'])
+        row['displayRefresh']['a.b.app']['key'] = 'stale'
+        self.assertNotIn('longDescription', P.unconfirmed([row], set(), set())[0])
+
+    def test_unconfirmed_entries_feed_display_refresh(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        import bot
+        row = {'repo': {'name': 'a/b', 'topics': ['shizuku']},
+               'workMarker': [[1, 'v1', 2, '', 'x', 1000, 'app.apk']], 'binaryCache': {'2': {'package': 'a.b.app'}}}
+        self.assertEqual(list(bot.unconfirmed_entries(row)), [{'package': 'a.b.app', 'releaseTag': 'v1'}])

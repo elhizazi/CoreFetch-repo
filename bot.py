@@ -1019,12 +1019,28 @@ def display_key(row,tag):
             row.get('sourceSha') if row.get('sourceRef')==tag else None]
 
 
+def unconfirmed_entries(row):
+    """Minimal entries (package, releaseTag) for topic-tagged repositories shown as unconfirmed."""
+    info=row.get('repo') or {}
+    if 'shizuku' not in [str(t).casefold() for t in info.get('topics') or []] or row.get('apps'):
+        return
+    assets={str(m[2]):m for m in (row.get('workMarker') or row.get('marker') or []) if isinstance(m,list) and len(m)>=7}
+    for key,b in (row.get('binaryCache') or {}).items():
+        m=assets.get(str(key))
+        if (m and isinstance(b,dict) and not b.get('error') and not b.get('debuggable') and not b.get('split')
+                and not b.get('testOnly') and isinstance(b.get('package'),str) and isinstance(m[1],str)):
+            yield {'package':b['package'],'releaseTag':m[1]}
+
+
 def refresh_cached_display(api,rows,max_apps=24):
     """Refresh static display fields on saved entries independently of release scan."""
     due=[]
     for row in rows:
         present={a['package']:a for a in row.get('apps',[])}
         entries={e['package']:e for e in rc.eligible_entries(row) if e['package'] not in present}
+        for e in unconfirmed_entries(row):
+            if e['package'] not in present:
+                entries.setdefault(e['package'],e)
         for pack,target in (present|entries).items():
             tag=target.get('releaseTag')
             if not tag:
@@ -1770,7 +1786,7 @@ def main():
                 save(state,st)
         run['publisherBetaIntake']=prime_publisher_metadata(api,
             (r for r in st['repos'].values() if r.get('releaseAvailability')=='prerelease_only'),stamp,max_checks=8)
-        run['displayRefreshed']=refresh_cached_display(api,st['repos'].values())
+        run['displayRefreshed']=refresh_cached_display(api,st['repos'].values(),max_apps=45)
         refresh_icon_sources(api,st['repos'].values(),stamp)
         run['permissionsBackfilled']=refresh_manifest_permissions(api,st['repos'].values())
         run['iconsRecovered']=refresh_missing_artwork(api,st['repos'].values(),max_apps=8,max_bytes=120*1024**2)

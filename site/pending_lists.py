@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from artwork import embedded_icon
+from artwork import embedded_icon, web_art
 from apk_signatures import verified_signers
 from experimental_releases import ASSET, BETA, REJECT, exact_github, safe_tag
 from manifest_permissions import copy_manifest_fields
@@ -65,6 +65,54 @@ def _apk(repo, tag, asset, binary):
     return apk
 
 
+def _display(row, package, tag):
+    """Fastlane / store-file / README fields saved for this release, if still current."""
+    saved = (row.get('displayRefresh') or {}).get(package) or {}
+    try:
+        import bot
+        if saved.get('key') != bot.display_key(row, tag):
+            return {}
+    except (ImportError, KeyError, TypeError, AttributeError):
+        return {}
+    fields = saved.get('fields') or {}
+    out = {}
+    for key, limit in (('name', 100), ('shortDescription', 280), ('longDescription', 6000), ('category', 100)):
+        if isinstance(fields.get(key), str) and fields[key].strip():
+            out[key] = fields[key][:limit]
+    for key in ('icon', 'banner'):
+        if art := web_art(fields.get(key)):
+            out[key] = art
+    if isinstance(fields.get('screenshots'), list):
+        shots = [v for x in fields['screenshots'][:12] if (v := web_art(x))]
+        if shots:
+            out['screenshots'] = shots
+    return out
+
+
+def _display(row, package, tag):
+    """Fastlane / store-file / README fields saved for this release, if still current."""
+    saved = (row.get('displayRefresh') or {}).get(package) or {}
+    try:
+        import bot
+        if saved.get('key') != bot.display_key(row, tag):
+            return {}
+    except (ImportError, KeyError, TypeError, AttributeError):
+        return {}
+    fields = saved.get('fields') or {}
+    out = {}
+    for key, limit in (('name', 100), ('shortDescription', 280), ('longDescription', 6000), ('category', 100)):
+        if isinstance(fields.get(key), str) and fields[key].strip():
+            out[key] = fields[key][:limit]
+    for key in ('icon', 'banner'):
+        if art := web_art(fields.get(key)):
+            out[key] = art
+    if isinstance(fields.get('screenshots'), list):
+        shots = [v for x in fields['screenshots'][:12] if (v := web_art(x))]
+        if shots:
+            out['screenshots'] = shots
+    return out
+
+
 def unconfirmed(repos, published_packages, published_repos):
     """Topic-tagged repositories with a release APK whose Shizuku dependency could not be confirmed.
 
@@ -104,6 +152,7 @@ def unconfirmed(repos, published_packages, published_repos):
                 item['apk'] = apk
             if icons.get(package):
                 item['embeddedIcon'] = icons[package]
+            item.update(_display(row, package, tag))
             out[package] = item
             break
     return sorted(out.values(), key=lambda r: (-r['githubStars'], r['repository'].casefold()))
