@@ -87,9 +87,10 @@
       ],
       "minSdkVersion": 21,
       "targetSdkVersion": 34,
-      "downloadCount": 11
+      "downloadCount": 12
     },
     "variants": [],
+    "publisherMetadataMatched": false,
     "githubStars": 0
   },
   {
@@ -777,6 +778,7 @@
       "downloadCount": 7
     },
     "variants": [],
+    "publisherMetadataMatched": false,
     "githubStars": 0
   },
   {
@@ -892,6 +894,7 @@
       "downloadCount": 32
     },
     "variants": [],
+    "publisherMetadataMatched": false,
     "githubStars": 4
   },
   {
@@ -1177,6 +1180,7 @@
       "downloadCount": 75
     },
     "variants": [],
+    "publisherMetadataMatched": false,
     "githubStars": 31
   },
   {
@@ -1325,7 +1329,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 37,
-      "downloadCount": 4328
+      "downloadCount": 28301
     },
     "variants": [],
     "publisherMetadataMatched": false,

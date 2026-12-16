@@ -277,7 +277,10 @@
     },
     {
       "package": "com.rosan.dhizuku",
-      "status": "new_needs_role_review",
+      "status": "existing_or_variant",
+      "matches": [
+        "com.toolbox.dhizuku"
+      ],
       "name": "Dhizuku",
       "version": "2.13.1",
       "source": "https://github.com/iamr0s/Dhizuku",
