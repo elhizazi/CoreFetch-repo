@@ -1,3 +1,0 @@
-# GitLab projects that are always checked, even without a Shizuku topic.
-# One path per line, for example: group/project
-AuroraOSS/AuroraStore

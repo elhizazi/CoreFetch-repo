@@ -125,21 +125,6 @@ class Client:
         return digest.hexdigest()
 
 
-def extra_projects():
-    """Projects always analysed even when they carry no Shizuku topic (one path per line in gitlab_projects.txt)."""
-    path = Path(__file__).with_name('gitlab_projects.txt')
-    try:
-        lines = path.read_text(encoding='utf-8').splitlines()
-    except OSError:
-        return []
-    found = []
-    for line in lines:
-        line = line.split('#')[0].strip()
-        if re.fullmatch(r'[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+', line):
-            found.append(line)
-    return found[:40]
-
-
 def candidates(client):
     seen = {}
 
@@ -155,15 +140,8 @@ def candidates(client):
         collect('topic=' + urllib.parse.quote(topic), 'topic:' + topic)
     for text in SEARCH:
         collect('search=' + urllib.parse.quote(text), 'search:' + text)
-    for path in extra_projects():
-        if any(p.get('path_with_namespace', '').lower() == path.lower() for p in seen.values()):
-            continue
-        found = client.get('/projects/' + urllib.parse.quote(path, safe=''))
-        if isinstance(found, dict) and found.get('id') and not is_spam(found.get('path_with_namespace')):
-            seen.setdefault(found['id'], dict(found, via='listed'))
     ordered = sorted(seen.values(), key=lambda p: (not p['via'].startswith('topic'), -(p.get('star_count') or 0)))
-    listed = [p for p in ordered if p['via'] == 'listed']
-    return listed + [p for p in ordered if p['via'] != 'listed'][:MAX_PROJECTS]
+    return ordered[:MAX_PROJECTS]
 
 
 def analyse(client, project, release, link):

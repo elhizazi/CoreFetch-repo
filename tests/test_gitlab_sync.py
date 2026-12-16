@@ -77,7 +77,3 @@ class ExtrasAndDownloadTests(unittest.TestCase):
         self.assertIn('signatureStatus', card['apk'])
         card = G.unconfirmed({'results': {'u/a': item(role='review', signature='unverified')}}, set())[0]
         self.assertNotIn('signatureStatus', card['apk'])
-
-    def test_extra_project_list_is_read(self):
-        import gitlab_scan as S
-        self.assertIn('AuroraOSS/AuroraStore', S.extra_projects())
