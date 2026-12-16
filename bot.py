@@ -271,6 +271,14 @@ def readme_name(value):
     return (match.group(1).strip() if match else val)[:90]
 
 
+_PRICES={'free':'free','iap':'iap','in_app_purchases':'iap','in-app-purchases':'iap','in_app_purchase':'iap','paid':'paid'}
+
+
+def declared_price(value):
+    """Price class a developer states in shizu_store.json: free, iap (in-app purchases) or paid."""
+    return _PRICES.get(re.sub(r'\s+','_',value.strip().lower())) if isinstance(value,str) else None
+
+
 def publisher_details(entry, repo, ref):
     def fields(value):
         if not isinstance(value,dict): return {}
@@ -285,6 +293,8 @@ def publisher_details(entry, repo, ref):
     output={}
     if base:=fields({k:entry.get(k) for k in ('app_website','developer_message')}):
         output['default']=base
+    if price:=declared_price(entry.get('price')):
+        output.setdefault('default',{})['price']=price
     langs=entry.get('locales')
     if isinstance(langs,dict):
         for k,value in list(langs.items())[:22]:

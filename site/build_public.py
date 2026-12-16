@@ -133,6 +133,7 @@ def build(source, dest):
                     ) if isinstance(item.get(key),str) and item[key].strip()}
                     for key in ('banner_url','icon_url','app_website'):
                         if url:=secure_url(item.get(key)):clean[key]=url
+                    if item.get('price') in ('free','iap','paid'):clean['price']=item['price']
                     if clean:localized[k]=clean
                 if localized:app['publisherDetails']=localized
         if row.get("roleSource") in ("publisher","release_docs") or (external and row.get("roleSource")==distribution+"_docs"):

@@ -145,7 +145,7 @@ function adapt(x){
     downloadReview:a.downloadReview===true,certificate:signerSet(apt),otherDistributions:!playOnly&&Array.isArray(a.otherDistributions)?a.otherDistributions.slice(0,2).map(v=>distributionOption(v,pk)).filter(Boolean):[],
     stars:catalogCount(a.githubStars??a.stargazers_count),
     downloads:!fd&&!iz&&!gl&&!playOnly?catalogCount(apt.downloadCount??apt.download_count):null,
-    apkName:str(apt.name),category:str(a.category),time:Date.parse(str(a.publishedAt)),apk:playOnly?'':iz?izLink(apt.download,pk,true):fd?fdLink(apt.download,pk,true):gl?glLink(apt.download,true):ghRelease(apt.download),release:playOnly?'':iz?izLink(a.releaseUrl,pk,false):fd?fdLink(a.releaseUrl,pk,false):gl?glLink(a.releaseUrl,false):ghRelease(a.releaseUrl),size:bytes(apt.size),
+    apkName:str(apt.name),category:str(a.category),price:priceOf(a),time:Date.parse(str(a.publishedAt)),apk:playOnly?'':iz?izLink(apt.download,pk,true):fd?fdLink(apt.download,pk,true):gl?glLink(apt.download,true):ghRelease(apt.download),release:playOnly?'':iz?izLink(a.releaseUrl,pk,false):fd?fdLink(a.releaseUrl,pk,false):gl?glLink(a.releaseUrl,false):ghRelease(a.releaseUrl),size:bytes(apt.size),
     banner:artworkURL(a.banner),icon:artworkURL(a.icon),embeddedIcon:embeddedArtwork(a.embeddedIcon),shots:Array.isArray(a.screenshots)?a.screenshots.slice(0,12).map(v=>https(v)).filter(Boolean):[],
     perms:Array.isArray(apt.manifestPermissions)?[...new Set(apt.manifestPermissions.map(x=>str(rec(x).name)).filter(n=>/^[A-Za-z0-9_.]{1,200}$/.test(n)))].slice(0,300):[],minSdk:Number.isInteger(apt.minSdkVersion)?apt.minSdkVersion:0,targetSdk:Number.isInteger(apt.targetSdkVersion)?apt.targetSdkVersion:0,
     variants:!playOnly&&Array.isArray(a.variants)?a.variants.slice(0,40).map(rec).filter(v=>ghRelease(v.download)):[],
@@ -211,8 +211,10 @@ function editionLabel(a){
   if(/(?:^|[-_.])github(?:[-_.]|$)/.test(file))return t('githubVariant');
   return t('mainEdition');
 }
-function matchProject(project,role,source,publisher,terms,lic,cat){
-  const eligible=project.builds.filter(a=>(!role||a.role===role)&&(!source||(source==='google_play'?!!a.play:a.source===source))&&(!publisher||a.publisherMetadataMatched||a.publisherMetadataDeclared)&&(!lic||(a.license||'—')===lic)&&(!cat||a.cats.includes(cat)));
+function priceOf(a){const d=a&&a.publisherDetails&&typeof a.publisherDetails==='object'?a.publisherDetails.default:null;const v=d&&typeof d==='object'?str(d.price):'';return v==='free'||v==='iap'||v==='paid'?v:'';}
+function priceMatch(v,f){return !f||(f==='iapPaid'?v==='iap'||v==='paid':v===f);}
+function matchProject(project,role,source,publisher,terms,lic,cat,price){
+  const eligible=project.builds.filter(a=>(!role||a.role===role)&&(!source||(source==='google_play'?!!a.play:a.source===source))&&(!publisher||a.publisherMetadataMatched||a.publisherMetadataDeclared)&&(!lic||(a.license||'—')===lic)&&priceMatch(a.price,price)&&(!cat||a.cats.includes(cat)));
   return eligible.find(a=>terms.every(t=>a.search.includes(t)))||null;
 }
 function artworkURL(value){const url=https(value);if(!url)return '';const u=new URL(url),host=u.hostname.toLowerCase();
@@ -244,7 +246,7 @@ function publisherBadge(a){
   return b;
 }
 function badges(a){const w=el('div','badges');w.append(a.providerKind?el('span','badge publisher-metadata',providerLabel(a)):el('span','badge '+a.role,roleText(a)),el('span','badge '+a.source,labelSource[a.source]));if(a.play&&!a.beta)w.prepend(el('span','badge publisher-metadata','Google Play'));if(a.beta)w.prepend(el('span','badge beta','Beta'));if(a.iz)w.prepend(el('span','badge publisher-metadata','IzzyOnDroid'));if(a.gl)w.prepend(el('span','badge publisher-metadata','GitLab'));if(a.fd)w.prepend(el('span','badge publisher-metadata','F-Droid'));if(a.statusOnly)w.replaceChildren(el('span','badge awaiting',t('noDownload')));
-const pb=publisherBadge(a);if(pb)w.append(pb);if(a.category)w.append(el('span','badge',a.category));return w;}
+const pb=publisherBadge(a);if(pb)w.append(pb);if(a.category)w.append(el('span','badge',a.category));if(a.price==='iap'||a.price==='paid')w.append(el('span','badge price-'+a.price,t(a.price==='iap'?'priceIap':'pricePaid')));return w;}
 function button(text,cb,cls='btn'){const b=el('button',cls,text);b.type='button';b.addEventListener('click',cb);return b;}
 function link(text,url,cls='btn',download=false){const a=el('a',cls);a.href=url;a.rel='noopener noreferrer';a.target='_blank';if(download)a.append(glyph('arrow'));a.append(document.createTextNode(text));return a;}
 function makeCard(a,builds){const article=el('article','card'),body=el('div','card-body'),foot=el('div','card-bottom'),line=el('p','desc',a.short||a.long||t('noDescription'));
@@ -534,13 +536,13 @@ function render(){
   const role=roleFilter,source=by('source').value,publisher=by('publisher').value,lic=by('license').value,sort=by('sort').value;
   const section=currentCategory(),categories=sections();
   const chosen=categories.find(x=>x.key===section);
-  const dirty=!!(q||role||source||publisher||lic||section||sort!=='recent'),grouped=!dirty&&view!=='list';
+  const dirty=!!(q||role||source||publisher||by('price').value||lic||section||sort!=='recent'),grouped=!dirty&&view!=='list';
   const panels=browsePanels(view,dirty,!!catalog.length,!!providerCatalog.length);
   by('clearQuery').hidden=!by('query').value;by('resetFilters').hidden=!dirty;
   by('shelves').hidden=!grouped;by('advBtn').classList.toggle('on',!!(role||source||publisher||lic||sort!=='recent'));
   const selected=id=>by(id).selectedOptions[0]?.textContent||'';
   const active=[role&&section!=='pending'?labelRole[role]:'',source&&section!=='open'?selected('source'):'',
-    publisher?selected('publisher'):'',lic?lic:'',sort!=='recent'?selected('sort'):''].filter(Boolean);
+    publisher?selected('publisher'):'',by('price').value?selected('price'):'',lic?lic:'',sort!=='recent'?selected('sort'):''].filter(Boolean);
   const summary=by('activeFilters');summary.hidden=!active.length;summary.textContent=active.join(' · ');
   for(const c of by('qn').children)c.setAttribute('aria-pressed',String(c.dataset.k===section));
   if(panels.spot&&!spotlightReady){
@@ -562,7 +564,7 @@ function render(){
   // Home previews already use the grouped sections; don't match/sort the whole list again.
   // In simple view, a search can still find alternatives, as ordinary rows.
   const candidates=view==='list'&&terms.length&&!section?[...pool,...providerCatalog]:pool;
-  const result=grouped?[]:candidates.map(project=>({a:matchProject(project,role,source,publisher,terms,lic,category),builds:project.builds})).filter(x=>x.a);
+  const result=grouped?[]:candidates.map(project=>({a:matchProject(project,role,source,publisher,terms,lic,category,by('price').value),builds:project.builds})).filter(x=>x.a);
   const alpha=(a,b)=>collator.compare(a.n,b.n)||collator.compare(a.pk,b.pk);
   const order=sort==='name'?alpha:sort==='small'?(a,b)=>(a.size||Infinity)-(b.size||Infinity)||alpha(a,b):(a,b)=>(b.time||0)-(a.time||0)||alpha(a,b);
   if(includePending&&section==='light'&&sort==='recent')result.sort((a,b)=>(a.a.size||Infinity)-(b.a.size||Infinity)||alpha(a.a,b.a));
@@ -604,6 +606,7 @@ function summaryBadges(a,builds=[a],{grid=true,shortPending=false}={}){
     pill.title=roleText(a);pill.setAttribute('aria-label',pill.title);state.append(pill);
   }else put(roleText(a),a.role);
   const pb=publisherBadge(a);if(pb){pb.classList.add('badge-capsule','badge-trust');state.append(pb);}
+  if(a.price==='iap'||a.price==='paid')put(t(a.price==='iap'?'priceIap':'pricePaid'),'price-'+a.price);
   if(builds.length>1)put(tn('editionCount',builds.length),'edition-count');
   const available=new Set(builds.flatMap(cardPlatforms));
   for(const [key,label] of Object.entries(platformNames))if(available.has(key))put(label,'badge-platform platform-'+key,platforms);
@@ -932,7 +935,7 @@ function ingest(raw,origin){
   if(!detailPage)renderHome();
 }
 function rerender(){limit=24;render();}
-function resetAll(){by('query').value=by('source').value=by('publisher').value=by('license').value='';by('sort').value='recent';setRole('');catFilter='';}
+function resetAll(){by('query').value=by('source').value=by('publisher').value=by('license').value=by('price').value='';by('sort').value='recent';setRole('');catFilter='';}
 function resetFilters(){resetAll();rerender();}
 function toggleFilters(open,focus=true){
   by('adv').hidden=!open;by('advBtn').setAttribute('aria-expanded',String(open));
@@ -948,7 +951,7 @@ for(const b of roleButtons)b.addEventListener('click',()=>{
 });
 by('resetFilters').addEventListener('click',resetFilters);
 by('clearQuery').addEventListener('click',()=>{by('query').value='';rerender();by('query').focus();});
-for(const id of ['query','source','publisher','license','sort'])by(id).addEventListener(id==='query'?'input':'change',()=>{
+for(const id of ['query','source','publisher','price','license','sort'])by(id).addEventListener(id==='query'?'input':'change',()=>{
   if(id==='source')catFilter=syncCategory(catFilter,roleFilter,by('source').value);
   rerender();
 });

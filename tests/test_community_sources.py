@@ -118,3 +118,20 @@ class PullTests(unittest.TestCase):
         self.assertEqual(state['communitySources']['fdroid:com.x.app'],
                          {'kind': 'fdroid', 'ref': 'com.x.app', 'role': 'optional', 'issue': 9, 'name': 'Cool App'})
         self.assertEqual(total, 1)
+
+
+class PriceTests(unittest.TestCase):
+    def test_declared_price_accepts_only_known_classes(self):
+        import bot
+        self.assertEqual(bot.declared_price('Free'), 'free')
+        self.assertEqual(bot.declared_price(' IAP '), 'iap')
+        self.assertEqual(bot.declared_price('in app purchases'), 'iap')
+        self.assertEqual(bot.declared_price('paid'), 'paid')
+        for bad in ('cheap', '', None, 5, '$3'):
+            self.assertIsNone(bot.declared_price(bad))
+
+    def test_price_travels_only_through_publisher_details(self):
+        import bot
+        details = bot.publisher_details({'price': 'iap', 'app_website': 'https://example.com'}, 'a/b', 'main')
+        self.assertEqual(details['default']['price'], 'iap')
+        self.assertNotIn('price', bot.publisher_details({'price': 'huge'}, 'a/b', 'main').get('default', {}))
