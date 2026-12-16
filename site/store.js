@@ -84,7 +84,7 @@ addEventListener('pagehide',()=>{
 });
 const count=new Intl.NumberFormat(language),collator=new Intl.Collator(language,{numeric:true,sensitivity:'base'});
 const stamp=new Intl.DateTimeFormat(language,{dateStyle:'medium'});
-let catalog=null,pendingCatalog=[],betaCatalog=[],statusCatalog=[],queueCatalog=[],noApkCatalog=[],unconfirmedCatalog=[],providerCatalog=[],limit=24,generationTime=null,roleFilter='';
+let catalog=null,pendingCatalog=[],betaCatalog=[],statusCatalog=[],queueCatalog=[],noApkCatalog=[],providerCatalog=[],limit=24,generationTime=null,roleFilter='';
 const roleButtons=Array.from(by('roleFilters')?.querySelectorAll('[data-role]')||[]);
 function setRole(value){
   roleFilter=value;
@@ -551,13 +551,13 @@ function render(){
   const g=by('cards');g.hidden=grouped;g.classList.toggle('list',view==='list');
   g.classList.remove('layout-rail');g.classList.toggle('result-rails',view==='store'&&!grouped);
   by('sentinel').hidden=grouped||view==='store';
-  for(const k of ['pending','beta','status','unconfirmed','queue','noapk'])by(k+'Intro').hidden=section!==k;
+  for(const k of ['pending','beta','status','queue','noapk'])by(k+'Intro').hidden=section!==k;
   const shelfMatches=panels.providers?markProviderMatches(q,terms):0;
   const category=CATS.some(([key])=>key===section)?section:'';
   const includePending=role==='unclassified'&&(category||['open','recent','light'].includes(section));
   const pool=section==='pending'?pendingCatalog:includePending?[...catalog,...pendingCatalog].filter(
     p=>section!=='light'||p.builds.some(a=>a.size>0)):chosen?chosen.items:
-    q&&!role&&!section?[...catalog,...pendingCatalog,...betaCatalog,...statusCatalog,...unconfirmedCatalog,...queueCatalog,...noApkCatalog]:catalog;
+    q&&!role&&!section?[...catalog,...pendingCatalog,...betaCatalog,...statusCatalog,...queueCatalog,...noApkCatalog]:catalog;
   // Home previews already use the grouped sections; don't match/sort the whole list again.
   // In simple view, a search can still find alternatives, as ordinary rows.
   const candidates=view==='list'&&terms.length&&!section?[...pool,...providerCatalog]:pool;
@@ -741,7 +741,6 @@ function sections(){
     ...CATS.map(([key,title])=>[key,title,recent.filter(p=>p.builds.some(a=>a.cats.includes(key)))]),
     ['status',CATL.status,statusCatalog],
     ['pending',t('pendingHeading'),pendingCatalog],
-    ['unconfirmed',t('categoryUnconfirmed'),unconfirmedCatalog],
     ['queue',t('categoryQueue'),queueCatalog],
     ['noapk',t('categoryNoApk'),noApkCatalog],
     ['beta',t('betaHeading'),[...betaCatalog].sort(byTime)]
@@ -864,7 +863,7 @@ function openSharedApp(){
   const query=new URLSearchParams(location.search),ids=query.getAll('id');
   const id=ids.length===1?ids[0]:'';
   if(androidPackageId(id)||repoOnlyId(id)){
-    const projects=query.get('edition')==='beta'?betaCatalog:[...catalog,...providerCatalog,...pendingCatalog,...statusCatalog,...unconfirmedCatalog,...queueCatalog,...noApkCatalog,...betaCatalog];
+    const projects=query.get('edition')==='beta'?betaCatalog:[...catalog,...providerCatalog,...pendingCatalog,...statusCatalog,...queueCatalog,...noApkCatalog,...betaCatalog];
     for(const project of projects){
       const app=project.builds.find(build=>build.pk===id);
       if(app){openDetail(app,project.builds);return;}
@@ -893,7 +892,7 @@ function ingest(raw,origin){
   providerCatalog=[...providers.values()].sort((a,b)=>Number(b.providerKind==='official')-Number(a.providerKind==='official')||collator.compare(a.n,b.n)).map(a=>({primary:a,builds:[a]}));
   const normal=next.filter(a=>!a.beta&&!providers.has(providerKey(a)));
   catalog=groupProjects(normal);
-  const existing=new Set(normal.map(a=>a.pk));pendingCatalog=[];betaCatalog=[];statusCatalog=[];queueCatalog=[];noApkCatalog=[];unconfirmedCatalog=[];
+  const existing=new Set(normal.map(a=>a.pk));pendingCatalog=[];betaCatalog=[];statusCatalog=[];queueCatalog=[];noApkCatalog=[];
   try{const pending=JSON.parse(by('cfPendingData').textContent||'null');
     if(pending&&compatibleReviewSnapshot(pending.generatedAt,raw.generatedAt)){
       if(Array.isArray(pending.apps))pendingCatalog=pending.apps.map(adapt).filter(a=>a?.pendingReview&&!a.beta&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
@@ -903,13 +902,13 @@ function ingest(raw,origin){
           statusOnly:true,awaitingStable:true,publisherMetadataDeclared:true}))
         .filter(a=>a&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
       const listed=(rows,flag)=>rows.slice(0,500).map(a=>adapt({package:a?.package,name:a?.name,repository:a?.repository,
-          shortDescription:a?.shortDescription,githubStars:a?.githubStars,license:a?.license,releaseTag:a?.releaseTag,
+          shortDescription:a?.shortDescription,githubStars:a?.githubStars,license:a?.license,releaseTag:a?.releaseTag,embeddedIcon:a?.embeddedIcon,
           ...(a?.distribution==='gitlab'?{distribution:'gitlab',releaseUrl:a.releaseUrl}:{}),
           statusOnly:true,awaitingStable:true,[flag]:true}))
         .filter(a=>a&&!existing.has(a.pk)&&!providers.has(providerKey(a))).map(a=>({primary:a,builds:[a]}));
       if(Array.isArray(pending.queueApps))queueCatalog=listed(pending.queueApps,'queued');
       if(Array.isArray(pending.noApkApps))noApkCatalog=listed(pending.noApkApps,'noApk');
-      if(Array.isArray(pending.unconfirmedApps))unconfirmedCatalog=listed(pending.unconfirmedApps,'unconfirmed');
+      if(Array.isArray(pending.unconfirmedApps)){const have=new Set(pendingCatalog.map(x=>x.primary.pk));pendingCatalog=[...pendingCatalog,...listed(pending.unconfirmedApps,'unconfirmed').filter(x=>!have.has(x.primary.pk))];}
       if(Array.isArray(pending.betaApps)){
         const unique=new Map();
         for(const a of pending.betaApps.map(adapt))if(a?.beta&&a.apk&&!a.downloadReview&&!providers.has(providerKey(a))){

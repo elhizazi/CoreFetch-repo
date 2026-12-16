@@ -65,10 +65,10 @@ test('stable sections precede unclassified and beta in the home and navigation s
  const code=js.slice(js.indexOf('let sectionCache='),js.indexOf('const providerMotion='));
  const app={primary:{size:10,time:10},builds:[{source:'open_source',cats:['tools']}]};
  const sections=vm.runInNewContext(code+';sections()',{
-  t:k=>en[k],catalog:[app],pendingCatalog:[app],betaCatalog:[app],statusCatalog:[app],queueCatalog:[app],unconfirmedCatalog:[app],noApkCatalog:[app],
+  t:k=>en[k],catalog:[app],pendingCatalog:[app],betaCatalog:[app],statusCatalog:[app],queueCatalog:[app],noApkCatalog:[app],
   CATL:{recent:'recent',open:'open',light:'light',status:'status'},CATS:[['tools','Tools']]
  });
- assert.equal(Array.from(sections,s=>s.key).join(','),'recent,light,open,tools,status,pending,unconfirmed,queue,noapk,beta');
+ assert.equal(Array.from(sections,s=>s.key).join(','),'recent,light,open,tools,status,pending,queue,noapk,beta');
 });
 test('theme is applied before the store starts and rejects unsupported modes',()=>{
  const attrs={},meta={};

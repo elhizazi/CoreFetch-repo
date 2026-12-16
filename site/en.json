@@ -197,7 +197,7 @@
   "grid": "Grid",
   "list": "List",
   "catalog": "Catalog",
-  "pendingDescription": "Shizuku use is confirmed, but it is not yet clear whether it is required, optional, or used for an extra feature.",
+  "pendingDescription": "Shizuku use is confirmed but the exact type is not set yet, or the APK scan could not confirm the type. Check the project page before relying on them.",
   "waitingDescription": "These listings come from developers. They are not counted in the stable catalog, and downloads are unavailable until verified.",
   "betaDescription": "These builds are separate from the stable catalog and may have issues. They are not offered as updates to stable versions.",
   "providerHeading": "Official Shizuku and alternatives",

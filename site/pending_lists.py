@@ -1,7 +1,11 @@
 """Queue and no-stable-APK lists for the store page. Display data only, never catalog.json."""
 import json
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from artwork import embedded_icon
 
 PAYLOAD = re.compile(r'(<script type="application/json" id="cfPendingData">)([^<]*(?:<(?!/script>)[^<]*)*)(</script>)')
 SLUG = re.compile(r'^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_.-]{1,100}$')
@@ -22,12 +26,12 @@ def _candidates(row):
         tag = str(marker[0][1])
     for entry in row.get('reviews') or []:
         if isinstance(entry, dict) and isinstance(entry.get('package'), str):
-            yield entry['package'], '', str(entry.get('releaseTag') or tag)
+            yield entry['package'], '', str(entry.get('releaseTag') or tag), ''
     for binary in (row.get('binaryCache') or {}).values():
         if (isinstance(binary, dict) and not binary.get('error') and not binary.get('debuggable')
                 and not binary.get('split') and not binary.get('testOnly')
                 and isinstance(binary.get('package'), str)):
-            yield binary['package'], str(binary.get('versionName') or ''), tag
+            yield binary['package'], str(binary.get('versionName') or ''), tag, embedded_icon(binary.get('embeddedIcon')) or ''
 
 
 def unconfirmed(repos, published_packages, published_repos):
@@ -40,7 +44,11 @@ def unconfirmed(repos, published_packages, published_repos):
         if ('shizuku' not in topics or not SLUG.match(name) or row.get('apps')
                 or name.casefold() in published_repos):
             continue
-        for package, version, tag in _candidates(row):
+        icons = {}
+        for package, version, tag, icon in _candidates(row):
+            if icon:
+                icons.setdefault(package, icon)
+        for package, version, tag, icon in _candidates(row):
             if not PACKAGE.match(package) or package in published_packages or package in out:
                 continue
             stars = info.get('githubStars')
@@ -50,6 +58,8 @@ def unconfirmed(repos, published_packages, published_repos):
                     'license': _text(info.get('license'), 60)}
             if TAG.match(tag):
                 item['releaseTag'] = tag
+            if icons.get(package):
+                item['embeddedIcon'] = icons[package]
             out[package] = item
             break
     return sorted(out.values(), key=lambda r: (-r['githubStars'], r['repository'].casefold()))
