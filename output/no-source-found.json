@@ -228,7 +228,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 3156
+      "downloadCount": 3249
     },
     "variants": [
       {
@@ -322,7 +322,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 184
+        "downloadCount": 185
       },
       {
         "name": "OpenMonitor-v0.6.0_600-universal-release.apk",
@@ -415,7 +415,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 520
+        "downloadCount": 532
       }
     ],
     "publisherMetadataMatched": false,
@@ -666,7 +666,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 36,
-      "downloadCount": 14
+      "downloadCount": 22
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -891,11 +891,11 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 32
+      "downloadCount": 34
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 4
+    "githubStars": 5
   },
   {
     "name": "INS Terminal & System Optimizer",
