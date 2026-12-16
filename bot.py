@@ -1455,7 +1455,7 @@ def refresh_fdroid(st,source='fdroid'):
         with tempfile.TemporaryDirectory(prefix='corefetch-fdroid-') as d:
             request=Path(d)/'request.json'
             result=Path(d)/'result.json'
-            request.write_text(json.dumps({'old':old,'base':apps+pending}),encoding='utf-8')
+            request.write_text(json.dumps({'old':old,'base':apps+pending,'community':[v for v in (st.get('communitySources') or {}).values() if v.get('kind')==source]}),encoding='utf-8')
             subprocess.run([sys.executable,str(ROOT/'fdroid_sync.py'),'--input',str(request),'--result',str(result),'--source',source],
                            check=True,capture_output=True,text=True,timeout=240)
             refreshed=obj(result)
@@ -1475,7 +1475,7 @@ def refresh_gitlab(st):
         return
     old=st.get('gitlab') or {}
     try:
-        st['gitlab']=gitlab_sync.refresh(old)
+        st['gitlab']=gitlab_sync.refresh(old,community=[v for v in (st.get('communitySources') or {}).values() if v.get('kind')=='gitlab'])
     except (OSError,ValueError,KeyError,subprocess.SubprocessError) as e:
         st['gitlab']={**old,'stats':{**old.get('stats',{}),'status':'cached' if old.get('results') else 'unavailable','error':type(e).__name__}}
         print('gitlab refresh skipped: '+type(e).__name__,file=sys.stderr)
@@ -1636,6 +1636,7 @@ def emit(st,out,run,repo_renames=None):
     from provider_scan import public_records, download_holds
     save(out/'catalog.json',{'schemaVersion':1,'generatedAt':run['at'],'apps':apps,
                              'verifiedProviders':public_records(st.get('providerScan') or {}),
+                             'communityPlay':[{'package':v['ref'],'name':v.get('name'),'role':v.get('role')} for v in (st.get('communitySources') or {}).values() if v.get('kind')=='play' and v.get('role')],
                              'providerDownloadHolds':download_holds(st.get('providerScan') or {})})
     save(out/'open-source.json',[a for a in apps if a['sourceType']=='open_source'])
     save(out/'no-source-found.json',[a for a in apps if a['sourceType']=='no_source_found'])

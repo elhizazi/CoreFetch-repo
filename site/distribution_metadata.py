@@ -66,12 +66,27 @@ def play_link(package,label):
     return {"package":package,"label":label,
             "url":"https://play.google.com/store/apps/details?id="+package}
 
-def add_google_play(public, reserved=()):
+COMMUNITY_PLAY_NOTE="تطبيق اقترحه المجتمع وراجعه المالك يدويًا. يتوفر هنا على Google Play فقط، ولا يقدّم كورفيتش ملف APK له."
+
+def community_play_rows(rows):
+    """Owner-approved Play-only apps: a reviewed link and role, never a manufactured download."""
+    out=[]
+    for r in rows if isinstance(rows,list) else []:
+        if (not isinstance(r,dict) or not isinstance(r.get("package"),str) or not PACKAGE.fullmatch(r["package"])
+                or r.get("role") not in ("mandatory","optional","secondary")):
+            continue
+        name=re.sub(r"\s+"," ",str(r.get("name") or "")).strip()[:80] or r["package"]
+        out.append({"package":r["package"],"name":name,"shortDescription":COMMUNITY_PLAY_NOTE,
+                    "shizukuRole":r["role"],"sourceType":"no_source_found","distribution":"google_play",
+                    "apk":{},"variants":[],"evidenceUrl":play_link(r["package"],"")["url"]})
+    return out
+
+def add_google_play(public, reserved=(), community=()):
     occupied={a["package"] for a in public}
     for app in public:
         if info:=PLAY_LINKS.get(identity(app)):
             app["googlePlay"]=play_link(*info)
-    for row in PLAY_ONLY:
+    for row in PLAY_ONLY+tuple(community_play_rows(community)):
         if row["package"] not in occupied and row["package"] not in reserved:
             public.append({**row,"googlePlay":play_link(row["package"],"فتح في Google Play")})
             occupied.add(row["package"])

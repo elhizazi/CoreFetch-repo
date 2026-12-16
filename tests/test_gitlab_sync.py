@@ -77,3 +77,12 @@ class ExtrasAndDownloadTests(unittest.TestCase):
         self.assertIn('signatureStatus', card['apk'])
         card = G.unconfirmed({'results': {'u/a': item(role='review', signature='unverified')}}, set())[0]
         self.assertNotIn('signatureStatus', card['apk'])
+
+
+class CommunityRoleTests(unittest.TestCase):
+    def test_owner_role_overrides_scan_role_but_needs_verified_signature(self):
+        row = G.catalog_row(item(role='review', humanRole='optional'))
+        self.assertEqual(row['shizukuRole'], 'optional')
+        self.assertIsNone(G.catalog_row(item(role='review', humanRole='optional', signature='unverified')))
+        self.assertIsNone(G.catalog_row(item(role='review', humanRole=None)))
+        self.assertEqual(G.unconfirmed({'results': {'u/a': item(role='review', humanRole='optional')}}, set()), [])

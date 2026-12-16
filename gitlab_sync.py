@@ -8,6 +8,7 @@ Results are cached per project and release asset, so unchanged releases are neve
 import os
 import re
 import time
+import urllib.parse
 from datetime import datetime, timezone
 
 import gitlab_scan as scan
@@ -33,7 +34,7 @@ def usable(item):
             and scan.trusted_url(item.get('url')))
 
 
-def refresh(old, client=None, budget=NEW_DOWNLOADS):
+def refresh(old, client=None, budget=NEW_DOWNLOADS, community=()):
     """Return the new GitLab checkpoint. Never raises for network problems: keeps the old results."""
     import bot
     old = old if isinstance(old, dict) else {}
@@ -41,6 +42,18 @@ def refresh(old, client=None, budget=NEW_DOWNLOADS):
     client = client or scan.Client(os.environ.get('COREFETCH_GITLAB_TOKEN'), time.time() + 600)
     fresh = downloads = failed = 0
     projects = scan.candidates(client)
+    roles = {}
+    known = {p['path_with_namespace'].casefold() for p in projects}
+    for entry in community:
+        path = str(entry.get('ref') or '')
+        if not PROJECT.match(path):
+            continue
+        roles[path.casefold()] = entry.get('role') if entry.get('role') in ROLES else None
+        if path.casefold() not in known:
+            found = client.get('/projects/' + urllib.parse.quote(path, safe=''))
+            if isinstance(found, dict) and found.get('id') and not scan.is_spam(found.get('path_with_namespace')):
+                projects.append(dict(found, via='community'))
+                known.add(path.casefold())
     if not projects:
         return {**old, 'stats': {**(old.get('stats') or {}), 'status': 'cached' if results else 'unavailable'}}
     live = set()
@@ -56,12 +69,14 @@ def refresh(old, client=None, budget=NEW_DOWNLOADS):
         before = results.get(path) or {}
         if before.get('tag') == release.get('tag_name') and before.get('url') == link['url'] and usable(before):
             before['stars'] = project.get('star_count', 0)
+            before['humanRole'] = roles.get(path.casefold())
             continue
         if downloads >= budget or time.time() > client.deadline:
             continue
         downloads += 1
         try:
             results[path] = scan.analyse(client, project, release, link)
+            results[path]['humanRole'] = roles.get(path.casefold())
             fresh += 1
         except (OSError, ValueError, KeyError) as error:
             failed += 1
@@ -78,7 +93,8 @@ def _text(value, limit):
 
 def catalog_row(item):
     """A catalog row for one verified Shizuku app, or None."""
-    if not usable(item) or item.get('role') not in ROLES or item.get('signature') != 'verified':
+    role = item.get('humanRole') if item.get('humanRole') in ROLES else item.get('role')
+    if not usable(item) or role not in ROLES or item.get('signature') != 'verified':
         return None
     blurb = _text(item.get('description'), 400) or _text(item.get('name') or item['project'], 100)
     apk = {'download': item['url'], 'name': _text(item.get('asset'), 120) or 'app.apk',
@@ -93,7 +109,7 @@ def catalog_row(item):
         apk['versionCode'] = item['versionCode']
     return {'package': item['package'], 'name': _text(item.get('name'), 80) or item['project'].split('/')[-1],
             'repository': '', 'distribution': 'gitlab', 'sourceType': 'source_unverified', 'license': '',
-            'shizukuRole': item['role'], 'shortDescription': blurb[:280], 'longDescription': blurb,
+            'shizukuRole': role, 'shortDescription': blurb[:280], 'longDescription': blurb,
             'versionName': _text(item.get('versionName'), 60) or item['tag'],
             'versionCode': item['versionCode'] if isinstance(item.get('versionCode'), (int, str)) else '',
             'publishedAt': _text(item.get('released'), 40), 'releaseTag': item['tag'],
@@ -129,7 +145,7 @@ def unconfirmed(state, taken):
     for item in sorted((state.get('results') or {}).values(), key=lambda r: -(r.get('stars') or 0)):
         if not usable(item) or item.get('package') in taken or item['package'] in out:
             continue
-        if item.get('role') in ROLES and item.get('signature') == 'verified':
+        if (item.get('humanRole') in ROLES or item.get('role') in ROLES) and item.get('signature') == 'verified':
             continue
         blurb = _text(item.get('description'), 400)
         card = {'package': item['package'], 'repository': '', 'distribution': 'gitlab', 'unconfirmed': True,

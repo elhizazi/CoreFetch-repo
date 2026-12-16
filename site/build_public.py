@@ -181,7 +181,7 @@ def build(source, dest):
                                                 {app["package"] for app in public})}
         except (OSError,ValueError):
             pass
-    add_google_play(public,reserved)
+    add_google_play(public,reserved,data.get('communityPlay'))
     provider_rows=data.get("verifiedProviders")
     provider_holds=data.get("providerDownloadHolds")
     providers=providers_for(public,provider_rows if isinstance(provider_rows,list) else [],

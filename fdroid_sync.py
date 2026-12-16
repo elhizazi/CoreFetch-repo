@@ -58,7 +58,28 @@ def compact(raw):
         Image.MAX_IMAGE_PIXELS=old
     return ''
 
-def sync(old,base,*,download=None,entry_bytes=None,index_bytes=None,verification_tools=None,source='fdroid'):
+def community_seeds(candidates,approved,old,community,source):
+    """Owner-approved packages from the community queue, pinned to the signer first seen in the signed index.
+
+    The seed holds no trusted hash, so the APK is always downloaded and checked before it is accepted.
+    """
+    kept=dict(old.get('communitySeeds') or {}); seeds={}
+    for entry in community:
+        pkg=str(entry.get('ref') or '').strip()
+        if entry.get('kind')!=source or not feed.PK.fullmatch(pkg) or entry.get('role') not in feed.ROLES or pkg in approved:
+            continue
+        c=candidates.get(pkg)
+        pin=kept.get(pkg) or ({'signer':c['signer'],'versionCode':int(c['versionCode'])-1} if c and feed.HEX.fullmatch(str(c.get('signer'))) else None)
+        if not pin:
+            continue
+        kept[pkg]=pin
+        seeds[pkg]={'package':pkg,'name':(c or {}).get('name') or entry.get('name') or pkg,'role_hint':entry['role'],
+                    'version':'','versionCode':str(pin['versionCode']),'verification':'verified',
+                    'evidence':'Owner-reviewed in community issue #'+str(entry.get('issue'))+': the dependency type was verified by a person.',
+                    'sha256':'0'*64,'signer_sha256':pin['signer']}
+    return seeds,kept
+
+def sync(old,base,*,download=None,entry_bytes=None,index_bytes=None,verification_tools=None,source='fdroid',community=()):
     source_base,pin,alias,data=SOURCES[source]
     if download is None:
         def download(url,limit): return feed.fetch(url,limit,source_base)
@@ -74,6 +95,8 @@ def sync(old,base,*,download=None,entry_bytes=None,index_bytes=None,verification
         if index_bytes is None:index_bytes=download(source_base+'/index-v2.json',entry['index']['size'])
         candidates=feed.extract(feed.load_index(entry,index_bytes),{p:r['apk'].get('sha256') for p,r in prior_rows.items()},source_base)
     approved=approvals(source)
+    extra,kept_seeds=community_seeds(candidates,approved,old,community,source)
+    approved={**approved,**extra}
     checked0=old.get('checked',{})
     attempts=old.get('attempts',{}) if unchanged else {}
     accepted,queue,downloads,checked=feed.review(candidates,approved,base,checked0,verification_tools,download,budget=3,attempts=attempts,source_base=source_base,excluded=exclusions(source),keep_same_project=True)
@@ -132,7 +155,7 @@ def sync(old,base,*,download=None,entry_bytes=None,index_bytes=None,verification
            'iconsAvailable':sum(bool(x['embeddedIcon']) for x in rows),'reviewCount':len(queue),
            'verificationToolsAvailable':bool(verification_tools),'lastSignedBuildRetained':retained}
     return {'timestamp':stamp,'digest':digest,'candidates':candidates,'checked':{**checked0,**checked},
-            'icons':icons,'rows':rows,'review':queue,'stats':stats,'attempts':next_attempts}
+            'icons':icons,'rows':rows,'review':queue,'stats':stats,'attempts':next_attempts,'communitySeeds':kept_seeds}
 
 def available(state,github_apps,pending,source='fdroid'):
     """GitHub wins all possible overlaps; no presumed compatibility or auto-merges."""
@@ -156,7 +179,7 @@ def main():
             return a.index.read_bytes()
         return feed.fetch(url,limit,source_base)
     target=sync(d['old'],d['base'],download=with_fixture,entry_bytes=a.entry.read_bytes() if a.entry else None,
-                verification_tools=tools(),source=a.source)
+                verification_tools=tools(),source=a.source,community=d.get('community') or [])
     tmp=a.result.with_suffix('.tmp')
     tmp.write_text(json.dumps(target,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     tmp.replace(a.result)
