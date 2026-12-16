@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T13:42:39.489007+00:00",
+  "generatedAt": "2026-12-16T14:10:08.753618+00:00",
   "apps": [
     {
       "name": "ADB Captain",
@@ -889,7 +889,7 @@
         "name": "app-release.apk",
         "size": 147038316,
         "download": "https://github.com/imoonkey/closepaw/releases/download/v0.1.0/app-release.apk",
-        "downloadCount": 2242
+        "downloadCount": 2244
       },
       "variants": []
     },
@@ -956,7 +956,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 28,
-        "downloadCount": 71,
+        "downloadCount": 72,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "50e52ad62159c0d08eceb1e3263d95d7e3d00540a96e4f2364167c39817577be"
@@ -1870,7 +1870,7 @@
         "download": "https://github.com/Soodok/Deepseek-Harness-Local-Android/releases/download/v1.5.0/dsh-android-v1.5.0-arm64-v8a-release-noruntime.apk",
         "minSdkVersion": 26,
         "targetSdkVersion": 28,
-        "downloadCount": 711,
+        "downloadCount": 713,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "d28ca4f5b7467ea19564983f492af25fd21b26b2577fbfa32c46ed59042892c8"
@@ -1885,7 +1885,7 @@
           "download": "https://github.com/Soodok/Deepseek-Harness-Local-Android/releases/download/v1.5.0/dsh-android-v1.5.0-arm64-v8a-release.apk",
           "minSdkVersion": 26,
           "targetSdkVersion": 28,
-          "downloadCount": 3229,
+          "downloadCount": 3254,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "d28ca4f5b7467ea19564983f492af25fd21b26b2577fbfa32c46ed59042892c8"
@@ -2702,7 +2702,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 613267,
+        "downloadCount": 624576,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "0b6c9515afb195fac59601696ba0a7907a0b217ccf720b43148427ccf64343e7"
@@ -4086,7 +4086,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 37,
-        "downloadCount": 2917
+        "downloadCount": 2920
       },
       "variants": []
     },
@@ -4575,7 +4575,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 20,
+        "downloadCount": 21,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "f1036969ec94868cd8de05086919e966adea42efb1c2b95f4e3061359a0f0827"
@@ -5850,7 +5850,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 36,
-        "downloadCount": 121,
+        "downloadCount": 123,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "f239b54e7f2217e518b1c71826015adfdbd786fcbd15fa0883fcd58b6b715685"
@@ -5961,7 +5961,7 @@
       "versionCode": "64",
       "releaseUrl": "https://github.com/superboyyy/HOneClick/releases/tag/v2.0",
       "embeddedIcon": "data:image/webp;base64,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",
-      "githubStars": 84,
+      "githubStars": 86,
       "apk": {
         "name": "HOneClick-2.0.apk",
         "size": 38034624,
@@ -5982,7 +5982,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 35,
-        "downloadCount": 974
+        "downloadCount": 975
       },
       "variants": []
     },
@@ -6595,7 +6595,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 7602
+        "downloadCount": 7616
       },
       "variants": []
     },
@@ -6773,7 +6773,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 12781,
+        "downloadCount": 12883,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "c691aa99b1d38518d066066fcb31664374f6a21d65180f7c0565c37a073a12dd"
@@ -6820,7 +6820,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 36,
-        "downloadCount": 18,
+        "downloadCount": 20,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "d161c30b630772522d78c81582bd96a1a2f67933f5bb7391709b21c5d8a71ddc"
@@ -7008,7 +7008,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 36,
-        "downloadCount": 19378,
+        "downloadCount": 20122,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "09bf3f06e609e6a90a03213d688ae30f5ed17b57a1a28de31d502241b49b1ebe"
@@ -7085,7 +7085,7 @@
           ],
           "minSdkVersion": 28,
           "targetSdkVersion": 36,
-          "downloadCount": 960,
+          "downloadCount": 1032,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "09bf3f06e609e6a90a03213d688ae30f5ed17b57a1a28de31d502241b49b1ebe"
@@ -7161,7 +7161,7 @@
           ],
           "minSdkVersion": 28,
           "targetSdkVersion": 36,
-          "downloadCount": 52,
+          "downloadCount": 62,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "09bf3f06e609e6a90a03213d688ae30f5ed17b57a1a28de31d502241b49b1ebe"
@@ -7237,7 +7237,7 @@
           ],
           "minSdkVersion": 28,
           "targetSdkVersion": 36,
-          "downloadCount": 21,
+          "downloadCount": 22,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "09bf3f06e609e6a90a03213d688ae30f5ed17b57a1a28de31d502241b49b1ebe"
@@ -7834,7 +7834,7 @@
         ],
         "minSdkVersion": 21,
         "targetSdkVersion": 37,
-        "downloadCount": 4,
+        "downloadCount": 5,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
@@ -7854,7 +7854,7 @@
           ],
           "minSdkVersion": 21,
           "targetSdkVersion": 37,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
@@ -7873,7 +7873,7 @@
           ],
           "minSdkVersion": 21,
           "targetSdkVersion": 37,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
@@ -7892,7 +7892,7 @@
           ],
           "minSdkVersion": 21,
           "targetSdkVersion": 37,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
@@ -7911,7 +7911,7 @@
           ],
           "minSdkVersion": 21,
           "targetSdkVersion": 37,
-          "downloadCount": 3,
+          "downloadCount": 4,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
@@ -7936,7 +7936,107 @@
           ],
           "minSdkVersion": 24,
           "targetSdkVersion": 37,
-          "downloadCount": 4,
+          "downloadCount": 6,
+          "signatureStatus": "verified",
+          "signerSha256Set": [
+            "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
+          ]
+        },
+        {
+          "name": "app-standard-armeabi-v7a-release.apk",
+          "size": 433002,
+          "versionCode": "11",
+          "versionName": "1.5.3",
+          "download": "https://github.com/AndrewChqng/android-htop-gui/releases/download/v1.5.3/app-standard-armeabi-v7a-release.apk",
+          "manifestPermissions": [
+            {
+              "name": "com.andrewchqng.htop.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            },
+            {
+              "name": "rikka.shizuku.permission.API_V23"
+            }
+          ],
+          "minSdkVersion": 24,
+          "targetSdkVersion": 37,
+          "downloadCount": 3,
+          "signatureStatus": "verified",
+          "signerSha256Set": [
+            "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
+          ]
+        },
+        {
+          "name": "app-standard-universal-release.apk",
+          "size": 1294101,
+          "versionCode": "11",
+          "versionName": "1.5.3",
+          "download": "https://github.com/AndrewChqng/android-htop-gui/releases/download/v1.5.3/app-standard-universal-release.apk",
+          "manifestPermissions": [
+            {
+              "name": "com.andrewchqng.htop.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            },
+            {
+              "name": "rikka.shizuku.permission.API_V23"
+            }
+          ],
+          "minSdkVersion": 24,
+          "targetSdkVersion": 37,
+          "downloadCount": 3,
+          "signatureStatus": "verified",
+          "signerSha256Set": [
+            "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
+          ]
+        },
+        {
+          "name": "app-standard-x86-release.apk",
+          "size": 456358,
+          "versionCode": "11",
+          "versionName": "1.5.3",
+          "download": "https://github.com/AndrewChqng/android-htop-gui/releases/download/v1.5.3/app-standard-x86-release.apk",
+          "manifestPermissions": [
+            {
+              "name": "com.andrewchqng.htop.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            },
+            {
+              "name": "rikka.shizuku.permission.API_V23"
+            }
+          ],
+          "minSdkVersion": 24,
+          "targetSdkVersion": 37,
+          "downloadCount": 3,
+          "signatureStatus": "verified",
+          "signerSha256Set": [
+            "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
+          ]
+        },
+        {
+          "name": "app-standard-x86_64-release.apk",
+          "size": 458444,
+          "versionCode": "11",
+          "versionName": "1.5.3",
+          "download": "https://github.com/AndrewChqng/android-htop-gui/releases/download/v1.5.3/app-standard-x86_64-release.apk",
+          "manifestPermissions": [
+            {
+              "name": "com.andrewchqng.htop.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            },
+            {
+              "name": "rikka.shizuku.permission.API_V23"
+            }
+          ],
+          "minSdkVersion": 24,
+          "targetSdkVersion": 37,
+          "downloadCount": 3,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "71c87ab7812aa36db286c9213ce5964192da31aa914cfe8cfe4deea76b3788da"
@@ -7967,7 +8067,7 @@
         "name": "app-release.apk",
         "size": 113042486,
         "download": "https://github.com/Sanuu7/AndroidHarness/releases/download/v4.1-release/app-release.apk",
-        "downloadCount": 4116
+        "downloadCount": 4131
       },
       "variants": []
     },
@@ -8739,7 +8839,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 34,
-        "downloadCount": 7,
+        "downloadCount": 8,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "0cba017777ad069b15b59f4f291951d335191555b839348c737328067b95e766"
@@ -8949,7 +9049,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 36,
-        "downloadCount": 455,
+        "downloadCount": 462,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "f91920c261fda3131864843fdbf3b3b393614015d7289d8002051fed89886815"
@@ -9038,7 +9138,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 12533,
+        "downloadCount": 12569,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "6dedbdd903c543ab3a00bb493b4c064d10cc1e5b909e48d75ce322c3edb70dc9"
@@ -10141,7 +10241,7 @@
         "name": "app-github.apk",
         "size": 75686154,
         "download": "https://github.com/Resilien-Mobile/RootlessStore/releases/download/v2.5.0/app-github.apk",
-        "downloadCount": 335,
+        "downloadCount": 338,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "fbe6a305f43dce13d503628e8b7dd569d305706e2d2b8116284606d5f8a837d2"
@@ -10211,7 +10311,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 2,
+        "downloadCount": 30,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "fdaa0f12ea22be5986df27ae78ac80707164f2de2f932938db1f306d3b8f84b8"
@@ -10264,7 +10364,7 @@
           ],
           "minSdkVersion": 24,
           "targetSdkVersion": 36,
-          "downloadCount": 2,
+          "downloadCount": 5,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "fdaa0f12ea22be5986df27ae78ac80707164f2de2f932938db1f306d3b8f84b8"
@@ -10316,7 +10416,7 @@
           ],
           "minSdkVersion": 24,
           "targetSdkVersion": 36,
-          "downloadCount": 2,
+          "downloadCount": 11,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "fdaa0f12ea22be5986df27ae78ac80707164f2de2f932938db1f306d3b8f84b8"
@@ -10758,7 +10858,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 499,
+        "downloadCount": 500,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "df0670b7488f9434def589f382595fcb6421d636d92e1458a5ff0201891f5c68"
@@ -10788,6 +10888,74 @@
         "name": "BetterAIChat-0.27.9-full.apk",
         "size": 55486972,
         "download": "https://github.com/Verlintas/BetterAIChat/releases/download/v0.27.9/BetterAIChat-0.27.9-full.apk",
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_COARSE_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_FINE_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+          },
+          {
+            "name": "android.permission.CAMERA"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.PACKAGE_USAGE_STATS"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.READ_CONTACTS"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.RECORD_AUDIO"
+          },
+          {
+            "name": "android.permission.SCHEDULE_EXACT_ALARM"
+          },
+          {
+            "name": "android.permission.USE_EXACT_ALARM"
+          },
+          {
+            "name": "android.permission.VIBRATE"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+            "maxSdk": 28
+          },
+          {
+            "name": "android.permission.WRITE_SETTINGS"
+          },
+          {
+            "name": "com.betteraichat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 26,
+        "targetSdkVersion": 36,
         "downloadCount": 391
       },
       "variants": [
@@ -10873,6 +11041,46 @@
           "versionCode": "1",
           "versionName": "1.0.0",
           "download": "https://github.com/uenzuwkxos/BloodMoon/releases/download/v1.0.0/BloodMoon-1.0.0.apk",
+          "manifestPermissions": [
+            {
+              "name": "android.permission.ACCESS_COARSE_LOCATION"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+            },
+            {
+              "name": "android.permission.PACKAGE_USAGE_STATS"
+            },
+            {
+              "name": "android.permission.POST_NOTIFICATIONS"
+            },
+            {
+              "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+            },
+            {
+              "name": "android.permission.SCHEDULE_EXACT_ALARM"
+            },
+            {
+              "name": "android.permission.SYSTEM_ALERT_WINDOW"
+            },
+            {
+              "name": "android.permission.VIBRATE"
+            },
+            {
+              "name": "android.permission.WRITE_SECURE_SETTINGS"
+            },
+            {
+              "name": "com.bloodmoon.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            }
+          ],
+          "minSdkVersion": 28,
+          "targetSdkVersion": 37,
           "downloadCount": 32
         }
       ]
@@ -12002,7 +12210,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 127,
+        "downloadCount": 128,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "bf068b12ebc1c7f97ecaa33f312b19f69f0f97b8d1bfc6f0a164561712ca7782"
@@ -12237,7 +12445,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 3249,
+        "downloadCount": 3250,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "ef15311136eb72f53708e8344d5dba30b4c129e26d888c05a30a0d1d9cf72808"
@@ -12472,7 +12680,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 35,
-        "downloadCount": 1581
+        "downloadCount": 1586
       },
       "variants": []
     },
@@ -12766,7 +12974,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 33,
-        "downloadCount": 12,
+        "downloadCount": 14,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "b90e00dae0f964aa6f26da9387da2e4d4c0f1a6bbe56240ed7d7d1bfd6933710"
@@ -13345,7 +13553,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 37,
-        "downloadCount": 5195,
+        "downloadCount": 5205,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "b55309ba4b158203ba430e34ade46618f387642abd346ef6b416d3e753b15611"
@@ -13844,7 +14052,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 35,
-        "downloadCount": 618,
+        "downloadCount": 646,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "e3ea9cb4c9325325012d0056a87fa3ccb4fa1ce9622db261b1b08e39993362ae"
@@ -13917,7 +14125,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 37,
-        "downloadCount": 8,
+        "downloadCount": 18,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "f4220a0f1672a43ec8dab46102ba9c9600116f2ef1bb94033b1f64dee8126e68"
@@ -14299,7 +14507,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 3443,
+        "downloadCount": 3482,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "dccfb95cf42a441e6c78868617942c29a6c63d30c2da806a438249e0777f9053"
@@ -14407,7 +14615,7 @@
           ],
           "minSdkVersion": 29,
           "targetSdkVersion": 36,
-          "downloadCount": 4116,
+          "downloadCount": 4202,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "dccfb95cf42a441e6c78868617942c29a6c63d30c2da806a438249e0777f9053"
@@ -14524,7 +14732,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 60,
+        "downloadCount": 64,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "7aaf444815ac78e3396ed5e95bd4e8f483745254559615d1bfd5f20180d3cc17"
@@ -14616,7 +14824,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 28,
-        "downloadCount": 176,
+        "downloadCount": 195,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a838064b75b29c631ed6ababf76b76d8eda822c7f0f12918f412dc7a29c15c51"
@@ -16122,7 +16330,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 4462
+        "downloadCount": 4472
       },
       "variants": []
     },
@@ -16164,7 +16372,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 35,
-        "downloadCount": 270,
+        "downloadCount": 279,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "aeb5e7cff1c8e2bc6812b2324ab13ff87379222a9b00c96c3022789ccde55c92"
@@ -16838,7 +17046,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 553,
+        "downloadCount": 585,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "6d7dcb75e8dd794d34767e4a23d83f70297842bb363d2ae56baacdb37fca5b81"
@@ -17032,7 +17240,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "8aaee496bba47f067d7c1477e2b5ab33b0c061033e9236638d10e20c18e89a5b"
@@ -18148,7 +18356,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 35,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "480ee1b1b097e13e80d3e8eaef85d7319ad7a0e967a0d77889d59efd240a1bd6"
@@ -18602,6 +18810,46 @@
         "name": "app-release.apk",
         "size": 55900313,
         "download": "https://github.com/goodeesh/monitune/releases/download/v1.3.2/app-release.apk",
+        "manifestPermissions": [
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.SYSTEM_ALERT_WINDOW"
+          },
+          {
+            "name": "android.permission.WRITE_SECURE_SETTINGS"
+          },
+          {
+            "name": "android.permission.WRITE_SETTINGS"
+          },
+          {
+            "name": "com.goodeesh.monitune.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          },
+          {
+            "name": "moe.shizuku.privileged.api.permission.API"
+          }
+        ],
+        "minSdkVersion": 29,
+        "targetSdkVersion": 35,
         "downloadCount": 280
       },
       "variants": []
@@ -18808,7 +19056,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 37,
-        "downloadCount": 548,
+        "downloadCount": 555,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "062fa69c38ff56154f6f43bdfb53e55fd8de417bef28c2edb1a8b4a9a4570c81"
@@ -19427,7 +19675,7 @@
       "versionCode": "1",
       "icon": "https://raw.githubusercontent.com/superisuer/battery-stats-changer/43432bf03302f440e70ab5aff1dbdc264fa66eed/app/src/main/res/mipmap-hdpi/ic_launcher.png",
       "releaseUrl": "https://github.com/superisuer/battery-stats-changer/releases/tag/1.0",
-      "githubStars": 29,
+      "githubStars": 28,
       "apk": {
         "name": "BSC_release.apk",
         "size": 6348784,
@@ -19842,7 +20090,7 @@
         ],
         "minSdkVersion": 35,
         "targetSdkVersion": 37,
-        "downloadCount": 289
+        "downloadCount": 290
       },
       "variants": []
     },
@@ -20691,7 +20939,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 8,
+        "downloadCount": 11,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "f79519241384e85e5f82ef415a707316fb817e33ff8ced61ca320511320f70c6"
@@ -21444,7 +21692,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 579
+        "downloadCount": 580
       },
       "variants": []
     },
@@ -21516,7 +21764,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 37,
-        "downloadCount": 642,
+        "downloadCount": 646,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "e0ef53d5a0dc99dee8c27d633d83a711be103f9413a2b543f1118db5c7f661cb"
@@ -22317,7 +22565,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 288
+        "downloadCount": 289
       },
       "variants": []
     },
@@ -22476,7 +22724,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 97,
+        "downloadCount": 98,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "226429d799602359a4bad4140e2d7bc462cd20505307c5c60d710b5368b45d2b"
@@ -24551,7 +24799,7 @@
           ],
           "minSdkVersion": 24,
           "targetSdkVersion": 35,
-          "downloadCount": 11,
+          "downloadCount": 12,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "227217ae207db5755433cd81c20d235b0fcc2a1de1aabced7f0b47e0a391c257"
@@ -25006,7 +25254,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 35,
-        "downloadCount": 424,
+        "downloadCount": 438,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "47ae810c0ecf5e20b7ca46cbdcadfbf93ad2e14f94693faec1fd88cc126ae807"
@@ -25242,7 +25490,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 37,
-        "downloadCount": 18582,
+        "downloadCount": 18735,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "e32c4f2efd7ee9548faee22e45a60425f7728a55a610fd5e8ab9364f74b7bcc9"
@@ -25255,7 +25503,7 @@
           "versionCode": "156",
           "versionName": "14.1.0",
           "download": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/Metrolist-with-Google-Cast.apk",
-          "downloadCount": 37603,
+          "downloadCount": 37881,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "e32c4f2efd7ee9548faee22e45a60425f7728a55a610fd5e8ab9364f74b7bcc9"
@@ -25267,7 +25515,7 @@
           "versionCode": "156",
           "versionName": "14.1.0",
           "download": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/Metrolist.apk",
-          "downloadCount": 344472,
+          "downloadCount": 346720,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "e32c4f2efd7ee9548faee22e45a60425f7728a55a610fd5e8ab9364f74b7bcc9"
@@ -26240,7 +26488,7 @@
       "publishedAt": "2026-12-13T14:15:33Z",
       "versionCode": "8",
       "releaseUrl": "https://github.com/myuverr/codecobo/releases/tag/v0.6.1",
-      "githubStars": 13,
+      "githubStars": 14,
       "apk": {
         "name": "Codecobo-0.6.1-release.apk",
         "size": 3389179,
@@ -26279,7 +26527,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 37,
-        "downloadCount": 391,
+        "downloadCount": 407,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "60dd70662aee751b76c6258817a8929acda8a6545558f74dcfcce6051c9ffded"
@@ -27229,7 +27477,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 31,
+        "downloadCount": 32,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "8ebba57e250c57f5041a14ca618f8d579934148c5490c8d05124f9db81dcec8c"
@@ -27675,7 +27923,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 34,
-        "downloadCount": 613
+        "downloadCount": 615
       },
       "variants": []
     },
@@ -27845,7 +28093,7 @@
         ],
         "minSdkVersion": 21,
         "targetSdkVersion": 34,
-        "downloadCount": 130
+        "downloadCount": 131
       },
       "variants": []
     },
@@ -27957,7 +28205,7 @@
             "name": "moe.shizuku.manager.permission.API_V23"
           }
         ],
-        "downloadCount": 5,
+        "downloadCount": 9,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "5adaf9b4e3b06b909aad49ff09179137488e361dc6060fa44dee8437aa37b09d"
@@ -28589,7 +28837,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 35,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "36f4650826a0d2244074692be1f79abb8710b5fe0dda9b7686d566a682b3dd6b"
@@ -29130,7 +29378,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 35,
-        "downloadCount": 14111,
+        "downloadCount": 16877,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "8b33662c973523c997703acbe403aaa35bb38e578b70b138eac5d8b3f325c0d5"
@@ -29881,7 +30129,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 176,
+        "downloadCount": 179,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "4c53a7f01e201f7bfd645c9be553a92c79d6359d8c88e4a77d1eb24e246829ff"
@@ -30333,7 +30581,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 82
+        "downloadCount": 83
       },
       "variants": []
     },
@@ -30533,7 +30781,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 389,
+        "downloadCount": 393,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9feb5cf9e80aa6a5fb9082727ec598b3a5da45b608e12b52c07d36ec487c2485"
@@ -30835,7 +31083,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 37,
-        "downloadCount": 1717,
+        "downloadCount": 1733,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9766c553571586193a9e0fa7145794aff73201609012ea8cdaff08d85941987b"
@@ -31104,7 +31352,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 279,
+        "downloadCount": 280,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "3420d02c511820aadb9eac28190f2d95d115101d8245e9c488a6e356226babc8"
@@ -31195,7 +31443,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 37,
-        "downloadCount": 10700
+        "downloadCount": 10705
       },
       "variants": []
     },
@@ -31351,7 +31599,7 @@
           ],
           "minSdkVersion": 26,
           "targetSdkVersion": 36,
-          "downloadCount": 40,
+          "downloadCount": 41,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "05d4456f44a8e4f40e7f3b7045ca9e19b6c02a619aee3466b3d3cd597aebd6b9"
@@ -31537,7 +31785,7 @@
         ],
         "minSdkVersion": 34,
         "targetSdkVersion": 37,
-        "downloadCount": 561,
+        "downloadCount": 564,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "01217b9a05e17fca034b88b85bb52177b62d6eb28f7342c2ec259cf835d55a67"
@@ -31590,7 +31838,7 @@
           ],
           "minSdkVersion": 34,
           "targetSdkVersion": 37,
-          "downloadCount": 626,
+          "downloadCount": 629,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "01217b9a05e17fca034b88b85bb52177b62d6eb28f7342c2ec259cf835d55a67"
@@ -34115,7 +34363,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 34,
-        "downloadCount": 792
+        "downloadCount": 794
       },
       "variants": []
     },
@@ -34713,7 +34961,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 1798
+        "downloadCount": 1799
       },
       "variants": []
     },
@@ -34819,7 +35067,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 69,
+        "downloadCount": 78,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "03873cc1869db581465c718d15b58d7f80999dec058ff21617b58267760a91bb"
@@ -35138,7 +35386,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 36,
-        "downloadCount": 179,
+        "downloadCount": 184,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a36f6aa66c975c3fc2d2b2d4c424dbb911cbef08b4e16532eba82acd6d7468cc"
@@ -35255,7 +35503,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 34,
-        "downloadCount": 171024,
+        "downloadCount": 173283,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a4c0eec5b98a245332b5bcfe48f1b3b925e3dac87dbffd9b8f4286918b143ca4"
@@ -35505,7 +35753,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 35,
-        "downloadCount": 452,
+        "downloadCount": 455,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9af64183368e618245d9525bbfbf963afed7061ffad4dadb47df8a41f4b3497d"
@@ -36006,7 +36254,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 35,
-        "downloadCount": 204
+        "downloadCount": 207
       },
       "variants": [
         {
@@ -36170,7 +36418,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 35,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9f7a123b7d273f2341d225784f6b73a69e8007826d42917781be1e3fad2cbd24"
@@ -40554,7 +40802,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 432
+        "downloadCount": 433
       },
       "variants": []
     },
@@ -40675,7 +40923,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 35,
-        "downloadCount": 736
+        "downloadCount": 737
       },
       "variants": []
     },
@@ -41163,7 +41411,7 @@
         ],
         "minSdkVersion": 35,
         "targetSdkVersion": 36,
-        "downloadCount": 10,
+        "downloadCount": 11,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "8098044555fd7f3811bb9de739acac33778d22b2dab3c35d9d5e8cb968c51c13"
@@ -41234,7 +41482,7 @@
         ],
         "minSdkVersion": 35,
         "targetSdkVersion": 36,
-        "downloadCount": 20,
+        "downloadCount": 24,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "28d8d65b3cd6bedba3ebe7f85221c8ceab9b072402438635764d54cde9ea7007"
@@ -41522,7 +41770,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 368
+        "downloadCount": 371
       },
       "variants": [
         {
@@ -41531,7 +41779,7 @@
           "versionCode": "26",
           "versionName": "1.16.1",
           "download": "https://github.com/AlanHuang99/Voyager/releases/download/v1.16.1/voyager-v1.16.1-arm64-v8a.apk",
-          "downloadCount": 838
+          "downloadCount": 841
         },
         {
           "name": "voyager-v1.16.1-armeabi-v7a.apk",
@@ -41539,7 +41787,7 @@
           "versionCode": "26",
           "versionName": "1.16.1",
           "download": "https://github.com/AlanHuang99/Voyager/releases/download/v1.16.1/voyager-v1.16.1-armeabi-v7a.apk",
-          "downloadCount": 50
+          "downloadCount": 51
         },
         {
           "name": "voyager-v1.16.1-x86.apk",
@@ -42179,7 +42427,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 33,
-        "downloadCount": 5070
+        "downloadCount": 5076
       },
       "variants": []
     },
@@ -42971,7 +43219,7 @@
       "icon": "https://raw.githubusercontent.com/ybblab/Jiumi/ab6e7d0ff728dc9cfaa1e779b73e06c317c38a1a/code/app/src/main/res/mipmap-hdpi/launcher_art.png",
       "releaseUrl": "https://github.com/ybblab/Jiumi/releases/tag/v0.9.2",
       "embeddedIcon": "data:image/webp;base64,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",
-      "githubStars": 3086,
+      "githubStars": 3090,
       "apk": {
         "name": "jiumi-0.9.2.apk",
         "size": 6153836,
@@ -43334,7 +43582,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 37,
-        "downloadCount": 55,
+        "downloadCount": 56,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "28a7f64f373ac1ad5fbb4822870e2e07b2b204c7ec71e58ce40f9d54ef2727d9"
@@ -44036,7 +44284,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 37,
-        "downloadCount": 28301,
+        "downloadCount": 28849,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9e3320008932be5cbb23c5f3156d78b3d113efbde5ad20d3a10a9d597db6c3d8"
@@ -44119,7 +44367,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 830,
+        "downloadCount": 849,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "570a01ce4c1d5e8dfe7c32c9a3e18f1a9e44c7f4a484f145e712269ea82aa9ba"
@@ -44345,7 +44593,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 37,
-        "downloadCount": 34,
+        "downloadCount": 35,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a07d6c13ef87cc6299aa581a6511d7756b31b88351a85c82e38b97e70a398bbe"
@@ -44477,6 +44725,70 @@
         "name": "shutdownAP-1.0-release.apk",
         "size": 57100708,
         "download": "https://github.com/KsmBl/shutdownAP/releases/download/v1.0/shutdownAP-1.0-release.apk",
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_COARSE_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_FINE_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.ACCESS_WIFI_STATE"
+          },
+          {
+            "name": "android.permission.CHANGE_WIFI_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.NEARBY_WIFI_DEVICES"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.READ_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "android.permission.READ_PHONE_STATE"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.SCHEDULE_EXACT_ALARM"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "de.synthelicz.shutdownap.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 33,
+        "targetSdkVersion": 36,
         "downloadCount": 81
       },
       "variants": []
@@ -45126,7 +45438,7 @@
         ],
         "minSdkVersion": 34,
         "targetSdkVersion": 36,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "09e18dc1991c5bccfefe34d4d00065b687e1b8b0dcfb9459e6187445e117f1f0"
@@ -45283,7 +45595,7 @@
           "versionCode": "10000",
           "versionName": "1.0.0",
           "download": "https://github.com/CluvexStudio/Strata/releases/download/v1.0.0/Strata-v1.0.0-arm64-v8a.apk",
-          "downloadCount": 3918
+          "downloadCount": 3922
         },
         {
           "name": "Strata-v1.0.0-armeabi-v7a.apk",
@@ -45594,7 +45906,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 18,
+        "downloadCount": 31,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "361c01c0b0899958b81aaea42ee2c69aa165d5355638a28d195bad71ba350aa0"
@@ -45660,7 +45972,7 @@
         ],
         "minSdkVersion": 32,
         "targetSdkVersion": 36,
-        "downloadCount": 78,
+        "downloadCount": 79,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9b2580cd6c551f2679233947459f4054f02c81dbc6ef32daf5fdf1b823e36303"
@@ -45706,7 +46018,7 @@
         ],
         "minSdkVersion": 34,
         "targetSdkVersion": 37,
-        "downloadCount": 98
+        "downloadCount": 99
       },
       "variants": []
     },
@@ -45728,7 +46040,7 @@
       "icon": "https://raw.githubusercontent.com/SubmitCodes/VFont/ba9362735b4f8076f25b3441212fa12b595b8a3f/vendor/eframe/data/icon.png",
       "banner": "https://raw.githubusercontent.com/SubmitCodes/VFont/ba9362735b4f8076f25b3441212fa12b595b8a3f/docs/assets/banner.svg",
       "releaseUrl": "https://github.com/SubmitCodes/VFont/releases/tag/v1.0.0",
-      "githubStars": 17,
+      "githubStars": 19,
       "apk": {
         "name": "VFont-1.0.0-universal.apk",
         "size": 10510620,
@@ -45740,7 +46052,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 35,
-        "downloadCount": 2319
+        "downloadCount": 2326
       },
       "variants": []
     },
@@ -46000,7 +46312,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 5,
+        "downloadCount": 6,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9540af0ae1228a4be023bd4b92a2b18ccc898c2f0acc5aa01e63b14b62472f67"
@@ -46785,7 +47097,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 35,
-        "downloadCount": 538,
+        "downloadCount": 557,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "dcbcaac332d0730c37396c7713fd44d3bae400726f55d38b4f78260edeb980ec"
@@ -47183,7 +47495,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 545,
+        "downloadCount": 550,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "5b288a235148061cfdf4547d0b595b33a60b96d5f7a873877c56940ffccefdba"
@@ -47196,7 +47508,7 @@
           "versionCode": "241",
           "versionName": "2.4",
           "download": "https://github.com/NarayanChetri/ROSE/releases/download/v2.4/app-armeabi-v7a-release.apk",
-          "downloadCount": 35,
+          "downloadCount": 36,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "5b288a235148061cfdf4547d0b595b33a60b96d5f7a873877c56940ffccefdba"
@@ -47208,7 +47520,7 @@
           "versionCode": "240",
           "versionName": "2.4",
           "download": "https://github.com/NarayanChetri/ROSE/releases/download/v2.4/app-universal-release.apk",
-          "downloadCount": 77,
+          "downloadCount": 82,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "5b288a235148061cfdf4547d0b595b33a60b96d5f7a873877c56940ffccefdba"
@@ -48963,7 +49275,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 266
+        "downloadCount": 267
       },
       "variants": []
     },
@@ -49636,7 +49948,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 37,
-        "downloadCount": 9831
+        "downloadCount": 9891
       },
       "variants": [
         {
@@ -49715,7 +50027,7 @@
           ],
           "minSdkVersion": 28,
           "targetSdkVersion": 37,
-          "downloadCount": 14671
+          "downloadCount": 14766
         }
       ]
     },
@@ -49736,7 +50048,7 @@
       "versionCode": "6",
       "icon": "https://raw.githubusercontent.com/sunilpaulmathew/AppVaultX/b734a01196899ab5311e091a84cf73d165a5251c/fastlane/metadata/android/en-US/images/icon.png",
       "releaseUrl": "https://github.com/sunilpaulmathew/AppVaultX/releases/tag/v0.6",
-      "githubStars": 166,
+      "githubStars": 167,
       "apk": {
         "name": "app-release.apk",
         "size": 2289398,
@@ -49757,7 +50069,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 37,
-        "downloadCount": 2261
+        "downloadCount": 2264
       },
       "variants": []
     },
@@ -49802,7 +50114,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 35,
-        "downloadCount": 1716
+        "downloadCount": 1724
       },
       "variants": []
     },
@@ -50703,7 +51015,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 37,
-        "downloadCount": 198,
+        "downloadCount": 324,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "b08333e17aa2f727c66cec55c013da6380a33f7baa0974cf54ac9f654fbfe5f1"
@@ -50893,7 +51205,7 @@
         ],
         "minSdkVersion": 23,
         "targetSdkVersion": 37,
-        "downloadCount": 10298
+        "downloadCount": 10371
       },
       "variants": []
     },
@@ -51148,6 +51460,8 @@
               "name": "moe.shizuku.manager.permission.API_V23"
             }
           ],
+          "minSdkVersion": 28,
+          "targetSdkVersion": 37,
           "downloadCount": 83,
           "signatureStatus": "verified",
           "signerSha256Set": [
@@ -51171,6 +51485,8 @@
               "name": "moe.shizuku.manager.permission.API_V23"
             }
           ],
+          "minSdkVersion": 28,
+          "targetSdkVersion": 37,
           "downloadCount": 120,
           "signatureStatus": "verified",
           "signerSha256Set": [
@@ -51194,6 +51510,8 @@
               "name": "moe.shizuku.manager.permission.API_V23"
             }
           ],
+          "minSdkVersion": 28,
+          "targetSdkVersion": 37,
           "downloadCount": 78,
           "signatureStatus": "verified",
           "signerSha256Set": [
@@ -51695,7 +52013,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 35,
-        "downloadCount": 4673,
+        "downloadCount": 4687,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "7e77b2c39a3807eb6a07a7a44de9f5175ea4eec416428733276d12e6a0ad903e"
@@ -52270,7 +52588,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 36,
-        "downloadCount": 3207
+        "downloadCount": 3210
       },
       "variants": []
     },
@@ -52428,7 +52746,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 1001,
+        "downloadCount": 1010,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "dd60369422979e6f80323b497fd46470c362fab72f924a9e76fbfdc0af3cb9e8"
@@ -52477,7 +52795,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 78,
+        "downloadCount": 80,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "50b9cebb9f7ec6df5b0d38b5dd18bf7ccb7a124950106ff9187dfa23a64c9fb2"
@@ -52507,7 +52825,7 @@
         "name": "DSH-Android-v0.3.11-arm64.apk",
         "size": 101079945,
         "download": "https://github.com/jackwener/DSH-Android/releases/download/v0.3.11/DSH-Android-v0.3.11-arm64.apk",
-        "downloadCount": 26417
+        "downloadCount": 26471
       },
       "variants": []
     },
@@ -52609,7 +52927,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 36,
-        "downloadCount": 375,
+        "downloadCount": 382,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "f13e5a3500765c0af891fd199ca8f0aa70b61fb6e1c5e43dfed15864adb1f589"
@@ -53389,26 +53707,26 @@
     {
       "name": "xdesx",
       "shortDescription": "Run a desktop browser on your phone next to an Android chat window. Connect to a Mac on your local network when you need it. Unplug the monitor and keep working on the phone screen",
-      "longDescription": "Run a desktop browser on your phone next to an Android chat window. Connect to a Mac on your local network when you need it. Unplug the monitor and keep working on the phone screen.\n\n1. Install the APK. Pair via wireless debugging or use Shizuku to let xdesx send input to other apps. Reactivate after restarting the phone.\n\n2. Connect a monitor or open **More** on your phone to start the desktop on its built-in screen.\n\n3. For Linux apps, install Ubuntu under **Global Settings → Linux**.\n\nA[\"Android apps\"] -->|Virtual displays| X[\"xdesx desktop · X11 / xfwm4 / Xfce panel\"]\n\nU[\"Ubuntu apps · Burrow\"] -->|X11| X\n\nM[\"Mac on LAN\"] -->|Screen Sharing| X\n\nHow to choose Turnip for a single program\n\nAfter passing the render test under \"Global Settings → Linux\", you can switch to the Qualcomm vendor driver. Save your work first, then restart Ubuntu.\n\nIn a vendor-driver session, fully quit Firefox, then run the following command in the desktop terminal to launch it with Turnip alone. Other programs continue to use the vendor driver.\n\nxdesx shares its origins with [XDesk](https://github.com/n2ray/xdesk) and is released independently. The xdesx team develops Burrow, integrates desktop windows and displays, and maintains the panel plugins and graphics, media and input bridges.\n\nWe thank the developers and maintainers of these projects.",
-      "changelog": "## xdesx 1.0.1\n\n**手机安装 `xdesx.apk`。** 无线投屏时，请在投影机、电视盒子或另一台 Android 设备上安装 `xdesx-receiver.apk`。建议两端一起更新。升级前请保存工作，直接覆盖安装即可，无需重装 Ubuntu。\n\n- **无线投屏**　新增基于 Moonlight 的 UDP 视频传输和丢包恢复。全屏共享 Mac 桌面时，兼容接收端可以直接解码 Mac 视频，省去手机上的一次解码和重新编码。结束投屏后，桌面回到手机上。\n- **声音**　Linux 应用的声音可直接从原始音频送入投屏编码器。Mac 全屏支持 AAC-ELD 音频直通。独立音频 UDP 通道中断时会切到 TCP，确认通道恢复后自动切回。\n- **触摸板**　手机上三指移动即可拖动窗口，四指左右滑动切换应用。四指上滑查看本地窗口或打开 Mac 调度中心，下滑显示本地桌面或当前 Mac 应用的所有窗口。\n\n请在可信网络中使用配套接收端。实际帧率和音画同步取决于内容、网络和接收设备，网络波动时声音可能短暂卡顿。[安全说明](https://github.com/n2ray/xdesx/blob/v1.0.1/docs/security.md)\n\n## English\n\n**Install `xdesx.apk` on your phone.** For wireless casting, install `xdesx-receiver.apk` on the Android projector, TV box or other receiving device. Update both apps together. Save your work before updating. You can install over the existing apps and keep your Ubuntu installation.\n\n- **Wireless display** uses Moonlight-based UDP video transport with packet recovery. Compatible receivers can decode fullscreen Mac video directly, saving a decode and encode cycle on the phone. Ending a cast returns the desktop to the phone.\n- **Audio** can now flow directly from Linux apps to the casting encoder. Fullscreen Mac sharing supports AAC-ELD passthrough. If the dedicated UDP audio path fails, audio switches to TCP and returns to UDP after a successful probe.\n- **Phone touchpad** supports three-finger dragging and four-finger horizontal swipes to switch apps. Swipe up with four fingers for local window previews or Mac Mission Control. Swipe down to show the local desktop or the current Mac app’s windows.\n\nUse the companion receiver on a trusted network. Frame rate and audio sync vary with the content, network and receiver. Network interruptions can cause brief audio glitches. [Security notes](https://github.com/n2ray/xdesx/blob/v1.0.1/docs/security.md)",
+      "longDescription": "Run a desktop browser on your phone next to an Android chat window. Connect to a Mac on your local network when you need it. Unplug the monitor and keep working on the phone screen.\n\n1. Install the APK. Pair via wireless debugging or use Shizuku to let xdesx send input to other apps. Reactivate after restarting the phone.\n\n2. Connect a monitor or tap **More → Use desktop on phone**.\n\n3. For Linux apps, install Ubuntu under **Settings → Ubuntu / Linux**.\n\nA[\"Android apps\"] -->|Virtual displays| X[\"xdesx desktop · X11 / xfwm4 / Xfce panel\"]\n\nU[\"Ubuntu apps · Burrow\"] -->|X11| X\n\nM[\"Mac on LAN\"] -->|Screen Sharing| X\n\nHow to choose Turnip for a single program\n\nAfter passing the render test under \"Settings → Ubuntu / Linux\", you can switch to the Qualcomm vendor driver. Save your work first, then restart Ubuntu.\n\nIn a vendor-driver session, fully quit Firefox, then run the following command in the desktop terminal to launch it with Turnip alone. Other programs continue to use the vendor driver.\n\nxdesx shares its origins with [XDesk](https://github.com/n2ray/xdesk) and is released independently. The xdesx team develops Burrow, integrates desktop windows and displays, and maintains the panel plugins and graphics, media and input bridges.\n\nWe thank the developers and maintainers of these projects.",
+      "changelog": "## xdesx 1.0.2\n\n这次给窗口磨了磨边角，也让桌面少做了些无用功。\n\n- **窗口圆角**　普通窗口使用平滑的抗锯齿圆角，应用内容沿窗框裁切，底部两个角不再露出方边。最大化和全屏时保留直角，用足屏幕空间。\n- **桌面操作**　拖动时更及时地显示鼠标位置。应用菜单优先加载看得见的图标，切换窗口、更新任务栏和读取手机通知时减少重复绘制和等待。\n- **内置 Ubuntu**　减少启动程序时的重复文件查找，以及暂停视频和音频设备空闲时的后台唤醒。恢复音频输出检查，帮助没有连接到输出设备的音频流找回声音。\n- **无线投屏**　发送端根据实际帧率调整视频包的发送间隔，更好地适配 90 Hz 和 120 Hz 屏幕。实际帧率取决于设备、内容和网络。\n\n**升级前请先保存工作，安装会重启桌面。** 在手机上直接覆盖安装 `xdesx.apk`，已有的 Ubuntu 环境会保留。使用无线投屏时，在接收设备上安装 `xdesx-receiver.apk`。本次接收协议未变，有线外屏无需安装接收端。\n\n[使用手册](https://github.com/n2ray/xdesx/blob/v1.0.2/MANUAL.zh-CN.md) · [完整改动](https://github.com/n2ray/xdesx/compare/v1.0.1...v1.0.2)\n\n## English\n\n- **Rounded windows** now have smooth, antialiased edges. App content follows the frame at the bottom corners. Maximized and fullscreen windows keep square corners to use the whole display.\n- **Desktop controls** show the latest pointer position during drags. The launcher loads visible icons first, and the panel does less work when switching windows, updating tasks and reading phone notifications.\n- **Built-in Ubuntu** performs fewer file lookups when launching apps and wakes less often when video is paused or audio devices are idle. Audio routing checks are back to reconnect streams that have no output.\n- **Wireless casting** adjusts video packet timing to the active frame rate on 90 Hz and 120 Hz displays. Actual frame rates depend on the devices, content and network.\n\n**Save your work before updating. The desktop will restart.** Install `xdesx.apk` over the existing phone app to keep your Ubuntu environment. For wireless casting, install `xdesx-receiver.apk` on the receiving device. The receiver protocol is unchanged. Wired displays need no receiver app.\n\n[User manual](https://github.com/n2ray/xdesx/blob/v1.0.2/MANUAL.md) · [Full changelog](https://github.com/n2ray/xdesx/compare/v1.0.1...v1.0.2)",
       "package": "io.github.n2ray.xdesx",
       "repository": "n2ray/xdesx",
       "sourceType": "source_available",
       "license": "GPL-3.0",
       "shizukuRole": "optional",
-      "releaseTag": "v1.0.1",
-      "version": "1.0.1",
-      "versionName": "1.0.1",
-      "publishedAt": "2026-12-15T21:39:13Z",
-      "versionCode": "11001999",
-      "icon": "https://raw.githubusercontent.com/n2ray/xdesx/025d31245b80723d74873d1cbc7dd0f778a1362a/docs/icon.svg",
-      "releaseUrl": "https://github.com/n2ray/xdesx/releases/tag/v1.0.1",
+      "releaseTag": "v1.0.2",
+      "version": "1.0.2",
+      "versionName": "1.0.2",
+      "publishedAt": "2026-12-16T12:12:22Z",
+      "versionCode": "11002999",
+      "icon": "https://raw.githubusercontent.com/n2ray/xdesx/3b84c4acb4d449f2c4d1890e65c25d5650b24a47/docs/icon.svg",
+      "releaseUrl": "https://github.com/n2ray/xdesx/releases/tag/v1.0.2",
       "embeddedIcon": "data:image/webp;base64,UklGRrIRAABXRUJQVlA4WAoAAAAQAAAArwAArwAAQUxQSHoDAAABoHRt29o2et7vk9yoJ7QsM/6E4KpdDTPPb5jxfpiZJ7Ard8vdDjMzUzhDjgclfd/7lOvkHL/Dk4iYADRSnACQrH3VOdX79zzzydfT9YJNsKhPf/3JM3vur56zqj0TAOIEc1I8gIWLe28+PMamPXb45p7FCwF4mQMewOpLdoyTZFRVbTaqqpEkx7dfssEDicyS90j7b/6IZBmismlrDCXJ8Xv7Uzg/KynQPxjIIiibvoacLAa2AmnjXIL1D00xFpFGjEVkbWAzEtcgcbjiDTJXGlJz8u1r4aQhgspAnXmkMWPOnwcrkEag7QAZaNBAHurEmQuWvURVmlTJl5ZCzkDQ+jxN+1In5LScVPbRuIcq4k5D0mSYtlVy0KdyqgRXz8RoGsZYuxzJKRzWvMuSxi35zmq4k4jPnmSgeUs+tsDLCR59k2W0Tygn+uABiLQNs6CBCw62igAevfVCLRTLWg88RNI7mdPEBW9LRBxWfa7RRlE/XQknuIg5jVzwEgDZTgYrBW7LgEWjGq0UdWQR0MOSZi7ZDXeLBjsFvUGyI4x2ijzQ0jpOU4+1rWa0VOTKc6mWUp5Ttdb191vrvr3W2v0MTa186iNbkR9+Y62vpq01VbfWTGGtkvP+n/f/vP/n/f+P2MJaZd1aM9PWmvrGWl99ZK0Pn6ZaSvnUHmvtut9a91atdd051jpnFaOpdEXrGE090podZrRT5IEWd4sGOwW9QdDD0k4lu4FFoxqtFHVkEZDtYLBS4LYMgguZW6ngJYDDys802ijqJyvhRNI7mNuo4K2JCDx6Zwq1UCxrXfCASNsQCwsVHGwVAeDRP1lG+4Ryog8eAMRnTzAYiI8u8HICHFa/y9I6Jd9ZBYeTJ7iyFqNtYqxdjgSnlDQZpG2VHPCpnApOKvtsQx6qiMPpClqfs81LHRCcvmDpi6TaRMmXlkJw5q37yGCRQB7sRCNFKk/8yDxaI+b8eSCBNAIiuOh1MldLaE6+fQ2coLGSYP2Dk4xFtEIsImtPbkYiaHgK9D2Zk0XQ5qchJ39/YguQYja9R9J380ckyxC1eWkMJcnxe3sTOI9Z9gBWX7xtjCSjqmqzUVWNJDm67ZINHkgEsy4eQLa4+8aDI2zaIwdu6F6cAfCCOSlOAEhL26qzq/ftfvrjr6frZTMo69Nff/z07vuqZ61saxEA4gSNBFZQOCASDgAAcD0AnQEqsACwAD49HoxEIiGhEqptqCADxLKAac00YU8rPxX3a5zRAnqD75fveoB9t3uAfpH+tPYV8wH8o/svUA9AD+Z/3P//9hb6AH7gem77F37pft38AH6pdQB1F/V/+6fiB4c/3T8iuw97qe1XJJee+z35P+2/t98d/4bvN4AX4p/MP8f+UH5F8aYAL6qf5X8ofFg9GPEA/Jn8y+Y3oAfzP+t/7f7t/jr/2/8n/n/3Y9rn0Z/3/8l8B385/r//B9Zn1zfuZ7HH7oFIsZtDR+d+mA86C3y9d2ct6wTARChyHSRVDAjnW7tgugR8/u0toBiSyr2tP/NKYAOlXF6mwWBmZLbEG/fNXzrh7TxwcgnxccOJlx/8iUC0OT49CGBfAN69zWx8kYpbvtDzCeCftjK9KhpzBht6c1IdzeDlIByv4EjXq+NHOtTohzN/5ae0lPP7Qc37GYMfNg0utFYBY8vMWkqoMmpaYtaBOIY1Ruw3MAOKioepSdq1HuHyqI1s0BsDDHCdzxvqccAwCeantkigGVLjsIwoKW1ZcLKQI1k02qksIYfgvs7zLB69ybCbOk7VLW8zVlM9l1szL/EEsKq3RHq8C35XbalMKhK2oTDHG1fiYZuF1VslrtEiWgVPNeVY+5SIZYA94cLdfi4odIyD5MAA/vYuLJYUWNq06C/xmwyIwUCBv7SKZt7YAVxazKAl5WYKXpLNxq1DwXY5nQS/23Uq+rgQhaR1GfQgA/GLr9+HrWvKWFxtceOvJPTGSdZ/ZBjHfIhpwg5Zfn1gBZe4zmiNYB2RdHKhGChIv9OwHTI36WLQCBNpf04cjKexPuBXIIZsTE90mtaxT3cnUtvAed5TAavKc6Dv1wZWjVRamUs7RqnSRNPhldEwWBzlwsyvI07Q4wwwPP0jWf/8LSlmLBDXnuCaCB3PQLjWE6qew7eQBse3qt3ZEETLzzS5YDIucahS4LIR1a6Ev9o8mYWV4iHgAb3Pai02xhVb2BlvndGsd9BFV/0MIM0Neslj3c3aBNY0guy1a13I7+hfgLnAS/ZzF/sPBLW/ovkRsBCkl2yECuGZTED2FE2GvKaADrXdWkFCQKlxKvw1hoBpao1+BACWqE462DjgWAdJuqpqLDwKApp6CeGvUJGmnCAYnsWAnWEFj30M+Bk27AGeTU2PrRf/CKyRA7YFwTi9+WmJcS5t/uqkf+aBTRO5WEiG6la8ugglOdJWxzLKKb7v95++3DdsF/FOpsZ3jE8HzWsyPR1Ase3AUyaarnBECHC0OYV9WLHUYTmpEAQXmzT90DCF5rcqf7OO5kUc2hQWqudEaW419uT4YBMGwkbKGPd56ycrNk2npNG9xGgCiqj5utVWVFXgASrciILeXGQULuEE+kjHxvvOCKSjlm+DM39oh2O4lBeDs4IlN9igfwMyeaHCYcVdrx11ymcnpuE0oBkAd+bysHQRyGbzPJkcxWT+HmHuksERFe35OQBKBzdyNfSzFzK8aMYs4KnRoY5ir+DQRJzmZOkXEMWrNgdonJOwUpTo4X/PrDyPiCVyPmD6DllXrpn7Zq6RF31zQ41t1k76p+8/5afWxX2J+hv8lZqwHakSf3gQ1nNoIzC0YnxZeL9sAJ9a7h/bfE1VEPIP87ZeoOAhge9pU/miystxoagCdHWdpCZJkSk+2upBzlFVpOs6GGrgZSNYCVwrbYJzAUjDxQhyFdhcvHCTQZC7L9jOdr4MsPf7ZCYAgLYX6KoE1gAhUn8nLtvvnDmPI37y37VLLZxwEXwLItkZM53bWhTfCA9vXkwCAir3SSLgY61Zz9Dh8ZEcPCliA+rWJkHmQ+nvc/IEh5nX8YY0AH/2DGWKQeJn+HTjePL6Tlf//FyS/7LPFm7KLJv6qS38lN/rf4OWBAF5Wf8g2rDP0Ll9e/pcxPnF6s8XFhfyntYiRLML2a2W7FOohVUpltbgfDp1LihlxjZ3vZ7e4eN9hVqzrMbGWL+lJSSU8DV2rycT+6K1Sb3YK7Jo0CZ+WquEM2L/6xpaiTI/Uic6/Xb3E5z3RbYzhbm3abo9YZPwzTRBqAzL9NKBBAl48+SoI70UqOQj6IPVM19ozPLSkbixvX4RAab45Eg6QM1GFOyIfJL1Hfeu+7Aj4rl5umEXCIm7gLUG58hjDwVTHSMCkLtc7JioWR3WwG+BR6CqlK4Q3Fp1SlqYSfXtBK1/r2vdHISrPmxCNrBNYIoYi22hhIILrjYjP5KFsKeDcDaeck8u/Zpqkc64lrsrdqip2yIgE7E55+YgEmWymLhFGz6OSycgExe+AXG/+xakskh6VAeIgtCdGqGmdzDYEBGicTPgl3SzAl4JjwQSkMdMbhSzIYVFyBy5d1/d+IB+dV/e49d4BusLc1qkSRCgOYhQalksGBXRU6oXyF53yNXGL94eY9O6mvedoYVHJR+FNdrkpkOU203XMoQhSlhTTx/TJ6CWa4B8QelfGh1uLCymbZPLu2VOnAZqPeXGaqte5ed5ai34hTYuoYAByWNtpO0sfcFqWS8qlhrnEvNv8FRJRtQvZQqg2Y5YgIuLxAPzu/2wlNeXhCVYF/Y+/q+Bh3WtKP50rzXvzJ2YXTwX4x93fbZ/TzGebM1vKb14gekwVBRY1/W6DvjcVzJCE+kYkoX7l299a8AglApxcvAOBiifb/nEDtgJ0rQdf6d4n5Ta61tgGjdIgn3zfFCC3qk5hbwQtPg73GLorRpUZN+raWkEK1duxZu0UTOj97MunOoiVl1cWSex632ucwGkJ9gKC2rUjvqtgrc1Ry1p45pNJGWoMV8eXWbZu/JIxeKEPjWlnKV0ax2mQ2NcZch99/+XaP+/3Pp3LIuiqC98IIxCu1AmcHlfqfDVpO2tpfCubzK/5iAvIDb8kZvy1kzdGZQyPYZN0XC8Q5OfzAYYG0Rv7ZEzksyLnvNeA8mTptAjIJb3lVe6m80aG5NQJgmIPz6dHlBpopP4B4T9/NBuE7mftzOT+s4qqVoOSHoVw8VVgAL5eeeKCXYMVs6zcJf6TMfOSiD6RzSVb+9QAEeeXQ/5y0B/f3GAI4p5eldTvH6QRR/7VLLZxwEX/Br/8XCgHcvJ85ELl42BDPYv9H2BDPe41Rpg7/zmf/f5JltuQ/rgz3wMDVAU9vfuI/wyKmVmRqE5ZMGpZ9+HLUxu12ne7D7w9+JPu59AY/SsUFw0l98EI1JqOuG4TD945W/0b3YMAau5b7rs7JpxeigHuO8o2C1Mai+cc2FmSItVCWICtjbmz0rWlf2jDbg1jLNKF/lFBGixaTK5Eq6aGdFBqK3GHWYo/LY77KpBLQlp7oH2ViJcWHlYguvJGcdyhQhYHKKsfVbXukrSdlWr52eLhgRCqMsPSy2Wp4NJno9GsIpQgED4sMJU/r/trPmFa/Zy6m+Z+2fWbS2H9wZ3YM+9J/F2NqX/x78PHT8cC2QeZP+UD9aWvKF6P6jh7b+HI+q8X9FM5lObM7IHeP/n0x9/gSXZNAC8QTnVlzeRyoKF03sdUQ5X5Rv7vtm6rx5XQRfkA/MFixHJMSkQGEUYjOzvemme53yWcNVv31had5dIuEYewhK2UAYSu3Dl7A5fioXJq7yy61xQFuYebX9+M1/NSaa+MPlITiTnqLVFkpjaw8dR+pexbt/JXwTrIY//q5e7+y5Y6LhLaKSY9DEv4+R9PekUF++X6pIW9POO6t4Az7P467TW9yGuBDA8CtbrC3F5qxtBamHqjC/iuTr6ioXyF53yNbFfG4T2ykJhz/g1BSUkIncGauCoH9IwBvyRoJ/vXAbpFEqJM+K1t7AQCfC1rfMEM+25kNz2bhTOf2W6TAh5nXMvSZAVFV7PHNIaFNMB/Cds9V4i0MENixJbdwyevEtazFtdO7JbEty+7YgsMjjRg7CrRVxJAC0Q2a6WhsF1c2GzX+NSsP5a92ZTN94+uWctssErLNojoUi+3MFWID8x+Kswj4GaE6dm88wvQHoe6nzDogikcSOF/493hj/u4/d4y5NU41rCdHXSFmCJ6hxIpHC+PjcvddA2UQPm1kZN3cLheF00nqCeHYYG6cvuS8rfsL3iXwKfmqxBD8Pf0/zxkPA9yWPjskA3p+v04n9fuxD+tbCKQtW6YLGnS3DTn0p7tz1FXjQ6/W43OnFTFlxZZQX0r68+jvNuv1s/tAVf+/hdZ/AwXtEWpdZ3PWaU21rOKOHq51qGJdYPIDXs5W4MB7rWMuLKIKY1/f5aUrp/DEmWv+VEdUZyXHWIqPfK3sfuHJHqknKVmXb6oRjYN6CM3j01E5QBLYaasqgb3ASulxGLDcTNhoDcvxCANmC4Lc8HNfi9SBYS9bAlInyp95VeRywoMaMKy4BH+7tL6QzruWbTCPpEs/zbjwI5zneAHWkIrH29ifUxy+1pYqKVBYpn6XSoJVqF31b63qebgx73Xvr6BeSp7CrZsNr62MwOmSvWK64yg+peTrrpwaNe4+zV+O8zmo5M+IN097NMdJ/TBb6mrXMZBVBJ93orpSxFdl+S+2L3S+u3FBvbV25WkUG2RZ42fArwoBnpVd/YTf+Fez+IdRtojAYqnbGkXGexkYYzebbNE88HEP9IPWDTRM65mzx4DhLkYHpBORJwcH88GPorbhmOe8hDQ1nDsQ0taagF8pB8TyF24YngKVaVz/Es7PytLAeEb85oFeaE+T9o2Vnh5WFSca3tgyXqMsOSLA/kSQZ6r+effHgAFaLikjoqb57DSV4QQHHnzcdlzsAEcbUXoQAGDPIMvkHiBWcGk4Xr+KUup2Xjo002ZWCHJFd0/1agAAA=",
       "githubStars": 4,
       "apk": {
         "name": "xdesx.apk",
-        "size": 27436368,
-        "download": "https://github.com/n2ray/xdesx/releases/download/v1.0.1/xdesx.apk",
+        "size": 27468704,
+        "download": "https://github.com/n2ray/xdesx/releases/download/v1.0.2/xdesx.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -53485,7 +53803,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 34,
-        "downloadCount": 9,
+        "downloadCount": 4,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "889f083c828739d982442bed6fed02d69f7a381830709827dc919fa891b606d9"
@@ -53740,7 +54058,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 34,
-        "downloadCount": 1005,
+        "downloadCount": 1028,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "87170bdd8488a3a7fd834d4f207962dfe8a4868ed736eae33494d31fd2822fe8"
@@ -54945,7 +55263,7 @@
         ],
         "minSdkVersion": 21,
         "targetSdkVersion": 36,
-        "downloadCount": 708,
+        "downloadCount": 721,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "215fb470632ea6cd59a4baab350a9e0b99ad110fddfaf5a9ea6461e5d0c2386c"
@@ -55180,7 +55498,7 @@
               "name": "moe.shizuku.manager.permission.API_V23"
             }
           ],
-          "downloadCount": 1738,
+          "downloadCount": 1755,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "215fb470632ea6cd59a4baab350a9e0b99ad110fddfaf5a9ea6461e5d0c2386c"
@@ -55372,7 +55690,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 42,
+        "downloadCount": 44,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "fa8e6b027ce9959481ba4c791298dbb65ec50a57d64722e0b7da48a2c157ac9f"
@@ -55825,7 +56143,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 35,
-        "downloadCount": 41,
+        "downloadCount": 42,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "60e81bcb2d72faf525d4dbfb952c956edbde60da93ac187b4f308df3bf4e9a23"
@@ -57991,7 +58309,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 583,
+        "downloadCount": 627,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9361daaec8ad21965fb3b658dcfc57ebaebfc0a06df157df6d60e0438e072ea9"
@@ -58094,7 +58412,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 192
+        "downloadCount": 195
       },
       "variants": []
     },
@@ -59600,7 +59918,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 35,
-        "downloadCount": 5337
+        "downloadCount": 5359
       },
       "variants": []
     },
@@ -60171,7 +60489,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 37,
-        "downloadCount": 407,
+        "downloadCount": 409,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "46376beaf11c6231da3da83033cb356416c5d42398da0ce022d4b3477fdd98c4"
@@ -60482,7 +60800,7 @@
         ],
         "minSdkVersion": 35,
         "targetSdkVersion": 36,
-        "downloadCount": 665,
+        "downloadCount": 667,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a4689360a91a49b16fa7b150dcfc6e2b89211acdb963b55f1b15704ada43cc7f"
@@ -60587,7 +60905,7 @@
           ],
           "minSdkVersion": 34,
           "targetSdkVersion": 36,
-          "downloadCount": 84,
+          "downloadCount": 85,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "68365fa0904432aaa86a8904c691f9e6487414dc959786d72831a083b9f23fca"
@@ -60692,7 +61010,7 @@
         ],
         "minSdkVersion": 34,
         "targetSdkVersion": 36,
-        "downloadCount": 1074,
+        "downloadCount": 1087,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "b73c9f53f4500766d94e42dcd7f965d0988a8f9888f0be85243e0c031eacecdc"
@@ -61893,6 +62211,16 @@
           "versionCode": "17",
           "versionName": "0.2.4",
           "download": "https://github.com/DottoXD/NetManager/releases/download/0.2.4/NetManager-WearOS.apk",
+          "manifestPermissions": [
+            {
+              "name": "android.permission.WAKE_LOCK"
+            },
+            {
+              "name": "pw.dotto.netmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            }
+          ],
+          "minSdkVersion": 30,
+          "targetSdkVersion": 37,
           "downloadCount": 137
         }
       ]
@@ -62213,7 +62541,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 34,
-        "downloadCount": 1446,
+        "downloadCount": 1458,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "ee18951f09e806c104dd85548d777176ae2bec0b202a0d44bc49b9fe3e0b33c1"
@@ -63083,7 +63411,7 @@
       "icon": "https://raw.githubusercontent.com/qianyumeng0228/ShizukuX/d55ce074af39bb31c676f65a6ae09af95728f04f/manager/src/main/res/mipmap-hdpi/ic_launcher.png",
       "banner": "https://raw.githubusercontent.com/qianyumeng0228/ShizukuX/d55ce074af39bb31c676f65a6ae09af95728f04f/manager/src/main/res/drawable-night/wallpaper_banner.jpg",
       "releaseUrl": "https://github.com/qianyumeng0228/ShizukuX/releases/tag/v13.7.0.r2003",
-      "githubStars": 294,
+      "githubStars": 295,
       "apk": {
         "name": "ShizukuX-v13.7.0.r2003.apk",
         "size": 12443744,
@@ -67230,7 +67558,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 30,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "9b44e1e11e5293b0edfeff0717162de179df2d6781b908ee0f3522c24e537825"
@@ -67333,35 +67661,35 @@
     },
     {
       "name": "Aura Island",
-      "shortDescription": "Material 3 Expressive Dynamic Island with live cards & pixel pet companions",
-      "longDescription": "Aura Island brings a Material 3 Expressive Dynamic Island to Android 12+ with zero-flicker dual-window physics, dynamic album-art colors, status-bar-safe clearance, and optional pixel-art pet companions.\n\nCore Features:\n- Material 3 Expressive Dual-Window Overlay: Zero-flicker dual-window architecture with spring-physics pill morphing, dynamic Palette accent extraction from album art, status-bar-safe 4-icon clearance, and 5 tactile haptic patterns.\n- 11 Live Card Integrations:\n  * Media Player with squiggly seekbar, spinning vinyl art, multi-app swipe carousel, and audio output switcher\n  * Notifications with minimized/expanded modes, inline RemoteInput quick-reply, per-app allowlist with search, silent filtering, custom auto-collapse timer, and swipe-to-dismiss\n  * Clock timers and live stopwatch\n  * Turn-by-turn navigation (Google Maps & Waze)\n  * AMOLED-safe pulsing and shimmering charging ring around the pill (automatically dims to an overnight breath when full or at an 80% charge limit) plus a liquid-wave charging card\n  * Flashlight status and API 33+ brightness slider\n  * Download, app install, upload, and file copy progress bars\n  * Voice recorder elapsed timer and waveform\n  * Bluetooth earbuds battery popup and quick audio route switching\n  * Pinned persistent quick notes\n  * Extensible Custom Card API for Tasker, MacroDroid, Termux, and ADB\n- Multi-Activity Split Pill: Displays two live activities side-by-side; swipe horizontally across the pill to cycle through stacked cards.\n- Smart Context Rules & Cutout Tuner: Auto-hides in fullscreen video, landscape orientation, games, or Do Not Disturb. Tune X/Y offset, width, height, and corner radius with 1dp precision or one-tap Auto-Detect Display Cutout.\n- Shizuku & Shevery Integration: Optional non-root elevated support for one-tap permission setup and suppressing duplicate stock heads-up banners.\n\nOptional Island Pet Companion Add-On:\n- Two placement modes: Perched on Pill (sits, naps, snacks, juggles, strolls, bikes, or unicycles along the top edge) or Inside Pill (roams both wings and ducks behind the camera lens).\n- Strictly one pet on screen at a time, leaping smoothly into the topmost expanded card (DJ headphones on Media, golden surfboard on the Charging wave) and returning cleanly on collapse.\n- 14 unlockable 12x10 pixel species: Mochi Cat, Yuzu Shiba, Pip Axolotl, Kitsune Fox, Boba Panda, Mallow Bunny, Pingu Penguin, Matcha Frog, Maple Red Panda, Biscuit Corgi, Nori Otter, Ignis Dragon, Hoot Owl, and Nova Star Slime, plus hats and accessories.\n- Step tracking via hardware sensor and Android Health Connect (READ_STEPS), 7-day streaks, Care playpen, Step Shop, and Island Jump mini-game.\n\n100% Offline & Private:\n- Requests zero INTERNET permission, contains zero trackers or analytics, and keeps all preferences and pet progress locally on your device.\n- Open source under the MIT License.\n\nDisclaimer:\n- Shamelessly built completely with AI — created from an idea with zero prior coding experience. Code reviews, bug reports, and contributions are very welcome!",
-      "changelog": "- 4 unlockable Pet Room habitats: Cozy Bedroom, Sunlit Desk, Starlight Rooftop & Moonlit Pond\n- Redesigned 3-shelf Pet Shop (Pets, Hats, Rooms) with live Try-On preview & Buy confirmation\n- Plush Chibi polish for all 14 Real pets, flush hat placement, petting hand & 3-bite cookie treats\n- Rebalanced coin economy across pets, hats, rooms, steps & mini-games\n- Material You monochrome icon & 3 launcher shortcuts (Pet Room, Look, Cards)",
+      "shortDescription": "Material 3 Dynamic Island with live cards, cozy pet rooms & pixel/real pets",
+      "longDescription": "Aura Island brings a Material 3 Expressive Dynamic Island to Android 12+ with zero-flicker dual-window physics, dynamic album-art colors, status-bar-safe clearance, Material You monochrome theming, and optional Pixel & Plush Chibi pet companions.\n\nCore Features:\n- Material 3 Expressive Dual-Window Overlay: Zero-flicker dual-window architecture with spring-physics pill morphing, dynamic Palette accent extraction from album art, status-bar-safe 4-icon clearance, and 5 tactile haptic patterns.\n- 11 Live Card Integrations:\n  * Media Player with squiggly seekbar, spinning vinyl art, multi-app swipe carousel, and audio output switcher\n  * Notifications with minimized/expanded modes, inline RemoteInput quick-reply, per-app allowlist with search, silent filtering, custom auto-collapse timer, and swipe-to-dismiss\n  * Clock timers and live stopwatch with synced paused state\n  * Turn-by-turn navigation (Google Maps, Waze, OsmAnd, and HERE WeGo)\n  * AMOLED-safe pulsing and shimmering charging ring around the pill (auto-dims when full or held at an 80% limit) plus a liquid-wave charging card and dismissible Done Charging state\n  * Flashlight status and API 33+ brightness slider\n  * Download, app install, upload, and file copy progress bars\n  * Voice recorder elapsed timer and waveform\n  * Bluetooth earbuds battery popup and quick audio route switching\n  * Pinned persistent quick notes\n  * Extensible Custom Card API for Tasker, MacroDroid, Termux, and ADB\n- Multi-Activity Split Pill, Smart Rules & Gestures: Displays two live activities side-by-side with horizontal swipe cycling, auto-hides in fullscreen video, landscape orientation, games, or Do Not Disturb, and includes auto-hide timers for paused media plus configurable tap and long-press shortcuts.\n- Look & Cutout Tuner: Customize Pill Outline Color (Charging Only, Dynamic Accent, or Off with swatches & thickness), pure-black OLED mode, Light Top Bar cutout calibration guide, 1dp X/Y/size precision controls, Auto-Detect Display Cutout, portrait/landscape/foldable profiles, adaptive foldable/tablet layout, Material You monochrome icon, and 3 launcher shortcuts.\n- Shizuku & Shevery Integration: Optional non-root elevated support for one-tap permission setup and suppressing duplicate stock heads-up banners.\n\nOptional Island Pet Companion Add-On:\n- Perched or Inside Pill placement with a Pixel / Plush Chibi Real visual toggle across every companion, leaping smoothly into active Media and Charging cards.\n- 14 unlockable public companions (Mochi Cat, Yuzu Shiba, Pip Axolotl, Kitsune Fox, Boba Panda, Mallow Bunny, Pingu Penguin, Matcha Frog, Maple Red Panda, Biscuit Corgi, Nori Otter, Ignis Dragon, Hoot Owl, and Nova Star Slime), 12 hats & accessories, and 4 Cozy Room habitats (Cozy Bedroom, Sunlit Desk, Starlight Rooftop, and Moonlit Pond).\n- 3-Shelf Visual Pet Shop with live Try-On Preview & Buy confirmation in both Pet Studio and the Pop-Out Pet Hub, gentle never-dies Cozy Room care (Feed 3-bite frosted cookies, Pet hand & hearts, Sleep, Clean), and 3 built-in mini-games (Island Jump, Treat Catch, Star Tap).\n- Step tracking via hardware sensor and Android Health Connect (READ_STEPS) with 7-day streaks and milestone Island popups.\n\n100% Offline & Private:\n- Requests zero INTERNET permission, contains zero trackers or analytics, and keeps all preferences and pet progress locally on your device.\n- Open source under the MIT License.\n\nDisclaimer:\n- Shamelessly built completely with AI — created from an idea with zero prior coding experience. Code reviews, bug reports, and contributions are very welcome!",
+      "changelog": "- Fix OLED burn-in protection pulsing during active media/progress ticks\n- Add Dimmed Opacity slider (10%-90%) & \"Keep dimmed until tapped\" toggle in Look -> OLED Burn-In Protection\n- Fix YouTube & lazy-start media apps not appearing until another music player opens\n- Auto-collapse expanded cards when opening the notification shade + swipe gestures on expanded pill\n- Show up to 2 music app custom action buttons (e.g. Like/Heart, Shuffle, Repeat) on expanded media cards",
       "package": "app.auraisland",
       "repository": "pixelpulsegb/aura-island",
       "sourceType": "open_source",
       "license": "MIT",
       "shizukuRole": "mandatory",
-      "releaseTag": "v1.2.0",
-      "version": "1.2.0",
-      "versionName": "1.2.0",
-      "publishedAt": "2026-12-14T19:43:03Z",
-      "versionCode": "7",
-      "icon": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/icon.png",
-      "banner": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/featureGraphic.png",
-      "releaseUrl": "https://github.com/pixelpulsegb/aura-island/releases/tag/v1.2.0",
+      "releaseTag": "v1.2.1",
+      "version": "1.2.1",
+      "versionName": "1.2.1",
+      "publishedAt": "2026-12-16T12:48:14Z",
+      "versionCode": "8",
+      "icon": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/icon.png",
+      "banner": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/featureGraphic.png",
+      "releaseUrl": "https://github.com/pixelpulsegb/aura-island/releases/tag/v1.2.1",
       "embeddedIcon": "data:image/webp;base64,UklGRsYDAABXRUJQVlA4ILoDAACQGACdASqAAIAAPj0ai0OiIaEXivRcIAPEsoBo2Dy+U3wzdSzgHndZAB0sOAwf2btf/r/IBHsSIj+8ZKt9J/0X2NfSVKDGSNCbz37A36t/6zgXQorI5Pj2GcKNeh66FziwowQEvWz6pgB9qpqDWy8U8nG2nncKoqUIfIvVBI68QKmX9WghIrsjWQjtWbnM4fizJfSMGdA7aIX6k857kjaGOfCicfQrD4JaL5XFjBN5J6Vj+gm4IYjaer3XkW18QJS/A2WCM1KnGg/cjsr4AP7pgk4ZUdEwqbm0WS8oNwVxg9cVSi4sPBQ+vAQE/Vtt3LRA+sjiLJ2+A9lSJc/VEP5/FbtcT1MniaWfpdRpyMuc8X2QAAw6iBrwQi0qT9Kf8L6TDxBssEmj3UZF9fqzQtzjHUvDqzAhfVFF8Mvd1c8wweo7U0lDWrk9YwC2hp87uBhdwR7jpWz5ntTxdYDVDmtcS0n3KuWXleTeZyvyc5DLxO3KreFpanPKkqYSXgLW+/z34N7OhGxBTN1OKJ6FYGR9AmN7DQy44yeWCJTFxZv8kl34Ab+cfDt/4olvJPzvYTbuHP/+3y2AHzOxz0xvoT/HomvqwqgLmLPaeCN7yb0h23+0zwZS4ObPT8xv1v3J/qlP9iVh9qaiRsFnUrMvKXVQDPajIz1Hlbh2c2ZSt4G/CXoAroJtAMcxReR9IleEfnrLIk6bL3h3QzIU1Jnv2HYOa4D+C1ZHSJgqmO4GXUtHTlk3mRI03ttText0QFCQd9D2cQh8Tk2xGOMmebywafX+WRNoKBkA5yVQkENeq9gZY1vruO2+uh6dkCik9KWxMZ4MunN8nSzg/UEVCtfuyAn/Dz3/WDeec45JxayhMEhW/tQFY0tUbyWnTTk6mr6/XnHYCma466oiOBuaDbFHKR7dxGPF7cmj88genf5X/FxXNI1hPH3Fg42QxTldu/dNU9llq8aXhjh9LLu0O4kP9f/ZF0QX3Dk6Lu2dMSFhlvFFmdUGeZFu75kgGzfyN941nv+Fek0n5iZvyBIT4VR54ekzI1bjJsflLFyERigofjAFrPj3cmPpLn1s1Mb8NCBW2y6EqUAMbtFQyEVK+NbSG+8+XqFp6j28/o0Bnd1b08tccOiv09WzzR2LM0eliJUegWabvTvFOqsKxPkuv6U0RKYOeaWyJagEoR/1OV1LO/Sw9LJBBgAAKSAB8znFnKUiJ5Wfv7gAvOxlzdIc6AJcy3CVCi8AD1dEr0NtG7lgRtU80/58rW81Em7IAAA=",
       "screenshots": [
-        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
-        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
+        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+        "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
       ],
       "githubStars": 23,
       "apk": {
-        "name": "AuraIsland-v1.2.0.apk",
-        "size": 3146984,
-        "download": "https://github.com/pixelpulsegb/aura-island/releases/download/v1.2.0/AuraIsland-v1.2.0.apk",
+        "name": "aura-island-v1.2.1.apk",
+        "size": 3163368,
+        "download": "https://github.com/pixelpulsegb/aura-island/releases/download/v1.2.1/aura-island-v1.2.1.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NOTIFICATION_POLICY"
@@ -67402,7 +67730,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 35,
-        "downloadCount": 42,
+        "downloadCount": 12,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "0c1c1f1595d72d95b0ada57d31d7b7131ad6b7d27f96cedbf179436be54b3dc2"
@@ -67666,7 +67994,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 37,
+        "downloadCount": 38,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "08bea7797f34273245d6913bc4125e4b0919d03d168e5647100e76fea051687e"
@@ -67771,7 +68099,7 @@
           ],
           "minSdkVersion": 26,
           "targetSdkVersion": 36,
-          "downloadCount": 5,
+          "downloadCount": 6,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "08bea7797f34273245d6913bc4125e4b0919d03d168e5647100e76fea051687e"
@@ -67875,7 +68203,7 @@
           ],
           "minSdkVersion": 26,
           "targetSdkVersion": 36,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "08bea7797f34273245d6913bc4125e4b0919d03d168e5647100e76fea051687e"
@@ -67979,7 +68307,7 @@
           ],
           "minSdkVersion": 26,
           "targetSdkVersion": 36,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "08bea7797f34273245d6913bc4125e4b0919d03d168e5647100e76fea051687e"
@@ -68083,7 +68411,7 @@
           ],
           "minSdkVersion": 26,
           "targetSdkVersion": 36,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "08bea7797f34273245d6913bc4125e4b0919d03d168e5647100e76fea051687e"
@@ -68284,7 +68612,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 34,
-        "downloadCount": 18,
+        "downloadCount": 19,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "74e542a4cdf740549eb58d598ce78e437efa1d60ed514b33990738465dff38ac"
@@ -68529,7 +68857,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 7,
+        "downloadCount": 8,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "00511c4600bc0a9141fa954fa3a27457f0f78f0e4dad5cc653d0daa7ebbdac75"
@@ -68819,7 +69147,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 222,
+        "downloadCount": 230,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "aa4d214381c07beda0b4c533bf80f6b8efba52b734ddd7f5e6da17eff061f660"
@@ -68875,7 +69203,7 @@
           ],
           "minSdkVersion": 29,
           "targetSdkVersion": 36,
-          "downloadCount": 524,
+          "downloadCount": 526,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "aa4d214381c07beda0b4c533bf80f6b8efba52b734ddd7f5e6da17eff061f660"
@@ -69263,7 +69591,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 35,
-        "downloadCount": 97,
+        "downloadCount": 98,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a24706597371370cea083bc1627c1e3d286765d60969b75ca2c1f77d16d5d544"
@@ -70003,7 +70331,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 36,
-        "downloadCount": 89,
+        "downloadCount": 90,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a03ce1336d5bab49b0681a18092b5618198f66c07813afcccb8ddfb57565934c"
@@ -70533,7 +70861,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 34,
-        "downloadCount": 6,
+        "downloadCount": 8,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "11ce120e7348efa48bf1be513ab746cdc674852b806b4628342c468c15661191"
@@ -72753,7 +73081,7 @@
       "icon": "https://raw.githubusercontent.com/feidiechifan/Nrfr-Next/4629b3be659d842a7ade35fb3475d389f2e044fa/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
       "releaseUrl": "https://github.com/feidiechifan/Nrfr-Next/releases/tag/v2.0.1",
       "embeddedIcon": "data:image/webp;base64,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",
-      "githubStars": 0,
+      "githubStars": 1,
       "apk": {
         "name": "Nrfr-Next-Android-2.0.1.apk",
         "size": 5332386,
@@ -74087,7 +74415,7 @@
       "icon": "https://raw.githubusercontent.com/colonelpanic8/freefall/8a666efcc3a1844f5a2edfe9b27e40c6671b64e3/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "releaseUrl": "https://github.com/colonelpanic8/freefall/releases/tag/v0.7.0",
       "embeddedIcon": "data:image/webp;base64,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",
-      "githubStars": 68,
+      "githubStars": 70,
       "apk": {
         "name": "freefall.apk",
         "size": 58831056,
@@ -74854,7 +75182,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 19,
+        "downloadCount": 21,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "aa89d9106fcfc189f75bfe1d8341864dc8b961be5651600f3c4198a1d651ca2b"
@@ -74973,7 +75301,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 105,
+        "downloadCount": 112,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "33ead4cdfac9571696abcb2aea4465891c30ed1d82571278a4a54b870ba293ad"
@@ -75144,7 +75472,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 36,
-        "downloadCount": 12,
+        "downloadCount": 14,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "8415fb31973ba92480f13f01c96632f90575f7086421b9a89e07c417dd6949a1"
@@ -75469,7 +75797,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 37,
-        "downloadCount": 109,
+        "downloadCount": 110,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "619fe1ecbdf59d5d0b838ddc6420e58be90f828be11cb61fe6c8e6aa4ceaad62"
@@ -76373,7 +76701,7 @@
         ],
         "minSdkVersion": 34,
         "targetSdkVersion": 36,
-        "downloadCount": 7,
+        "downloadCount": 8,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "49bbe6144d7e354f9fb267b9ec2bb4179bad39ee973f62569bf7b992089752fd"
@@ -76426,7 +76754,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 3,
+        "downloadCount": 4,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "32cc86f709eb6ef4bc20d439d775cfabc1753607968d94b2eedd57929d54ef9f"
@@ -76500,7 +76828,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 35,
-        "downloadCount": 2,
+        "downloadCount": 3,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "2b71124b9ced6a4ecbde40c045d74f50e7593c94900548debf47a3be0a7eac2b"
@@ -76581,7 +76909,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 34,
-        "downloadCount": 1,
+        "downloadCount": 2,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "104476fbd32ca3f076c036e63e8aa1f74eec2b1bf901ee8f393b3e5543b2662e"
@@ -76997,7 +77325,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 34,
-        "downloadCount": 772,
+        "downloadCount": 773,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "56968172140ba802e365351ea01923d7df8338cb09b7140c08f2dab6462b25ff"
@@ -77070,7 +77398,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 4,
+        "downloadCount": 5,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "c5c7bd933f406763bd8ef5e8ab837f71224857d9111376a5c1cb03fa303f48a9"
@@ -77161,13 +77489,379 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 34,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "f5eb05491b51a2d39d2bb9d022ffb3fc7d358b50994e8217d976b906c1afb531"
         ]
       },
       "variants": []
+    },
+    {
+      "name": "WishGhost",
+      "shortDescription": "WishGhost lets any AI agent operate an Android phone in the background:",
+      "longDescription": "WishGhost lets any AI agent operate an Android phone in the background:\n\na virtual second display (your main screen stays yours, even screen-off),\n\nend-to-end encrypted blind relay (no PC, no ADB cable), accessibility\n\ntree + on-device OCR, AppOps privacy audit, and local safety gates\n\nenforced in the phone, not in the prompt.\n\nscreen-off directed wake keeps the main display dark.\n\nciphertext only. No PC awake, no ADB, no VPN conflict.\n\nare refused, never blind-tapped.\n\ncontacts, clipboard in the background.\n\nSession authorization (30 min, per app + category) only exempts the\n\npopup tier — never handoff, never hard refusal. Blacklisted apps can\n\nnever enter the low-risk whitelist. Settings are graded per page:",
+      "changelog": "首个公开版本。虚拟第二屏后台操控、盲中继端到端加密、本地安全四档、32 个 MCP 工具。arm64-v8a，Android 10+。需要自备中继与配对，见 README Quick start。",
+      "package": "io.github.wonceylan.wishghost",
+      "repository": "wonceylan-cmd/wishghost",
+      "sourceType": "source_available",
+      "license": "NOASSERTION",
+      "shizukuRole": "mandatory",
+      "releaseTag": "v0.4.15",
+      "version": "0.4.15",
+      "versionName": "0.4.15",
+      "publishedAt": "2026-12-16T13:30:37Z",
+      "versionCode": "28",
+      "banner": "https://raw.githubusercontent.com/wonceylan-cmd/wishghost/c75f7d7bfba191bdcb58d84bac879c4c71018dd5/docs/assets/banner.png",
+      "releaseUrl": "https://github.com/wonceylan-cmd/wishghost/releases/tag/v0.4.15",
+      "githubStars": 1,
+      "apk": {
+        "name": "wishghost-v0.4.15.apk",
+        "size": 25223666,
+        "download": "https://github.com/wonceylan-cmd/wishghost/releases/download/v0.4.15/wishghost-v0.4.15.apk",
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.QUERY_ALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "io.github.wonceylan.wishghost.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 29,
+        "targetSdkVersion": 35,
+        "downloadCount": 1,
+        "signatureStatus": "verified",
+        "signerSha256Set": [
+          "a278c5eff31880a8fa2ae84ad4dc1370e7f671363c568b9849f2e32def9b8547"
+        ]
+      },
+      "variants": []
+    },
+    {
+      "name": "rikkahub-plus",
+      "shortDescription": "一个原生 Android LLM 聊天客户端，支持切换不同的供应商进行聊天 🤖💬",
+      "longDescription": "一个原生 Android LLM 聊天客户端，支持切换不同的供应商进行聊天 🤖💬\n\n🔗 [前往 Releases 下载 APK](../../releases/latest)\n\n由 GitHub Actions 在每次推送到 `master` 时构建，可直接覆盖安装升级。包名与官方版不同，两者可以共存，互不覆盖。\n\n基础功能同上游 [RikkaHub](https://github.com/rikkahub/rikkahub)，以下是本仓库改动和新增的部分：\n\n用 [Android Studio](https://developer.android.com/studio) 直接打开即可，不需要额外放置\n\n`google-services.json`（上游 README 里那条要求在本项目不适用）。\n\n./gradlew assembleGithubRelease\n\nCI 配置在 `.github/workflows/build.yml`：推送到 `master` 产出 APK artifact，打 `v*` tag 会额外发一个\n\n本项目基于 [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0) 开源，与上游一致。",
+      "changelog": "## 新增内容\n\n- feat(phone-use): 未授权时支持模型调用授权引导卡片并自动检测继续\n\n## 构建信息\n\n- 基于上游 RikkaHub v3.3.1+ (c08d7200)，加上本仓库的改动\n- 本版提交 `4f64e0b8098d7a351552f80e9c6559bec7cf1879`\n- 版本号 `v3.3.1-plus.14`\n\n## 能否共存\n\n包名 `me.memzchrome.rikkahubplus`，和官方版不同，**可以和官方版同时安装**；\n同包名可以直接覆盖升级本项目的旧版本。\n\n## 安装包\n\n- `app-github-universal-release.apk`：通用包，不确定机型就装这个\n- `app-github-arm64-v8a-release.apk` / `app-github-x86_64-release.apk`：按架构拆分，体积小一些",
+      "package": "me.memzchrome.rikkahubplus",
+      "repository": "MEMZ-Chrome/rikkahub-plus",
+      "sourceType": "source_available",
+      "license": "AGPL-3.0",
+      "shizukuRole": "mandatory",
+      "releaseTag": "v3.3.1-plus.14",
+      "version": "3.3.1-plus.14",
+      "versionName": "3.3.1-plus.14",
+      "publishedAt": "2026-12-10T11:01:37Z",
+      "versionCode": "198",
+      "icon": "https://raw.githubusercontent.com/MEMZ-Chrome/rikkahub-plus/4f64e0b8098d7a351552f80e9c6559bec7cf1879/app/src/main/assets/icons/siliconflow.svg",
+      "releaseUrl": "https://github.com/MEMZ-Chrome/rikkahub-plus/releases/tag/v3.3.1-plus.14",
+      "embeddedIcon": "data:image/webp;base64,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",
+      "githubStars": 2,
+      "apk": {
+        "name": "app-github-arm64-v8a-release.apk",
+        "size": 19039107,
+        "download": "https://github.com/MEMZ-Chrome/rikkahub-plus/releases/download/v3.3.1-plus.14/app-github-arm64-v8a-release.apk",
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_LOCAL_NETWORK"
+          },
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.ACCESS_WIFI_STATE"
+          },
+          {
+            "name": "android.permission.CAMERA"
+          },
+          {
+            "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "android.permission.NEARBY_WIFI_DEVICES"
+          },
+          {
+            "name": "android.permission.PACKAGE_USAGE_STATS"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.READ_CALENDAR"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.RECORD_AUDIO"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.SYSTEM_ALERT_WINDOW"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "android.permission.WRITE_CALENDAR"
+          },
+          {
+            "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+            "maxSdk": 28
+          },
+          {
+            "name": "me.memzchrome.rikkahubplus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 26,
+        "targetSdkVersion": 37,
+        "downloadCount": 1,
+        "signatureStatus": "verified",
+        "signerSha256Set": [
+          "189891752ba8aa8193061cc2196a2c824241c9d6d2ba1734518301b36d2f382b"
+        ]
+      },
+      "variants": [
+        {
+          "name": "app-github-universal-release.apk",
+          "size": 24844499,
+          "versionCode": "198",
+          "versionName": "3.3.1-plus.14",
+          "download": "https://github.com/MEMZ-Chrome/rikkahub-plus/releases/download/v3.3.1-plus.14/app-github-universal-release.apk",
+          "manifestPermissions": [
+            {
+              "name": "android.permission.ACCESS_LOCAL_NETWORK"
+            },
+            {
+              "name": "android.permission.ACCESS_NETWORK_STATE"
+            },
+            {
+              "name": "android.permission.ACCESS_WIFI_STATE"
+            },
+            {
+              "name": "android.permission.CAMERA"
+            },
+            {
+              "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+            },
+            {
+              "name": "android.permission.INTERNET"
+            },
+            {
+              "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "android.permission.NEARBY_WIFI_DEVICES"
+            },
+            {
+              "name": "android.permission.PACKAGE_USAGE_STATS"
+            },
+            {
+              "name": "android.permission.POST_NOTIFICATIONS"
+            },
+            {
+              "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+            },
+            {
+              "name": "android.permission.READ_CALENDAR"
+            },
+            {
+              "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+            },
+            {
+              "name": "android.permission.RECORD_AUDIO"
+            },
+            {
+              "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+            },
+            {
+              "name": "android.permission.SYSTEM_ALERT_WINDOW"
+            },
+            {
+              "name": "android.permission.WAKE_LOCK"
+            },
+            {
+              "name": "android.permission.WRITE_CALENDAR"
+            },
+            {
+              "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+              "maxSdk": 28
+            },
+            {
+              "name": "me.memzchrome.rikkahubplus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            }
+          ],
+          "minSdkVersion": 26,
+          "targetSdkVersion": 37,
+          "downloadCount": 4,
+          "signatureStatus": "verified",
+          "signerSha256Set": [
+            "189891752ba8aa8193061cc2196a2c824241c9d6d2ba1734518301b36d2f382b"
+          ]
+        },
+        {
+          "name": "app-github-x86_64-release.apk",
+          "size": 19310698,
+          "versionCode": "198",
+          "versionName": "3.3.1-plus.14",
+          "download": "https://github.com/MEMZ-Chrome/rikkahub-plus/releases/download/v3.3.1-plus.14/app-github-x86_64-release.apk",
+          "manifestPermissions": [
+            {
+              "name": "android.permission.ACCESS_LOCAL_NETWORK"
+            },
+            {
+              "name": "android.permission.ACCESS_NETWORK_STATE"
+            },
+            {
+              "name": "android.permission.ACCESS_WIFI_STATE"
+            },
+            {
+              "name": "android.permission.CAMERA"
+            },
+            {
+              "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+            },
+            {
+              "name": "android.permission.INTERNET"
+            },
+            {
+              "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "android.permission.NEARBY_WIFI_DEVICES"
+            },
+            {
+              "name": "android.permission.PACKAGE_USAGE_STATS"
+            },
+            {
+              "name": "android.permission.POST_NOTIFICATIONS"
+            },
+            {
+              "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+            },
+            {
+              "name": "android.permission.READ_CALENDAR"
+            },
+            {
+              "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+            },
+            {
+              "name": "android.permission.RECORD_AUDIO"
+            },
+            {
+              "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+            },
+            {
+              "name": "android.permission.SYSTEM_ALERT_WINDOW"
+            },
+            {
+              "name": "android.permission.WAKE_LOCK"
+            },
+            {
+              "name": "android.permission.WRITE_CALENDAR"
+            },
+            {
+              "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+              "maxSdk": 28
+            },
+            {
+              "name": "me.memzchrome.rikkahubplus.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            }
+          ],
+          "minSdkVersion": 26,
+          "targetSdkVersion": 37,
+          "downloadCount": 1,
+          "signatureStatus": "verified",
+          "signerSha256Set": [
+            "189891752ba8aa8193061cc2196a2c824241c9d6d2ba1734518301b36d2f382b"
+          ]
+        }
+      ]
     }
   ],
   "providers": [

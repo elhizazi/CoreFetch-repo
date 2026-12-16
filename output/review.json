@@ -306,7 +306,7 @@
             "signerSha256Set": [
               "dba749b77b7a3a86b80f58c9a99190bcd249d38fe09cc62b7e5e23b7eb784250"
             ],
-            "downloadCount": 767
+            "downloadCount": 769
           },
           "storeCard": {
             "name": "Changelog",
@@ -1335,7 +1335,7 @@
             "signerSha256Set": [
               "a384c70abdb7f31ac7414e3cd4382f9d4535451e5c6ca57bf8693a27f26b2eba"
             ],
-            "downloadCount": 369
+            "downloadCount": 370
           },
           "storeCard": {
             "name": "ScanZ",
@@ -2082,7 +2082,7 @@
             "signerSha256Set": [
               "c35a9db3c331e032692ad079c4d09de8795aea2f4fdaff1170d8c7d61b9ec8f7"
             ],
-            "downloadCount": 933
+            "downloadCount": 934
           },
           "storeCard": {
             "name": "PROJECT ZENITH",
@@ -2302,7 +2302,7 @@
             "signerSha256Set": [
               "9c1bac8a247fc1dae78ee8389c0a5c7ccf72ddb061c8a6c4777d177ee77c5f5e"
             ],
-            "downloadCount": 53
+            "downloadCount": 54
           },
           "storeCard": {
             "name": "DSH Status HUD · DSH 状态条",
@@ -3959,7 +3959,7 @@
       "state": "review",
       "entries": [
         {
-          "asset": "PocketScreen-1.10.1.apk",
+          "asset": "PocketScreen-1.11.0.apk",
           "reason": "APK is debuggable, a split, or test-only",
           "githubStars": 11
         }
@@ -4625,7 +4625,7 @@
             "signerSha256Set": [
               "36a9ff998100281c7bf786533f33de1ab48096c3c818e201061a3f7ce763e237"
             ],
-            "downloadCount": 100
+            "downloadCount": 101
           },
           "storeCard": {
             "name": "subcast",
@@ -4854,7 +4854,7 @@
             "signerSha256Set": [
               "e7e3a31a75946f2669194c972b3dd0c9aea3fc7c50a8b885d2dee710b22a53f5"
             ],
-            "downloadCount": 75896
+            "downloadCount": 76085
           },
           "storeCard": {
             "name": "DSHA",
@@ -4953,7 +4953,7 @@
             "signerSha256Set": [
               "14f64864e1d32a92ec84a5d0b5fd555b1501176509362802f1db33cf2b2d026c"
             ],
-            "downloadCount": 108
+            "downloadCount": 110
           },
           "storeCard": {
             "name": "DSUManager",
@@ -5182,7 +5182,7 @@
             "signerSha256Set": [
               "a93cadf50f1b71a6d1084b52e94b5973bfaa44acbc668a6fca787933f933d1f6"
             ],
-            "downloadCount": 135
+            "downloadCount": 141
           },
           "storeCard": {
             "name": "瓦镜 Pro · WattLens Pro",
@@ -5453,7 +5453,7 @@
             "signerSha256Set": [
               "a94b03180bfde36e47ea5877480c8c309d55302da21d5f2c2135fc71de285e28"
             ],
-            "downloadCount": 327
+            "downloadCount": 328
           },
           "storeCard": {
             "name": "净屏 · JingPing",
@@ -6299,7 +6299,7 @@
             "signerSha256Set": [
               "c0e25bf820cb584273600ce57a8952ff92d4fef8ef9aaef4e4dd9c26f93f0d1f"
             ],
-            "downloadCount": 6250,
+            "downloadCount": 6302,
             "manifestPermissions": [
               {
                 "name": "android.permission.ACCESS_ADSERVICES_AD_ID"
@@ -7174,7 +7174,7 @@
             "signerSha256Set": [
               "b23eb140ecb3e4819b1319971df26b7ac6e82bfaa89108cd02e9297da8461f19"
             ],
-            "downloadCount": 381
+            "downloadCount": 385
           },
           "storeCard": {
             "name": "HJM Keypad",
@@ -8191,7 +8191,7 @@
             "signerSha256Set": [
               "7f2b530f430f9c17e6d287b1945e48b1b0920695e1dd4033c251818bbe80ba04"
             ],
-            "downloadCount": 217
+            "downloadCount": 218
           },
           "storeCard": {
             "name": "ANB Root",
@@ -8297,12 +8297,13 @@
           "releaseUrl": "https://github.com/dollarser/helix-agent/releases/tag/v0.1.0",
           "download": "https://github.com/dollarser/helix-agent/releases/download/v0.1.0/helix-v0.1.0-consumer-arm64-v8a.apk",
           "storeCard": {
-            "name": "helix agent",
+            "name": "Hilex",
             "package": "com.hilex.agent",
-            "shortDescription": "Open-source Android AI agent for app automation, web browsing and file workflows. Bring your own model; extend with plugins, skills and MCP.",
+            "shortDescription": "Hilex 将手机操作、浏览器、文件和工具放进同一会话。你选择模型、项目与访问范围，查看执行过程，继续处理生成的文件与结果。项目独立开发，自有源码采用 Apache-2.0，不依赖 OEM 预装集成。",
             "version": "0.1.0",
             "license": "Apache-2.0",
             "sourceType": "open_source",
+            "longDescription": "Hilex 将手机操作、浏览器、文件和工具放进同一会话。你选择模型、项目与访问范围，查看执行过程，继续处理生成的文件与结果。项目独立开发，自有源码采用 Apache-2.0，不依赖 OEM 预装集成。\n\n对话、查网页、处理文档或管理本机知识库，选 **Standard**。还需要操作其他应用或使用 Linux 终端，选 **Hilex Pro**。两个渠道都能使用自配 API 和设备内模型。设备内模型和离线语音权重按需另行下载。\n\n此过渡版支持从同渠道 0.0.15 覆盖安装，并可发现后续同渠道的正式版。正式版独立安装。 [版本说明](https://github.com/dollarser/helix-agent/releases/tag/v0.0.16)\n\n1. 对照版本说明里的 SHA-256 核对安装包并安装。首次启动时，可跳过暂时用不到的通知、省电和悬浮窗权限。\n\n2. 登录内置模型服务，或配置自己的 API，也可以下载设备内模型。远程服务可能按用量收费。\n\n把下面的待办按上午、下午、晚上分组，保存为“明日待办.md”：\n\n4. 在文件管理器打开 `明日待办.md`。核对三件事都在，且只有会议写了具体时间，确认后即可分享文件。\n\n在 Hilex Pro 中，从输入框加号选择“选择插件”，选用手机操作（Mobile Use）。缺少配置时进入相关设置，返回后重新检查；不要求一次获得所有后端权限。默认范围为全手机，也可指定应用，具体调用仍经过范围与审批检查。\n\n任务中点悬浮窗的会话入口，可以继续原对话、回答问题或审批操作。可复用的步骤按应用保存为 Markdown，在手机操作设置的“已保存的操作经验”中查看或删除。\n\nRoot、Shizuku 和无障碍能力不同，不能保证操作所有应用。Hilex Pro 的电脑 ADB helper 由已授权的电脑启动，无需 Root 或 Shizuku；适用系统、安装包要求和操作步骤见[使用说明](docs/development/computer-adb-helper.md)。\n\n留在 Hilex 对话里，也能看见抖音的输入框。左图中，Hilex Pro 在后台屏选中一条视频评论，拟好回复并输入。右图中，Hilex 从抖音消息页进入用户私信，写下「你好呀，祝你今天心情愉快！」。两次都停在草稿，等待用户决定是否发送。\n\nHilex 自有源码采用 [Apache License 2.0](LICENSE)。第三方库、运行时、工具和模型权重保留各自许可证；归属与分发要求见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，该文件不是完整发行 SBOM。确切附件、校验值和对应源码链接见各版本发布正文。",
             "apk": {
               "id": 848624213,
               "name": "helix-v0.1.0-consumer-arm64-v8a.apk",
@@ -8887,7 +8888,7 @@
             "signerSha256Set": [
               "a4be9f70d0deb65f9c732b2811a3e56a21d9eab29085e72c3fa3c146f04ad461"
             ],
-            "downloadCount": 2,
+            "downloadCount": 4,
             "manifestPermissions": [
               {
                 "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -9590,7 +9591,7 @@
             "signerSha256Set": [
               "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
             ],
-            "downloadCount": 2565
+            "downloadCount": 2621
           },
           "storeCard": {
             "name": "AutoJs6",
@@ -9623,7 +9624,7 @@
             "topics": [],
             "sourceStatus": "source_unverified"
           },
-          "githubStars": 6753
+          "githubStars": 6790
         },
         {
           "package": "org.autojs.autojs6",
@@ -9659,7 +9660,7 @@
             "signerSha256Set": [
               "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
             ],
-            "downloadCount": 8096
+            "downloadCount": 8292
           },
           "storeCard": {
             "name": "AutoJs6",
@@ -9692,7 +9693,7 @@
             "topics": [],
             "sourceStatus": "source_unverified"
           },
-          "githubStars": 6753
+          "githubStars": 6790
         },
         {
           "package": "org.autojs.autojs6",
@@ -9728,7 +9729,7 @@
             "signerSha256Set": [
               "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
             ],
-            "downloadCount": 266
+            "downloadCount": 269
           },
           "storeCard": {
             "name": "AutoJs6",
@@ -9761,7 +9762,7 @@
             "topics": [],
             "sourceStatus": "source_unverified"
           },
-          "githubStars": 6753
+          "githubStars": 6790
         },
         {
           "package": "org.autojs.autojs6",
@@ -9830,7 +9831,7 @@
             "topics": [],
             "sourceStatus": "source_unverified"
           },
-          "githubStars": 6753
+          "githubStars": 6790
         },
         {
           "package": "org.autojs.autojs6",
@@ -9866,7 +9867,7 @@
             "signerSha256Set": [
               "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
             ],
-            "downloadCount": 515
+            "downloadCount": 539
           },
           "storeCard": {
             "name": "AutoJs6",
@@ -9899,7 +9900,7 @@
             "topics": [],
             "sourceStatus": "source_unverified"
           },
-          "githubStars": 6753
+          "githubStars": 6790
         }
       ],
       "error": null
@@ -26033,7 +26034,7 @@
             "signerSha256Set": [
               "aec0e10785a494076b2dfcb2a20d9eeb5135e784d166e74bdcd151a6088fe954"
             ],
-            "downloadCount": 9,
+            "downloadCount": 5,
             "manifestPermissions": [
               {
                 "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -26078,10 +26079,10 @@
             "sourceType": "source_unverified",
             "longDescription": "《三角洲行动》特勤处自动化助手　·　免费开源　·　Android 11+　·　ARM64\n\n下载安装　·　第一次使用　·　使用手册　·　权限与隐私　·　反馈问题\n\n打开任务台，就能看到哪一站可以领取、哪一站还在制造。给每站选好下一件要做的物品，助手会在手机上读取游戏画面，按你的计划领取和续产。\n\n需要 **Android 11 或更高版本的 ARM64 手机**，并在本机安装游戏。控制服务需使用 **Shizuku 或 Root**，任选其一。授权后助手能读取画面并模拟操作，请先阅读[权限与隐私说明](docs/PRIVACY.md)。\n\n1. 在本仓库的 [**Releases**](https://github.com/iras1/DeltaForceAssistant-Android/releases) 页面选择一个正式版本，下载同一版本中以 `arm64-v8a.apk` 结尾的安装包和 `SHA256SUMS.txt`。如果还没有正式附件，请等待首发。\n\n2. 核对文件后用系统文件管理器打开 APK。若系统询问安装来源，仅临时允许本次使用的文件管理器，安装完成后可关闭该权限。\n\n3. 已安装测试版或自签名版的用户，请先看[升级说明](#升级和反馈)，避免丢失配置。\n\n在 Windows PowerShell 中将文件名换成实际下载的 APK 名称，执行以下命令。结果应与同版 `SHA256SUMS.txt` 中的值一致。\n\nGet-FileHash -Algorithm SHA256 -LiteralPath .\\下载的文件名.apk\n\n包名为 `local.delta.collector`。安装了 Android SDK 的用户还可以执行 `apksigner verify --print-certs 下载的文件名.apk`，核对签名证书的 SHA-256 指纹。\n\nAEC0E10785A494076B2DFCB2A20D9EEB5135E784D166E74BDCD151A6088FE954\n\n不同版本的文件哈希会变。遇到证书不匹配时，请暂停安装，核实下载来源。",
             "apk": {
-              "id": 888275541,
+              "id": 890047822,
               "name": "TeqinchuAssistant-1.0.0-1-arm64-v8a.apk",
               "size": 27653397,
-              "sha256": "9079dbd81ff3218fe46854558149b1a4b66164793dd03a228a9ff8fadd9c7dd8",
+              "sha256": "a71086b5068f29a8d84ee440be6fa5bfc1f529b29b0468c47b0b7e780aac07a1",
               "download": "https://github.com/iras1/DeltaForceAssistant-Android/releases/download/v1.0.0/TeqinchuAssistant-1.0.0-1-arm64-v8a.apk"
             },
             "versionName": "1.0.0",
@@ -26289,7 +26290,7 @@
             ],
             "sourceStatus": "no_source_found"
           },
-          "githubStars": 16
+          "githubStars": 17
         },
         {
           "package": "ha.chi.neo",
@@ -26419,7 +26420,7 @@
             ],
             "sourceStatus": "no_source_found"
           },
-          "githubStars": 16
+          "githubStars": 17
         }
       ],
       "error": null
@@ -26713,7 +26714,7 @@
             ],
             "sourceStatus": "source_unverified"
           },
-          "githubStars": 0
+          "githubStars": 1
         }
       ],
       "error": null
@@ -27819,6 +27820,39 @@
           "releaseUrl": "https://github.com/Xposed-Modules-Repo/com.Bilibili_Innocent_Lab.xposedmodule/releases/tag/26-1.2.5",
           "download": "https://github.com/Xposed-Modules-Repo/com.Bilibili_Innocent_Lab.xposedmodule/releases/download/26-1.2.5/Bilibili_Innocent_Lab-v1.2.5-f1176eb0.apk",
           "githubStars": 9
+        }
+      ],
+      "error": null
+    },
+    {
+      "repository": "luzhiev-sketch/VoiceLift",
+      "state": "review",
+      "entries": [
+        {
+          "asset": "VoiceLift-38.apk",
+          "reason": "APK is debuggable, a split, or test-only",
+          "githubStars": 0
+        }
+      ],
+      "error": null
+    },
+    {
+      "repository": "KhatKit/Android",
+      "state": "no_release_apk",
+      "entries": [],
+      "error": null,
+      "releaseAvailability": "prerelease_only",
+      "publisherStableNotice": [],
+      "publisherCards": {}
+    },
+    {
+      "repository": "m0a2t0u7/latte-screenshot-hide",
+      "state": "review",
+      "entries": [
+        {
+          "asset": "ScreenshotHide.apk",
+          "reason": "APK is debuggable, a split, or test-only",
+          "githubStars": 1
         }
       ],
       "error": null
@@ -29534,7 +29568,7 @@
         "targetSdkVersion": 36,
         "downloadCount": 7230
       },
-      "githubStars": 2140,
+      "githubStars": 2141,
       "publisherMetadataMatched": false,
       "awaitingStable": true
     },
@@ -30930,7 +30964,7 @@
         ],
         "minSdkVersion": 34,
         "targetSdkVersion": 36,
-        "downloadCount": 78
+        "downloadCount": 80
       },
       "githubStars": 198,
       "publisherMetadataMatched": false,
@@ -31072,6 +31106,148 @@
       "githubStars": 209,
       "publisherMetadataMatched": false,
       "awaitingStable": false
+    },
+    {
+      "name": "GestuBernS",
+      "package": "app.gestuberns",
+      "repository": "bersoage/GestuBernS",
+      "sourceType": "source_unverified",
+      "betaRelease": true,
+      "shizukuRole": "unclassified",
+      "releaseTag": "beta-21",
+      "releaseUrl": "https://github.com/bersoage/GestuBernS/releases/tag/beta-21",
+      "versionName": "beta-21",
+      "versionCode": "21",
+      "publishedAt": "2026-12-10T12:00:49Z",
+      "shortDescription": "Los gestos de Ber",
+      "embeddedIcon": "data:image/webp;base64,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",
+      "apk": {
+        "name": "GestuBernS-beta-21.apk",
+        "size": 43967032,
+        "download": "https://github.com/bersoage/GestuBernS/releases/download/beta-21/GestuBernS-beta-21.apk",
+        "signatureStatus": "verified",
+        "signerSha256Set": [
+          "142126bef2b6d33d9fe248b49594c0f0977f08ac311410432b8c06f1a1962765"
+        ],
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.PACKAGE_USAGE_STATS"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.VIBRATE"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "app.gestuberns.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          },
+          {
+            "name": "net.dinglisch.android.tasker.PERMISSION_RUN_TASKS"
+          }
+        ],
+        "minSdkVersion": 29,
+        "targetSdkVersion": 35,
+        "downloadCount": 2
+      },
+      "githubStars": 0,
+      "publisherMetadataMatched": false,
+      "awaitingStable": true
+    },
+    {
+      "name": "QarentenApp",
+      "package": "app.qarentenapp",
+      "repository": "bersoage/QarentenApp",
+      "sourceType": "source_unverified",
+      "betaRelease": true,
+      "shizukuRole": "unclassified",
+      "releaseTag": "beta-29",
+      "releaseUrl": "https://github.com/bersoage/QarentenApp/releases/tag/beta-29",
+      "versionName": "beta-29",
+      "versionCode": "29",
+      "publishedAt": "2026-12-10T11:36:27Z",
+      "shortDescription": "Freeze apps",
+      "embeddedIcon": "data:image/webp;base64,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",
+      "apk": {
+        "name": "QarentenApp-beta-29.apk",
+        "size": 15167222,
+        "download": "https://github.com/bersoage/QarentenApp/releases/download/beta-29/QarentenApp-beta-29.apk",
+        "signatureStatus": "verified",
+        "signerSha256Set": [
+          "a60367f71e06a30309b8e8a35dd8d384e1bea836d50799554a6e8092738cc5a1"
+        ],
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.QUERY_ALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.USE_BIOMETRIC"
+          },
+          {
+            "name": "android.permission.USE_FINGERPRINT"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "app.qarentenapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 26,
+        "targetSdkVersion": 35,
+        "downloadCount": 2
+      },
+      "githubStars": 0,
+      "publisherMetadataMatched": false,
+      "awaitingStable": true
     },
     {
       "name": "Moji",
@@ -31451,7 +31627,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 2
+        "downloadCount": 3
       },
       "githubStars": 6,
       "publisherMetadataMatched": false,
@@ -33164,142 +33340,6 @@
       "githubStars": 0,
       "publisherMetadataMatched": false,
       "awaitingStable": true
-    },
-    {
-      "name": "ta-duwa",
-      "package": "ph.taduwa.app",
-      "repository": "samananias/ta-duwa",
-      "sourceType": "source_unverified",
-      "betaRelease": true,
-      "shizukuRole": "unclassified",
-      "releaseTag": "v0.6.1",
-      "releaseUrl": "https://github.com/samananias/ta-duwa/releases/tag/v0.6.1",
-      "versionName": "0.6.1",
-      "versionCode": "7",
-      "publishedAt": "2026-11-29T07:11:36Z",
-      "shortDescription": "Android game launcher, smart screen & internal-audio recorder, Pop Icon overlay, and optional Shizuku Game Boost & network stability suite.",
-      "embeddedIcon": "data:image/webp;base64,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",
-      "apk": {
-        "name": "TaDuwa-v0.6.1-preview.apk",
-        "size": 239223,
-        "download": "https://github.com/samananias/ta-duwa/releases/download/v0.6.1/TaDuwa-v0.6.1-preview.apk",
-        "signatureStatus": "verified",
-        "signerSha256Set": [
-          "1d043592ff3cd58890adb3cc2f087e54098b30cc0f809decc59fdc4f690330b0"
-        ],
-        "manifestPermissions": [
-          {
-            "name": "android.permission.ACCESS_NETWORK_STATE"
-          },
-          {
-            "name": "android.permission.ACCESS_WIFI_STATE"
-          },
-          {
-            "name": "android.permission.FOREGROUND_SERVICE"
-          },
-          {
-            "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
-          },
-          {
-            "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
-          },
-          {
-            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
-          },
-          {
-            "name": "android.permission.INTERNET"
-          },
-          {
-            "name": "android.permission.PACKAGE_USAGE_STATS"
-          },
-          {
-            "name": "android.permission.POST_NOTIFICATIONS"
-          },
-          {
-            "name": "android.permission.RECORD_AUDIO"
-          },
-          {
-            "name": "android.permission.SYSTEM_ALERT_WINDOW"
-          },
-          {
-            "name": "android.permission.WAKE_LOCK"
-          },
-          {
-            "name": "moe.shizuku.manager.permission.API_V23"
-          }
-        ],
-        "minSdkVersion": 29,
-        "targetSdkVersion": 36,
-        "downloadCount": 6
-      },
-      "githubStars": 0,
-      "publisherMetadataMatched": false,
-      "awaitingStable": false
-    },
-    {
-      "name": "shangyin-auto",
-      "package": "com.shangyin.auto",
-      "repository": "niezhenhao/shangyin-auto",
-      "sourceType": "source_unverified",
-      "betaRelease": true,
-      "shizukuRole": "unclassified",
-      "releaseTag": "v4.1.2",
-      "releaseUrl": "https://github.com/niezhenhao/shangyin-auto/releases/tag/v4.1.2",
-      "versionName": "4.1.2",
-      "versionCode": "46",
-      "publishedAt": "2026-11-30T09:45:59Z",
-      "shortDescription": "上音 v2.0.0 - Android 端屏幕 OCR 自动点击（由 qishui-auto PC 脚本改造，离线 ML Kit 中文识别 + Shizuku/无障碍双通道点击）",
-      "embeddedIcon": "data:image/webp;base64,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",
-      "apk": {
-        "name": "ShangYin-v4.1.2-release.apk",
-        "size": 47413185,
-        "download": "https://github.com/niezhenhao/shangyin-auto/releases/download/v4.1.2/ShangYin-v4.1.2-release.apk",
-        "signatureStatus": "verified",
-        "signerSha256Set": [
-          "217c51d9867cf761f05a1486be42a38387e889712aa0ffcaa566275f7a51180e"
-        ],
-        "manifestPermissions": [
-          {
-            "name": "android.permission.ACCESS_NETWORK_STATE"
-          },
-          {
-            "name": "android.permission.ACCESS_WIFI_STATE"
-          },
-          {
-            "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
-          },
-          {
-            "name": "android.permission.FOREGROUND_SERVICE"
-          },
-          {
-            "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
-          },
-          {
-            "name": "android.permission.INTERNET"
-          },
-          {
-            "name": "android.permission.POST_NOTIFICATIONS"
-          },
-          {
-            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
-          },
-          {
-            "name": "android.permission.SYSTEM_ALERT_WINDOW"
-          },
-          {
-            "name": "com.shangyin.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-          },
-          {
-            "name": "moe.shizuku.manager.permission.API_V23"
-          }
-        ],
-        "minSdkVersion": 26,
-        "targetSdkVersion": 34,
-        "downloadCount": 4
-      },
-      "githubStars": 2,
-      "publisherMetadataMatched": false,
-      "awaitingStable": false
     }
   ]
 }

@@ -228,7 +228,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 3249
+      "downloadCount": 3250
     },
     "variants": [
       {
@@ -1389,7 +1389,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 37,
-      "downloadCount": 28301
+      "downloadCount": 28849
     },
     "variants": [],
     "publisherMetadataMatched": false,

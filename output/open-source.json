@@ -137,7 +137,7 @@
       "download": "https://github.com/imoonkey/closepaw/releases/download/v0.1.0/app-release.apk",
       "size": 147038316,
       "sha256": "ccf3769cdd3002c3adc08e9a9c1135557851bb75ec9a2637a6d5b779b809e1b5",
-      "downloadCount": 2242
+      "downloadCount": 2244
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -239,7 +239,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 28,
-      "downloadCount": 71
+      "downloadCount": 72
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -647,11 +647,11 @@
   },
   {
     "name": "Aura Island",
-    "shortDescription": "Material 3 Expressive Dynamic Island with live cards & pixel pet companions",
-    "longDescription": "Aura Island brings a Material 3 Expressive Dynamic Island to Android 12+ with zero-flicker dual-window physics, dynamic album-art colors, status-bar-safe clearance, and optional pixel-art pet companions.\n\nCore Features:\n- Material 3 Expressive Dual-Window Overlay: Zero-flicker dual-window architecture with spring-physics pill morphing, dynamic Palette accent extraction from album art, status-bar-safe 4-icon clearance, and 5 tactile haptic patterns.\n- 11 Live Card Integrations:\n  * Media Player with squiggly seekbar, spinning vinyl art, multi-app swipe carousel, and audio output switcher\n  * Notifications with minimized/expanded modes, inline RemoteInput quick-reply, per-app allowlist with search, silent filtering, custom auto-collapse timer, and swipe-to-dismiss\n  * Clock timers and live stopwatch\n  * Turn-by-turn navigation (Google Maps & Waze)\n  * AMOLED-safe pulsing and shimmering charging ring around the pill (automatically dims to an overnight breath when full or at an 80% charge limit) plus a liquid-wave charging card\n  * Flashlight status and API 33+ brightness slider\n  * Download, app install, upload, and file copy progress bars\n  * Voice recorder elapsed timer and waveform\n  * Bluetooth earbuds battery popup and quick audio route switching\n  * Pinned persistent quick notes\n  * Extensible Custom Card API for Tasker, MacroDroid, Termux, and ADB\n- Multi-Activity Split Pill: Displays two live activities side-by-side; swipe horizontally across the pill to cycle through stacked cards.\n- Smart Context Rules & Cutout Tuner: Auto-hides in fullscreen video, landscape orientation, games, or Do Not Disturb. Tune X/Y offset, width, height, and corner radius with 1dp precision or one-tap Auto-Detect Display Cutout.\n- Shizuku & Shevery Integration: Optional non-root elevated support for one-tap permission setup and suppressing duplicate stock heads-up banners.\n\nOptional Island Pet Companion Add-On:\n- Two placement modes: Perched on Pill (sits, naps, snacks, juggles, strolls, bikes, or unicycles along the top edge) or Inside Pill (roams both wings and ducks behind the camera lens).\n- Strictly one pet on screen at a time, leaping smoothly into the topmost expanded card (DJ headphones on Media, golden surfboard on the Charging wave) and returning cleanly on collapse.\n- 14 unlockable 12x10 pixel species: Mochi Cat, Yuzu Shiba, Pip Axolotl, Kitsune Fox, Boba Panda, Mallow Bunny, Pingu Penguin, Matcha Frog, Maple Red Panda, Biscuit Corgi, Nori Otter, Ignis Dragon, Hoot Owl, and Nova Star Slime, plus hats and accessories.\n- Step tracking via hardware sensor and Android Health Connect (READ_STEPS), 7-day streaks, Care playpen, Step Shop, and Island Jump mini-game.\n\n100% Offline & Private:\n- Requests zero INTERNET permission, contains zero trackers or analytics, and keeps all preferences and pet progress locally on your device.\n- Open source under the MIT License.\n\nDisclaimer:\n- Shamelessly built completely with AI — created from an idea with zero prior coding experience. Code reviews, bug reports, and contributions are very welcome!",
-    "changelog": "- 4 unlockable Pet Room habitats: Cozy Bedroom, Sunlit Desk, Starlight Rooftop & Moonlit Pond\n- Redesigned 3-shelf Pet Shop (Pets, Hats, Rooms) with live Try-On preview & Buy confirmation\n- Plush Chibi polish for all 14 Real pets, flush hat placement, petting hand & 3-bite cookie treats\n- Rebalanced coin economy across pets, hats, rooms, steps & mini-games\n- Material You monochrome icon & 3 launcher shortcuts (Pet Room, Look, Cards)",
-    "icon": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/icon.png",
-    "banner": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/featureGraphic.png",
+    "shortDescription": "Material 3 Dynamic Island with live cards, cozy pet rooms & pixel/real pets",
+    "longDescription": "Aura Island brings a Material 3 Expressive Dynamic Island to Android 12+ with zero-flicker dual-window physics, dynamic album-art colors, status-bar-safe clearance, Material You monochrome theming, and optional Pixel & Plush Chibi pet companions.\n\nCore Features:\n- Material 3 Expressive Dual-Window Overlay: Zero-flicker dual-window architecture with spring-physics pill morphing, dynamic Palette accent extraction from album art, status-bar-safe 4-icon clearance, and 5 tactile haptic patterns.\n- 11 Live Card Integrations:\n  * Media Player with squiggly seekbar, spinning vinyl art, multi-app swipe carousel, and audio output switcher\n  * Notifications with minimized/expanded modes, inline RemoteInput quick-reply, per-app allowlist with search, silent filtering, custom auto-collapse timer, and swipe-to-dismiss\n  * Clock timers and live stopwatch with synced paused state\n  * Turn-by-turn navigation (Google Maps, Waze, OsmAnd, and HERE WeGo)\n  * AMOLED-safe pulsing and shimmering charging ring around the pill (auto-dims when full or held at an 80% limit) plus a liquid-wave charging card and dismissible Done Charging state\n  * Flashlight status and API 33+ brightness slider\n  * Download, app install, upload, and file copy progress bars\n  * Voice recorder elapsed timer and waveform\n  * Bluetooth earbuds battery popup and quick audio route switching\n  * Pinned persistent quick notes\n  * Extensible Custom Card API for Tasker, MacroDroid, Termux, and ADB\n- Multi-Activity Split Pill, Smart Rules & Gestures: Displays two live activities side-by-side with horizontal swipe cycling, auto-hides in fullscreen video, landscape orientation, games, or Do Not Disturb, and includes auto-hide timers for paused media plus configurable tap and long-press shortcuts.\n- Look & Cutout Tuner: Customize Pill Outline Color (Charging Only, Dynamic Accent, or Off with swatches & thickness), pure-black OLED mode, Light Top Bar cutout calibration guide, 1dp X/Y/size precision controls, Auto-Detect Display Cutout, portrait/landscape/foldable profiles, adaptive foldable/tablet layout, Material You monochrome icon, and 3 launcher shortcuts.\n- Shizuku & Shevery Integration: Optional non-root elevated support for one-tap permission setup and suppressing duplicate stock heads-up banners.\n\nOptional Island Pet Companion Add-On:\n- Perched or Inside Pill placement with a Pixel / Plush Chibi Real visual toggle across every companion, leaping smoothly into active Media and Charging cards.\n- 14 unlockable public companions (Mochi Cat, Yuzu Shiba, Pip Axolotl, Kitsune Fox, Boba Panda, Mallow Bunny, Pingu Penguin, Matcha Frog, Maple Red Panda, Biscuit Corgi, Nori Otter, Ignis Dragon, Hoot Owl, and Nova Star Slime), 12 hats & accessories, and 4 Cozy Room habitats (Cozy Bedroom, Sunlit Desk, Starlight Rooftop, and Moonlit Pond).\n- 3-Shelf Visual Pet Shop with live Try-On Preview & Buy confirmation in both Pet Studio and the Pop-Out Pet Hub, gentle never-dies Cozy Room care (Feed 3-bite frosted cookies, Pet hand & hearts, Sleep, Clean), and 3 built-in mini-games (Island Jump, Treat Catch, Star Tap).\n- Step tracking via hardware sensor and Android Health Connect (READ_STEPS) with 7-day streaks and milestone Island popups.\n\n100% Offline & Private:\n- Requests zero INTERNET permission, contains zero trackers or analytics, and keeps all preferences and pet progress locally on your device.\n- Open source under the MIT License.\n\nDisclaimer:\n- Shamelessly built completely with AI — created from an idea with zero prior coding experience. Code reviews, bug reports, and contributions are very welcome!",
+    "changelog": "- Fix OLED burn-in protection pulsing during active media/progress ticks\n- Add Dimmed Opacity slider (10%-90%) & \"Keep dimmed until tapped\" toggle in Look -> OLED Burn-In Protection\n- Fix YouTube & lazy-start media apps not appearing until another music player opens\n- Auto-collapse expanded cards when opening the notification shade + swipe gestures on expanded pill\n- Show up to 2 music app custom action buttons (e.g. Like/Heart, Shuffle, Repeat) on expanded media cards",
+    "icon": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/icon.png",
+    "banner": "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/featureGraphic.png",
     "declaredRequiresShizuku": null,
     "sources": {
       "name": "Fastlane",
@@ -664,16 +664,16 @@
     },
     "fastlaneDescriptions": {
       "en-us": {
-        "shortDescription": "Material 3 Expressive Dynamic Island with live cards & pixel pet companions",
-        "longDescription": "Aura Island brings a Material 3 Expressive Dynamic Island to Android 12+ with zero-flicker dual-window physics, dynamic album-art colors, status-bar-safe clearance, and optional pixel-art pet companions.\n\nCore Features:\n- Material 3 Expressive Dual-Window Overlay: Zero-flicker dual-window architecture with spring-physics pill morphing, dynamic Palette accent extraction from album art, status-bar-safe 4-icon clearance, and 5 tactile haptic patterns.\n- 11 Live Card Integrations:\n  * Media Player with squiggly seekbar, spinning vinyl art, multi-app swipe carousel, and audio output switcher\n  * Notifications with minimized/expanded modes, inline RemoteInput quick-reply, per-app allowlist with search, silent filtering, custom auto-collapse timer, and swipe-to-dismiss\n  * Clock timers and live stopwatch\n  * Turn-by-turn navigation (Google Maps & Waze)\n  * AMOLED-safe pulsing and shimmering charging ring around the pill (automatically dims to an overnight breath when full or at an 80% charge limit) plus a liquid-wave charging card\n  * Flashlight status and API 33+ brightness slider\n  * Download, app install, upload, and file copy progress bars\n  * Voice recorder elapsed timer and waveform\n  * Bluetooth earbuds battery popup and quick audio route switching\n  * Pinned persistent quick notes\n  * Extensible Custom Card API for Tasker, MacroDroid, Termux, and ADB\n- Multi-Activity Split Pill: Displays two live activities side-by-side; swipe horizontally across the pill to cycle through stacked cards.\n- Smart Context Rules & Cutout Tuner: Auto-hides in fullscreen video, landscape orientation, games, or Do Not Disturb. Tune X/Y offset, width, height, and corner radius with 1dp precision or one-tap Auto-Detect Display Cutout.\n- Shizuku & Shevery Integration: Optional non-root elevated support for one-tap permission setup and suppressing duplicate stock heads-up banners.\n\nOptional Island Pet Companion Add-On:\n- Two placement modes: Perched on Pill (sits, naps, snacks, juggles, strolls, bikes, or unicycles along the top edge) or Inside Pill (roams both wings and ducks behind the camera lens).\n- Strictly one pet on screen at a time, leaping smoothly into the topmost expanded card (DJ headphones on Media, golden surfboard on the Charging wave) and returning cleanly on collapse.\n- 14 unlockable 12x10 pixel species: Mochi Cat, Yuzu Shiba, Pip Axolotl, Kitsune Fox, Boba Panda, Mallow Bunny, Pingu Penguin, Matcha Frog, Maple Red Panda, Biscuit Corgi, Nori Otter, Ignis Dragon, Hoot Owl, and Nova Star Slime, plus hats and accessories.\n- Step tracking via hardware sensor and Android Health Connect (READ_STEPS), 7-day streaks, Care playpen, Step Shop, and Island Jump mini-game.\n\n100% Offline & Private:\n- Requests zero INTERNET permission, contains zero trackers or analytics, and keeps all preferences and pet progress locally on your device.\n- Open source under the MIT License.\n\nDisclaimer:\n- Shamelessly built completely with AI — created from an idea with zero prior coding experience. Code reviews, bug reports, and contributions are very welcome!"
+        "shortDescription": "Material 3 Dynamic Island with live cards, cozy pet rooms & pixel/real pets",
+        "longDescription": "Aura Island brings a Material 3 Expressive Dynamic Island to Android 12+ with zero-flicker dual-window physics, dynamic album-art colors, status-bar-safe clearance, Material You monochrome theming, and optional Pixel & Plush Chibi pet companions.\n\nCore Features:\n- Material 3 Expressive Dual-Window Overlay: Zero-flicker dual-window architecture with spring-physics pill morphing, dynamic Palette accent extraction from album art, status-bar-safe 4-icon clearance, and 5 tactile haptic patterns.\n- 11 Live Card Integrations:\n  * Media Player with squiggly seekbar, spinning vinyl art, multi-app swipe carousel, and audio output switcher\n  * Notifications with minimized/expanded modes, inline RemoteInput quick-reply, per-app allowlist with search, silent filtering, custom auto-collapse timer, and swipe-to-dismiss\n  * Clock timers and live stopwatch with synced paused state\n  * Turn-by-turn navigation (Google Maps, Waze, OsmAnd, and HERE WeGo)\n  * AMOLED-safe pulsing and shimmering charging ring around the pill (auto-dims when full or held at an 80% limit) plus a liquid-wave charging card and dismissible Done Charging state\n  * Flashlight status and API 33+ brightness slider\n  * Download, app install, upload, and file copy progress bars\n  * Voice recorder elapsed timer and waveform\n  * Bluetooth earbuds battery popup and quick audio route switching\n  * Pinned persistent quick notes\n  * Extensible Custom Card API for Tasker, MacroDroid, Termux, and ADB\n- Multi-Activity Split Pill, Smart Rules & Gestures: Displays two live activities side-by-side with horizontal swipe cycling, auto-hides in fullscreen video, landscape orientation, games, or Do Not Disturb, and includes auto-hide timers for paused media plus configurable tap and long-press shortcuts.\n- Look & Cutout Tuner: Customize Pill Outline Color (Charging Only, Dynamic Accent, or Off with swatches & thickness), pure-black OLED mode, Light Top Bar cutout calibration guide, 1dp X/Y/size precision controls, Auto-Detect Display Cutout, portrait/landscape/foldable profiles, adaptive foldable/tablet layout, Material You monochrome icon, and 3 launcher shortcuts.\n- Shizuku & Shevery Integration: Optional non-root elevated support for one-tap permission setup and suppressing duplicate stock heads-up banners.\n\nOptional Island Pet Companion Add-On:\n- Perched or Inside Pill placement with a Pixel / Plush Chibi Real visual toggle across every companion, leaping smoothly into active Media and Charging cards.\n- 14 unlockable public companions (Mochi Cat, Yuzu Shiba, Pip Axolotl, Kitsune Fox, Boba Panda, Mallow Bunny, Pingu Penguin, Matcha Frog, Maple Red Panda, Biscuit Corgi, Nori Otter, Ignis Dragon, Hoot Owl, and Nova Star Slime), 12 hats & accessories, and 4 Cozy Room habitats (Cozy Bedroom, Sunlit Desk, Starlight Rooftop, and Moonlit Pond).\n- 3-Shelf Visual Pet Shop with live Try-On Preview & Buy confirmation in both Pet Studio and the Pop-Out Pet Hub, gentle never-dies Cozy Room care (Feed 3-bite frosted cookies, Pet hand & hearts, Sleep, Clean), and 3 built-in mini-games (Island Jump, Treat Catch, Star Tap).\n- Step tracking via hardware sensor and Android Health Connect (READ_STEPS) with 7-day streaks and milestone Island popups.\n\n100% Offline & Private:\n- Requests zero INTERNET permission, contains zero trackers or analytics, and keeps all preferences and pet progress locally on your device.\n- Open source under the MIT License.\n\nDisclaimer:\n- Shamelessly built completely with AI — created from an idea with zero prior coding experience. Code reviews, bug reports, and contributions are very welcome!"
       }
     },
     "screenshots": [
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
-      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/4a41b7d2bd0223127d154d2a71b29b39b6f856b7/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/pixelpulsegb/aura-island/8b8206939ad010ff5846fec730621910bd33a7fc/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
     ],
     "package": "app.auraisland",
     "repository": "pixelpulsegb/aura-island",
@@ -700,18 +700,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRsYDAABXRUJQVlA4ILoDAACQGACdASqAAIAAPj0ai0OiIaEXivRcIAPEsoBo2Dy+U3wzdSzgHndZAB0sOAwf2btf/r/IBHsSIj+8ZKt9J/0X2NfSVKDGSNCbz37A36t/6zgXQorI5Pj2GcKNeh66FziwowQEvWz6pgB9qpqDWy8U8nG2nncKoqUIfIvVBI68QKmX9WghIrsjWQjtWbnM4fizJfSMGdA7aIX6k857kjaGOfCicfQrD4JaL5XFjBN5J6Vj+gm4IYjaer3XkW18QJS/A2WCM1KnGg/cjsr4AP7pgk4ZUdEwqbm0WS8oNwVxg9cVSi4sPBQ+vAQE/Vtt3LRA+sjiLJ2+A9lSJc/VEP5/FbtcT1MniaWfpdRpyMuc8X2QAAw6iBrwQi0qT9Kf8L6TDxBssEmj3UZF9fqzQtzjHUvDqzAhfVFF8Mvd1c8wweo7U0lDWrk9YwC2hp87uBhdwR7jpWz5ntTxdYDVDmtcS0n3KuWXleTeZyvyc5DLxO3KreFpanPKkqYSXgLW+/z34N7OhGxBTN1OKJ6FYGR9AmN7DQy44yeWCJTFxZv8kl34Ab+cfDt/4olvJPzvYTbuHP/+3y2AHzOxz0xvoT/HomvqwqgLmLPaeCN7yb0h23+0zwZS4ObPT8xv1v3J/qlP9iVh9qaiRsFnUrMvKXVQDPajIz1Hlbh2c2ZSt4G/CXoAroJtAMcxReR9IleEfnrLIk6bL3h3QzIU1Jnv2HYOa4D+C1ZHSJgqmO4GXUtHTlk3mRI03ttText0QFCQd9D2cQh8Tk2xGOMmebywafX+WRNoKBkA5yVQkENeq9gZY1vruO2+uh6dkCik9KWxMZ4MunN8nSzg/UEVCtfuyAn/Dz3/WDeec45JxayhMEhW/tQFY0tUbyWnTTk6mr6/XnHYCma466oiOBuaDbFHKR7dxGPF7cmj88genf5X/FxXNI1hPH3Fg42QxTldu/dNU9llq8aXhjh9LLu0O4kP9f/ZF0QX3Dk6Lu2dMSFhlvFFmdUGeZFu75kgGzfyN941nv+Fek0n5iZvyBIT4VR54ekzI1bjJsflLFyERigofjAFrPj3cmPpLn1s1Mb8NCBW2y6EqUAMbtFQyEVK+NbSG+8+XqFp6j28/o0Bnd1b08tccOiv09WzzR2LM0eliJUegWabvTvFOqsKxPkuv6U0RKYOeaWyJagEoR/1OV1LO/Sw9LJBBgAAKSAB8znFnKUiJ5Wfv7gAvOxlzdIc6AJcy3CVCi8AD1dEr0NtG7lgRtU80/58rW81Em7IAAA=",
-    "releaseTag": "v1.2.0",
-    "version": "1.2.0",
-    "versionName": "1.2.0",
-    "versionCode": "7",
-    "releaseUrl": "https://github.com/pixelpulsegb/aura-island/releases/tag/v1.2.0",
-    "publishedAt": "2026-12-14T19:43:03Z",
+    "releaseTag": "v1.2.1",
+    "version": "1.2.1",
+    "versionName": "1.2.1",
+    "versionCode": "8",
+    "releaseUrl": "https://github.com/pixelpulsegb/aura-island/releases/tag/v1.2.1",
+    "publishedAt": "2026-12-16T12:48:14Z",
     "apk": {
-      "name": "AuraIsland-v1.2.0.apk",
-      "id": 881416048,
-      "download": "https://github.com/pixelpulsegb/aura-island/releases/download/v1.2.0/AuraIsland-v1.2.0.apk",
-      "size": 3146984,
-      "sha256": "5f76cb32cb159ec2ae3209102256566437e2095cf1bd2925edba0971a17796b5",
+      "name": "aura-island-v1.2.1.apk",
+      "id": 890448135,
+      "download": "https://github.com/pixelpulsegb/aura-island/releases/download/v1.2.1/aura-island-v1.2.1.apk",
+      "size": 3163368,
+      "sha256": "99d2da1dfb6fc4517c44b70a7a616e9e7d0a6530d5b7b1515d0cf68ffcae0b52",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "0c1c1f1595d72d95b0ada57d31d7b7131ad6b7d27f96cedbf179436be54b3dc2"
@@ -756,7 +756,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 35,
-      "downloadCount": 42
+      "downloadCount": 12
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -851,7 +851,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 37,
-      "downloadCount": 109
+      "downloadCount": 110
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -1109,7 +1109,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 28,
-      "downloadCount": 711
+      "downloadCount": 713
     },
     "variants": [
       {
@@ -1126,7 +1126,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 28,
-        "downloadCount": 3229
+        "downloadCount": 3254
       },
       {
         "name": "dsh-android-v1.5.0-x86_64-release-noruntime.apk",
@@ -1457,7 +1457,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 19
+      "downloadCount": 21
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -2295,7 +2295,7 @@
       "download": "https://github.com/Mygod/DataSimTile/releases/download/v1.2.1/DataSimTile-v1.2.1.apk",
       "size": 66040,
       "sha256": "3c1a15d78cfc308f9c74a9ef41c8195155af7f029cd1e6766b7de0bc4d972186",
-      "downloadCount": 2917,
+      "downloadCount": 2920,
       "manifestPermissions": [
         {
           "name": "moe.shizuku.manager.permission.API_V23"
@@ -2582,7 +2582,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 20
+      "downloadCount": 21
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -3336,7 +3336,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 36,
-      "downloadCount": 121
+      "downloadCount": 123
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -4114,7 +4114,7 @@
       "download": "https://github.com/A-124/hyperboost-engine-pro/releases/download/v1.8.2/HyperBoost-Engine-Pro-1.8.2.apk",
       "size": 7087805,
       "sha256": "88961748333359bec8bd29dd69c1143ffd65672ff56c3b11dfab15f7473b9011",
-      "downloadCount": 7602,
+      "downloadCount": 7616,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION"
@@ -4513,7 +4513,7 @@
       "download": "https://github.com/Sanuu7/AndroidHarness/releases/download/v4.1-release/app-release.apk",
       "size": 113042486,
       "sha256": "425078c8011958ba82e7cb850e5d716a4ee7eb38f3ceda0cde91d9bbd79629dc",
-      "downloadCount": 4116
+      "downloadCount": 4131
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -4704,7 +4704,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 7
+      "downloadCount": 8
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -5501,7 +5501,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 36,
-      "downloadCount": 2
+      "downloadCount": 30
     },
     "variants": [
       {
@@ -5556,7 +5556,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 2
+        "downloadCount": 5
       },
       {
         "name": "Battery-v1.14.0-universal-release.apk",
@@ -5610,7 +5610,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 2
+        "downloadCount": 11
       }
     ],
     "publisherMetadataMatched": false,
@@ -5743,7 +5743,75 @@
       "download": "https://github.com/Verlintas/BetterAIChat/releases/download/v0.27.9/BetterAIChat-0.27.9-full.apk",
       "size": 55486972,
       "sha256": "34e37d93617259542e2cb77650ffda91848d7def3bd2bf1cb8f9423b706be305",
-      "downloadCount": 391
+      "downloadCount": 391,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_FINE_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+        },
+        {
+          "name": "android.permission.CAMERA"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.PACKAGE_USAGE_STATS"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.READ_CONTACTS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.RECORD_AUDIO"
+        },
+        {
+          "name": "android.permission.SCHEDULE_EXACT_ALARM"
+        },
+        {
+          "name": "android.permission.USE_EXACT_ALARM"
+        },
+        {
+          "name": "android.permission.VIBRATE"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+          "maxSdk": 28
+        },
+        {
+          "name": "android.permission.WRITE_SETTINGS"
+        },
+        {
+          "name": "com.betteraichat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 26,
+      "targetSdkVersion": 36
     },
     "variants": [
       {
@@ -6529,7 +6597,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 127
+      "downloadCount": 128
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -7110,7 +7178,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 33,
-      "downloadCount": 12
+      "downloadCount": 14
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -7900,7 +7968,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 35,
-      "downloadCount": 618
+      "downloadCount": 646
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -8004,7 +8072,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 37,
-      "downloadCount": 8
+      "downloadCount": 18
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -8236,7 +8304,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 36,
-      "downloadCount": 60
+      "downloadCount": 64
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -9234,7 +9302,7 @@
       "download": "https://github.com/SysAdminDoc/FileExplorer/releases/download/v1.6.2/FileExplorer-v1.6.2.apk",
       "size": 8602164,
       "sha256": "ec8f12c153a5f7636749797a2e03ebfe034b5ada06b46fa247555c337af943c7",
-      "downloadCount": 4462,
+      "downloadCount": 4472,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -9373,7 +9441,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 35,
-      "downloadCount": 270
+      "downloadCount": 279
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -9722,7 +9790,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 553
+      "downloadCount": 585
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -9823,7 +9891,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 7
+      "downloadCount": 8
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -11230,7 +11298,47 @@
       "download": "https://github.com/goodeesh/monitune/releases/download/v1.3.2/app-release.apk",
       "size": 55900313,
       "sha256": "4f0aaaee6b7edf7d52b4fa21e91d61bccae9bf29a59f2a2ab33d265f8ff999d9",
-      "downloadCount": 280
+      "downloadCount": 280,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "android.permission.WRITE_SECURE_SETTINGS"
+        },
+        {
+          "name": "android.permission.WRITE_SETTINGS"
+        },
+        {
+          "name": "com.goodeesh.monitune.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        },
+        {
+          "name": "moe.shizuku.privileged.api.permission.API"
+        }
+      ],
+      "minSdkVersion": 29,
+      "targetSdkVersion": 35
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -11930,7 +12038,7 @@
       "download": "https://github.com/VaibhLabs/HyperCapsule/releases/download/v1.0.0-hotfix.1/HyperCapsule-v1.00-Production.apk",
       "size": 7145609,
       "sha256": "c52fc2b7480e02dd768903b0c86d3d2d086fb1de7c372cfa431f782421e63fb4",
-      "downloadCount": 289,
+      "downloadCount": 290,
       "manifestPermissions": [
         {
           "name": "android.permission.POST_NOTIFICATIONS"
@@ -12743,7 +12851,7 @@
       "download": "https://github.com/Samantha-fd/Freezer/releases/download/v2.0.0/freezer-v2.0.0-release.apk",
       "size": 7213962,
       "sha256": "bd64aa9f722fff2a5adf3eac872fc94fe7bbc1ebff06b8c14789b321049ba2af",
-      "downloadCount": 579,
+      "downloadCount": 580,
       "manifestPermissions": [
         {
           "name": "android.permission.QUERY_ALL_PACKAGES"
@@ -13512,7 +13620,7 @@
       "download": "https://github.com/MohamedBechirMejri/kishi-controller-bridge/releases/download/v0.1.0/kishi-controller-bridge.apk",
       "size": 107479,
       "sha256": "ec7f96e058ef85de8ffa6065faed3ff34dc09a6b2b20de5c0444007f457bee9c",
-      "downloadCount": 288,
+      "downloadCount": 289,
       "manifestPermissions": [
         {
           "name": "moe.shizuku.manager.permission.API_V23"
@@ -13657,7 +13765,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 36,
-      "downloadCount": 97
+      "downloadCount": 98
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -15786,7 +15894,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 222
+      "downloadCount": 230
     },
     "variants": [
       {
@@ -15844,7 +15952,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 524
+        "downloadCount": 526
       }
     ],
     "publisherMetadataMatched": false,
@@ -16273,11 +16381,11 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 37,
-      "downloadCount": 391
+      "downloadCount": 407
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 13
+    "githubStars": 14
   },
   {
     "name": "NcmDump for Android",
@@ -16929,7 +17037,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 5
+      "downloadCount": 9
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -17425,7 +17533,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 8
+      "downloadCount": 9
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -18140,7 +18248,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 176
+      "downloadCount": 179
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -18728,7 +18836,7 @@
       "download": "https://github.com/RitelDevs/SamsungRegionOverride/releases/download/v4.0.1/SamsungRegionOverride-v4.0.1.apk",
       "size": 25647782,
       "sha256": "f5f070bb9abf28f4c91b936535838edf83757fe3ed9766a46bdac81f32d2120d",
-      "downloadCount": 10700,
+      "downloadCount": 10705,
       "manifestPermissions": [
         {
           "name": "android.permission.POST_NOTIFICATIONS"
@@ -19563,7 +19671,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 34,
-      "downloadCount": 1
+      "downloadCount": 2
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -20281,7 +20389,7 @@
       "download": "https://github.com/Tsifrokayf/feral-launcher/releases/download/v2.1.4/Feral_Launcher_v2.1.4.apk",
       "size": 1072136,
       "sha256": "3a6a67ca0d8fef8029e45a8cb93c410b372db2996e78176a8519838f899b7908",
-      "downloadCount": 792,
+      "downloadCount": 794,
       "manifestPermissions": [
         {
           "name": "android.permission.INTERNET"
@@ -20439,7 +20547,7 @@
       "download": "https://github.com/SysAdminDoc/LocalAndroidStore/releases/download/v0.2.8/LocalAndroidStore-v0.2.8-release.apk",
       "size": 3936783,
       "sha256": "372556e4089a0164613bafbd10736233c76f5cf4369f5bd0a35144657291a18b",
-      "downloadCount": 1798,
+      "downloadCount": 1799,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -20639,7 +20747,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 36,
-      "downloadCount": 179
+      "downloadCount": 184
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -21082,7 +21190,7 @@
       "download": "https://github.com/jehan593/tooler/releases/download/v1.0.9/app-release.apk",
       "size": 2439155,
       "sha256": "0ac5944b0b6e1f472bd4abd43e6f72a28dc00da2556661565d683a235e2b4dd9",
-      "downloadCount": 204,
+      "downloadCount": 207,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NOTIFICATION_POLICY"
@@ -22191,7 +22299,7 @@
       "download": "https://github.com/DeveshTone/Dexor/releases/download/v1.0.0/Dexor-v1.0.apk",
       "size": 3314501,
       "sha256": "d36bf38de6bfefa50eec8e2a7bc4b90c653b2739117d06ab80ff426166a12aec",
-      "downloadCount": 5070,
+      "downloadCount": 5076,
       "manifestPermissions": [
         {
           "name": "android.permission.QUERY_ALL_PACKAGES"
@@ -22986,7 +23094,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 3086
+    "githubStars": 3090
   },
   {
     "name": "Quick Settings Actions",
@@ -23243,7 +23351,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 772
+      "downloadCount": 773
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -23754,7 +23862,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 37,
-      "downloadCount": 34
+      "downloadCount": 35
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -23957,7 +24065,7 @@
       ],
       "minSdkVersion": 34,
       "targetSdkVersion": 36,
-      "downloadCount": 8
+      "downloadCount": 9
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -24447,7 +24555,7 @@
       "download": "https://github.com/SAKTHIVEL280/wallhue/releases/download/v1.0.1/Wallhue-v1.0.1.apk",
       "size": 52700508,
       "sha256": "369f58308f078992ee3b1815149f4af681caed0fca6eb75ee171e74384831262",
-      "downloadCount": 98,
+      "downloadCount": 99,
       "manifestPermissions": [
         {
           "name": "android.permission.SET_WALLPAPER"
@@ -26372,7 +26480,7 @@
       "download": "https://github.com/Mirochill/Phone-MCP/releases/download/v0.19.0/Phone-MCP-0.19.0.apk",
       "size": 3651555,
       "sha256": "5be0cec79eab589aa1f9d2545659c860f37427505b0c57d532637c84b66cf06f",
-      "downloadCount": 266,
+      "downloadCount": 267,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -26818,7 +26926,7 @@
       "download": "https://github.com/1ndevelopment/ghostlock-s26/releases/download/v1.0/GhostLock-s26-release-v1.0.apk",
       "size": 23298193,
       "sha256": "310fa52c2cb41be06b8e1b2ce4226110c740f384cab36dac2b5aaf05ef41d485",
-      "downloadCount": 1716,
+      "downloadCount": 1724,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -28371,7 +28479,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 68
+    "githubStars": 70
   },
   {
     "name": "tempest",
@@ -28823,7 +28931,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 0
+    "githubStars": 1
   },
   {
     "name": "HyperPrivacy 隐私卫士",
@@ -29058,7 +29166,7 @@
       "download": "https://github.com/jackwener/DSH-Android/releases/download/v0.3.11/DSH-Android-v0.3.11-arm64.apk",
       "size": 101079945,
       "sha256": "3b0e0b085ecba828899734c3562da7435e4966c98603fc5cf26e633991d376e5",
-      "downloadCount": 26417
+      "downloadCount": 26471
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -29854,7 +29962,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 34,
-      "downloadCount": 1005
+      "downloadCount": 1028
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -30810,7 +30918,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 42
+      "downloadCount": 44
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -32917,7 +33025,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 37,
-      "downloadCount": 407
+      "downloadCount": 409
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -33774,6 +33882,6 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 294
+    "githubStars": 295
   }
 ]
