@@ -63,3 +63,16 @@ class UnconfirmedTests(unittest.TestCase):
         self.assertEqual(P.unconfirmed([row], {'a.b.app'}, set()), [])
         row['binaryCache']['2']['debuggable'] = True
         self.assertEqual(P.unconfirmed([row], set(), set()), [])
+
+
+class UnconfirmedDownloadTests(unittest.TestCase):
+    def test_unconfirmed_row_has_download_and_never_claims_unchecked_signature(self):
+        row = {'repo': {'name': 'a/b', 'topics': ['shizuku']},
+               'workMarker': [[1, 'v1', 2, '', '2026-01-01T00:00:00Z', 1000, 'app-v1.apk']],
+               'binaryCache': {'2': {'package': 'a.b.app', 'versionName': '1', 'versionCode': 3}}}
+        item = P.unconfirmed([row], set(), set())[0]
+        self.assertEqual(item['apk']['download'], 'https://github.com/a/b/releases/download/v1/app-v1.apk')
+        self.assertNotIn('signatureStatus', item['apk'])
+        self.assertTrue(item['unconfirmed'])
+        row['binaryCache']['2']['signatureStatus'] = 'invalid'
+        self.assertEqual(P.unconfirmed([row], set(), set()), [])

@@ -6,6 +6,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from artwork import embedded_icon
+from apk_signatures import verified_signers
+from experimental_releases import ASSET, BETA, REJECT, exact_github, safe_tag
+from manifest_permissions import copy_manifest_fields
 
 PAYLOAD = re.compile(r'(<script type="application/json" id="cfPendingData">)([^<]*(?:<(?!/script>)[^<]*)*)(</script>)')
 SLUG = re.compile(r'^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_.-]{1,100}$')
@@ -18,24 +21,55 @@ PACKAGE = re.compile(r'^[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z0-9_]+)+$')
 TAG = re.compile(r'^[A-Za-z0-9][A-Za-z0-9_.()+-]{0,95}$')
 
 
-def _candidates(row):
-    """(package, version, tag) of every analysed, non-debug APK a repository has."""
-    tag = ''
+def _assets(row):
+    """{assetId: (tag, name, size, updated)} from the release marker."""
     marker = row.get('workMarker') or row.get('marker')
-    if isinstance(marker, list) and marker and isinstance(marker[0], list) and len(marker[0]) > 1:
-        tag = str(marker[0][1])
-    for entry in row.get('reviews') or []:
-        if isinstance(entry, dict) and isinstance(entry.get('package'), str):
-            yield entry['package'], '', str(entry.get('releaseTag') or tag), ''
-    for binary in (row.get('binaryCache') or {}).values():
+    out = {}
+    for item in marker if isinstance(marker, list) else []:
+        if isinstance(item, list) and len(item) >= 7:
+            out[str(item[2])] = (str(item[1]), item[6], item[5], item[4])
+    return out
+
+
+def _candidates(row):
+    """One dict per analysed, non-debug APK of a repository."""
+    assets = _assets(row)
+    tag = next(iter(assets.values()))[0] if assets else ''
+    for key, binary in (row.get('binaryCache') or {}).items():
         if (isinstance(binary, dict) and not binary.get('error') and not binary.get('debuggable')
                 and not binary.get('split') and not binary.get('testOnly')
-                and isinstance(binary.get('package'), str)):
-            yield binary['package'], str(binary.get('versionName') or ''), tag, embedded_icon(binary.get('embeddedIcon')) or ''
+                and binary.get('signatureStatus') != 'invalid' and isinstance(binary.get('package'), str)):
+            yield {'package': binary['package'], 'tag': (assets.get(str(key)) or (tag,))[0], 'binary': binary,
+                   'asset': assets.get(str(key))}
+    for entry in row.get('reviews') or []:
+        if isinstance(entry, dict) and isinstance(entry.get('package'), str):
+            yield {'package': entry['package'], 'tag': str(entry.get('releaseTag') or tag), 'binary': {}, 'asset': None}
+
+
+def _apk(repo, tag, asset, binary):
+    """Download description for a release asset; never claims a verified signature that was not checked."""
+    if not asset or not safe_tag(tag):
+        return {}
+    _, name, size, _ = asset
+    if (not isinstance(name, str) or not ASSET.fullmatch(name) or REJECT.search(name) or BETA.search(name)
+            or BETA.search(tag) or type(size) is not int or not 0 < size <= 350 * 1024 ** 2):
+        return {}
+    url = f'https://github.com/{repo}/releases/download/{tag}/{name}'
+    if not exact_github(url, repo, 'releases/download/' + tag + '/' + name):
+        return {}
+    apk = {'name': name, 'size': size, 'download': url}
+    certs = verified_signers(binary)
+    if certs:
+        apk.update(signatureStatus='verified', signerSha256Set=list(certs))
+    copy_manifest_fields(apk, binary)
+    return apk
 
 
 def unconfirmed(repos, published_packages, published_repos):
-    """Topic-tagged repositories with a release APK whose Shizuku dependency could not be confirmed."""
+    """Topic-tagged repositories with a release APK whose Shizuku dependency could not be confirmed.
+
+    They are shown with their data and the release download, clearly marked as unconfirmed.
+    """
     out = {}
     for row in repos:
         info = row.get('repo') or {}
@@ -45,19 +79,29 @@ def unconfirmed(repos, published_packages, published_repos):
                 or name.casefold() in published_repos):
             continue
         icons = {}
-        for package, version, tag, icon in _candidates(row):
-            if icon:
-                icons.setdefault(package, icon)
-        for package, version, tag, icon in _candidates(row):
+        for c in _candidates(row):
+            if icon := embedded_icon(c['binary'].get('embeddedIcon')):
+                icons.setdefault(c['package'], icon)
+        for c in _candidates(row):
+            package, tag, binary = c['package'], c['tag'], c['binary']
             if not PACKAGE.match(package) or package in published_packages or package in out:
                 continue
             stars = info.get('githubStars')
-            item = {'package': package, 'repository': name, 'name': name.split('/')[1],
+            item = {'package': package, 'repository': name, 'name': name.split('/')[1].replace('-', ' ').replace('_', ' '),
                     'shortDescription': _text(info.get('description'), 280),
                     'githubStars': stars if isinstance(stars, int) and stars >= 0 else 0,
-                    'license': _text(info.get('license'), 60)}
+                    'license': _text(info.get('license'), 60), 'shizukuRole': 'unclassified',
+                    'sourceType': 'source_unverified', 'unconfirmed': True, 'pendingReview': True}
             if TAG.match(tag):
-                item['releaseTag'] = tag
+                item.update(releaseTag=tag, version=tag, releaseUrl=f'https://github.com/{name}/releases/tag/{tag}')
+            if isinstance(binary.get('versionName'), str) and binary['versionName'].strip():
+                item['versionName'] = binary['versionName'][:100]
+            if type(binary.get('versionCode')) in (int, str):
+                item['versionCode'] = binary['versionCode']
+            if c['asset'] and isinstance(c['asset'][3], str):
+                item['publishedAt'] = c['asset'][3][:40]
+            if apk := _apk(name, tag, c['asset'], binary):
+                item['apk'] = apk
             if icons.get(package):
                 item['embeddedIcon'] = icons[package]
             out[package] = item
