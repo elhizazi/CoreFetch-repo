@@ -50,3 +50,16 @@ class PendingListTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class UnconfirmedTests(unittest.TestCase):
+    def test_topic_repo_with_unscanned_apk_is_listed(self):
+        import pending_lists as P
+        row = {'repo': {'name': 'a/b', 'topics': ['Shizuku'], 'githubStars': 5},
+               'workMarker': [[1, 'v1', 2, '', '', 3, 'x.apk']],
+               'binaryCache': {'2': {'package': 'a.b.app', 'versionName': '1'}}}
+        out = P.unconfirmed([row], set(), set())
+        self.assertEqual([o['package'] for o in out], ['a.b.app'])
+        self.assertEqual(P.unconfirmed([row], {'a.b.app'}, set()), [])
+        row['binaryCache']['2']['debuggable'] = True
+        self.assertEqual(P.unconfirmed([row], set(), set()), [])
