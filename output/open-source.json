@@ -905,7 +905,7 @@
       "download": "https://github.com/x1eddy/custo/releases/download/v1.1.0/custo-1.1.0.apk",
       "size": 7068135,
       "sha256": "9e295176e1e154261fe07c5aab59dd17975d585846059cd90e81a4a248fe4d66",
-      "downloadCount": 500,
+      "downloadCount": 515,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -1328,10 +1328,11 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 146
+      "downloadCount": 179
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 29
   },
   {
@@ -1519,7 +1520,7 @@
       "signerSha256Set": [
         "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
       ],
-      "downloadCount": 955547,
+      "downloadCount": 962965,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -1595,7 +1596,7 @@
         "signerSha256Set": [
           "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
         ],
-        "downloadCount": 34577
+        "downloadCount": 34753
       },
       {
         "name": "mihon-v0.21.3.apk",
@@ -1609,7 +1610,7 @@
         "signerSha256Set": [
           "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
         ],
-        "downloadCount": 565651
+        "downloadCount": 572466
       },
       {
         "name": "mihon-x86-v0.21.3.apk",
@@ -1623,7 +1624,7 @@
         "signerSha256Set": [
           "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
         ],
-        "downloadCount": 1043
+        "downloadCount": 1053
       },
       {
         "name": "mihon-x86_64-v0.21.3.apk",
@@ -1637,7 +1638,7 @@
         "signerSha256Set": [
           "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
         ],
-        "downloadCount": 3596
+        "downloadCount": 3635
       }
     ],
     "publisherMetadataMatched": false,
@@ -1755,7 +1756,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 40
+      "downloadCount": 49
     },
     "variants": [
       {
@@ -1827,7 +1828,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 28,
-        "downloadCount": 24
+        "downloadCount": 33
       }
     ],
     "publisherMetadataMatched": false,
@@ -2056,7 +2057,7 @@
       "download": "https://github.com/monarchsofchaos004-gif/splitaudio/releases/download/v0.5.11/SplitAudio_v0.5.11.apk",
       "size": 548028,
       "sha256": "d76c7d0cc26fbc6cd540f5e6845cb9fca89f82b392950d1c69ed9799b670fbd8",
-      "downloadCount": 1009,
+      "downloadCount": 1041,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -2181,7 +2182,7 @@
       ],
       "minSdkVersion": 23,
       "targetSdkVersion": 35,
-      "downloadCount": 1845
+      "downloadCount": 1970
     },
     "variants": [
       {
@@ -2237,7 +2238,7 @@
         ],
         "minSdkVersion": 23,
         "targetSdkVersion": 35,
-        "downloadCount": 3020
+        "downloadCount": 3195
       }
     ],
     "publisherMetadataMatched": false,
@@ -2358,7 +2359,7 @@
       "download": "https://github.com/KOW-tools/wish-export/releases/download/1.0.2/Wish_Export_1.0.2_8-release.apk",
       "size": 1062595,
       "sha256": "d0bf8c6378f1754f660b2474757597599f913b96b4e53af677b8d919bf47d67c",
-      "downloadCount": 26,
+      "downloadCount": 28,
       "manifestPermissions": [
         {
           "name": "android.permission.READ_LOGS"
@@ -2480,7 +2481,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 37,
-      "downloadCount": 6
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -2707,7 +2708,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 90
+        "downloadCount": 93
       },
       {
         "name": "gazekeep-1.2.0-armeabi-v7a.apk",
@@ -4340,7 +4341,7 @@
       "download": "https://github.com/mimbasher/NetControl/releases/download/v2.10/NetControl.apk",
       "size": 4643144,
       "sha256": "6f57da292bc6be32d912cda378f26b3defb9a719e9b3781ae0d6fbb98916d098",
-      "downloadCount": 173,
+      "downloadCount": 180,
       "manifestPermissions": [
         {
           "name": "android.permission.INTERNET"
@@ -5165,7 +5166,7 @@
       "download": "https://github.com/Luxumwww/audio-pipeline-monitor/releases/download/v0.1.4/audio-pipeline-monitor-0.1.4.apk",
       "size": 8627513,
       "sha256": "858456c01cc500fe26e15cd4e3f6218c90f3c58bf08f48d67d851c8db33445dd",
-      "downloadCount": 93,
+      "downloadCount": 95,
       "manifestPermissions": [
         {
           "name": "com.audioprobe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -5331,7 +5332,7 @@
       "download": "https://github.com/totallynotkasai/mi-back-screen/releases/download/v2.1/BackScreen.apk",
       "size": 12595929,
       "sha256": "37e99566e1abeff4058d47331aae24f5fe5e70bbc45d6126e4e80db51d7209ff",
-      "downloadCount": 472,
+      "downloadCount": 474,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -5370,7 +5371,7 @@
         "sha256": "37e99566e1abeff4058d47331aae24f5fe5e70bbc45d6126e4e80db51d7209ff",
         "versionCode": "10",
         "versionName": "2.1",
-        "downloadCount": 1945,
+        "downloadCount": 1965,
         "manifestPermissions": [
           {
             "name": "android.permission.FOREGROUND_SERVICE"
@@ -5962,7 +5963,7 @@
       "download": "https://github.com/EithonX/ButtonSilencer/releases/download/v3.2.0/ButtonSilencer-3.2.0.apk",
       "size": 118743,
       "sha256": "f7b1ad31cb8c375e670859e912a75b679cae8d3578df20ca41c6e3536fa258bd",
-      "downloadCount": 628,
+      "downloadCount": 644,
       "manifestPermissions": [
         {
           "name": "moe.shizuku.manager.permission.API_V23"
@@ -6159,7 +6160,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 7
+      "downloadCount": 11
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -6286,11 +6287,11 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 36,
-      "downloadCount": 952
+      "downloadCount": 1020
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 309
+    "githubStars": 311
   },
   {
     "name": "CleanBar",
@@ -6660,7 +6661,7 @@
       "signerSha256Set": [
         "c88e6bb16214286ce6c31f786c7c3d9441b3cf926cda43af0b85e6f4bd973a75"
       ],
-      "downloadCount": 23,
+      "downloadCount": 24,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -7014,7 +7015,7 @@
       ],
       "minSdkVersion": 34,
       "targetSdkVersion": 37,
-      "downloadCount": 10
+      "downloadCount": 11
     },
     "variants": [
       {
@@ -7466,9 +7467,9 @@
     "name": "A11yMCP",
     "shortDescription": "로컬 HTTP/MCP 서버(`127.0.0.1:8765`)와 내장 **Tailscale Funnel (`tsnet`)** 을 통해 외부 AI 에이전트가 안드로이드 기기를 안전하게 제어할 수 있습니다.",
     "longDescription": "로컬 HTTP/MCP 서버(`127.0.0.1:8765`)와 내장 **Tailscale Funnel (`tsnet`)** 을 통해 외부 AI 에이전트가 안드로이드 기기를 안전하게 제어할 수 있습니다.\n\n2. [86개 MCP 도구 목록](#2-86개-mcp-도구-목록)\n\n3. [가상 디스플레이 PiP & 포커스 격리](#3-가상-디스플레이-pip--포커스-격리)\n\n4. [사전 준비 (단계별 설정 가이드)](#4-사전-준비-단계별-설정-가이드)\n\n5. [MCP 연결 가이드 (일반 클라이언트)](#5-mcp-연결-가이드-일반-클라이언트)\n\n6. [메타뮤즈(Meta Muse) · 피클(Pickle) 연동 가이드](#6-메타뮤즈meta-muse--피클pickle-연동-가이드)\n\n7. [온디바이스 빌드 (Termux)](#7-온디바이스-빌드-termux)\n\n8. [라이선스 및 서드파티 고지](#8-라이선스-및-서드파티-고지)\n\n가상 실행 · 제어 중 엣지라이팅 설정 (`상태·제어` 탭)\n\n1. `a11ymcp-lite.apk` *(일반 설치 권장)* 또는 `a11ymcp-full.apk`를 설치하고 앱을 실행합니다.\n\n2. **`권한설정` 탭**에서 필요한 권한을 활성화합니다.\n\n3. **`MCP 기능 ON/OFF 설정`** 에서 AI에게 허용할 도구만 켜두고, **`앱별 A11y 제어 설정`** 에서 앱 아이콘과 함께 특정 앱을 차단(**차단 목록 모드**, 기기에 설치된 `A11yMCP` 패키지만 기본 자동 차단)하거나 허용할 앱만 지정(**허용 목록 모드**)할 수 있습니다. 차단된 앱은 다른 런처·알림·딥링크로 실행되어도 UI 읽기(`a11y_dump`)·터치·스크린샷이 모두 차단됩니다.",
-    "changelog": "## A11yMCP v2026.12.17-07\n\n### 주요 변경사항\n- 화면 꺼짐 시 가상 디스플레이 생성에서 PUBLIC 플래그를 유지해 Android 13 이하에서 a11y_dump가 비는 문제 수정\n- Android 13 이하 포커스 격리 ON 시 TRUSTED 및 IME 숨김 제외, Android 14+는 OWN_FOCUS·STEAL_TOP_FOCUS_DISABLED 필수화\n- 가상 디스플레이 깨우기 시 메인 화면 대신 VD 디스플레이 그룹만 깨우도록 개선\n- Android 13 이하에서 접근성 노드 액션 우선 시도 및 포커스 격리 ON + 메인 키보드 표시 시 터치 주입 차단\n\n### 커밋 내역 (v2026.12.17-06..v2026.12.17-07)\n- release: bump version to v2026.12.17-07 (`3643f82`)\n- fix: preserve PUBLIC VD flag and protect Display 0 IME/screen on Android 13 (`37c6d6c`)\n- docs: add per-feature commit rule to AGENTS.md (`0f97df3`)",
-    "icon": "https://raw.githubusercontent.com/djjproject/a11ymcp/3643f8235e20711e7cb4007a3dbdaa894d981771/docs/logo.svg",
-    "banner": "https://raw.githubusercontent.com/djjproject/a11ymcp/3643f8235e20711e7cb4007a3dbdaa894d981771/docs/hero_banner.jpg",
+    "changelog": "## A11yMCP v2026.12.17-08\n\n### 주요 변경사항\n- Tailscale 모바일 DNS 다층 폴백(System → Public → DoH), TS_START_ERROR 진단 및 노드 초기화 버튼 추가\n- libtsnet.so에 liblog.so(-llog) 링크 복구로 dlopen 오류 해결\n- Compose AndroidView 투명 래퍼 패스스루 및 ImeEditor offset == -1 / commit_mode 지원\n- 비보안 드래그 잠금 requestDismissKeyguard 해제 및 보안 잠금 credential_required 가드 추가\n- 한국 금융·인증 앱 26종 일괄 차단 프리셋 및 a11y_launch_app / a11y_open_url wait_package/timeout_ms 지원\n- 가상 디스플레이 전환 검은 프레임 프리즈 커버(400ms), Display 0 무음 폴백 차단, Dynamic Island 알약(Gemini 글로우·3회 점멸) 추가\n- 작업 완료 알림음·햅틱 토글(Full/Lite 공통) 및 MCP 도구 finish: true 즉시 완료 옵션 추가\n- README / ARCHITECTURE_AND_HANDOFF / docs 랜딩 페이지 Wave 3 반영 (Full 86 / Lite 55 도구)\n\n### 커밋 내역 (v2026.12.17-07..v2026.12.17-08)\n- release: bump version to v2026.12.17-08 (`728e253`)\n- fix(tsnet): rebuild libtsnet.so with -llog and update APKs (`3903a1d`)\n- docs: update README, architecture handoff, and landing page for Wave 3 (`d4e63ec`)\n- feat(vd,ux): add black frame filter, VD fallback guard, Dynamic Island pill, completion cue, and finish flag (`6d56205`)\n- feat(launch,security): add wait_package/timeout_ms, auto keyguard dismiss, and 26-app KR preset (`6491b6a`)\n- fix(a11y,ime): pass through invisible Compose AndroidView nodes and support offset -1 / unverified commitText (`deef3d7`)\n- feat(tsnet): add multi-stage cellular DNS failover, TS_START_ERROR diagnostics, and node reset (`1b6f292`)",
+    "icon": "https://raw.githubusercontent.com/djjproject/a11ymcp/728e253d80f8a11d2a47eac2b07ecc010b387053/docs/logo.svg",
+    "banner": "https://raw.githubusercontent.com/djjproject/a11ymcp/728e253d80f8a11d2a47eac2b07ecc010b387053/docs/hero_banner.jpg",
     "declaredRequiresShizuku": null,
     "sources": {
       "name": "README",
@@ -7504,18 +7505,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRq4FAABXRUJQVlA4IKIFAAAwIQCdASqAAIAAPj0ci0QiIaEUiOWQIAPEoG+OeGwkiS/kB4g3o+4fj1+VXZx8q9/OngOp1JflPuZ+Ev909jn3Aepx0uPMB/J/7t+m3vB/4b9Rvej6AH9V/wHWfegb+yXppey9+5H7c2IT19PrmHJuq+ljANUe6sVubafDnJbkS2AZ//CI8lV1lZaSUIqgpqV9XpCQNXdiYDNnKU84msocGVD7MJItLF0/Gqa94LaG3ttsFX5my2PSrXeQaWSlmXsca3de5qspdHAq/0DomPQW5mh5PHTYLPF9Fgmc8CMWmTgH7vQQ39/C1Q/gcUG+PkA1e92A7CZ7WxfGBcr7jp2qealx+pkSxMcvlnmfF7DS9awAAP7t3FXrPH5vZ+b2fN7OcJ9u/C7qq79Dn5l00zrvKngrX7px7Wsu6v/G2WCWjGoi/jyx9QvhKdolNnUMVncgIXhVzKhAwHdZY/7mHZirJKJd3MRepncIkzuB3m1xh281/Aq9fiWMz77YF5Mi1Skid3lguPmG7dEYb9Hcfk/+HXOatWQYR+evZYgvCUWPOXqNnBMu8K6qaxIvBnCRiSqJthjw3JyqsLU7rudQmnkR5o0LsSmu+FIQ0NqnHwrJvlRI7CGJ24mUuxJSoYLT36QeVKLYyuqKDTPgjJ3R3S2lH1rU1R/smarjMFo5Vde6Z132TkxJyvYHcgzPur2fRsBqMQJBIh86JlW+i0kMiHmPKWa3ErTU84qnFGexNx9psitGGsBLASvlB7IkfzwqmmyCtQYVGZRO9pTGrHVkDCA6atCaFfpmeNiHIGJ+7z1x1Er4PfkrNB4atCyAWRmiaPKfpDIEGLfbBFU2E8vp+0Yha4JCp7TGfl/PCx2si7hRX4B6AAbE5ruOFeZL3Rv9BbjwEA9WUo617kp1WD9joN3K5F5vgZUF5Ave41wCLs710waqUSK9NyARUPSAwK720iK9fT93o5peqxULI4hwLk3Mfq34RXT2vODG+bEBZPhvRt+bI5XCTdLXHy0SD27Wz6E4GkFRqMmdsIo/5EUmqhwA5gGk7mCLXy3o2iMKOcsISkDmh1sW+8xdrSb2AwQwEOwjZaKFvZiR+qoPd4VL53+uyL+SwFEgZyr+Br/bAQcAnmCj7Fk3Cr4H5i5set2UFT5gDPw31B5FTQ6ouddOtzt6jRFXUqyxeBBXex/gzh9hYR+b0Ghv+8Y4rquqgCJotos4RkaiIqc9FvEwWL5VmP7doIaRQ7DPIX/XgNGWmDlS4RN/bdFtkcdJXuA9tTcVk7XU3ceJKUbqj8wViU/ZQh8uQEIfJrrQT1Jwrt3I9xDxVrJnvkJoX6DnwTB4eJxzix1LONCiSKn0HWDpjXCVazXQIXzycqViIUaF5oj9UmMbW+WvCpRXY4xxB9J+/DuDgGGpXd45FLYvdSM0ELDWfMfjlT4bUI+jxeb6OPO2c92lLoTl62WbKqB1mgAMkq6ojES9g5FCxrP5iPNRqmgyvkV2Lj7HVAfQquHahCT80C8YXNF70pst4h2a5ub9/sLrreM/SMh8stA8PQ4yHLn805jXkHgfdbnbDsxKr8xGOxX+JxouRsb4KXieozbKrc0ZjaHzJyLm88rWruWHalL0On4Dv4fLPjZptJYfgnjyIAk9hZH2+bOCowHIbGzEgHtrIRB3lb7Yl5p5fmfjBwN9CfZLbJE2xFD3/92ufVFwPUYtcsyinWSUDAQEwcMzRZrmTpiPqZV5UtuY+Pnd7w2rwnH82lv/KqfOi/Vqd0B+QRnibRtiyxFc7HKfCt4f96h70+MXiYF2a+wvqv+deafE19/AUiEkQ4u+XVv21oTnERhyVg3FoHjsN0TkZf+4fi+CbEeCoHwLS8XdMbAEfN/SnLTj08+A6pcAErBl0Ug0pizxggYMm4zqDch9glSjITWIjsAQAA==",
-    "releaseTag": "v2026.12.17-07",
-    "version": "2026.12.17-07",
-    "versionName": "2026.12.17-07",
-    "versionCode": "159",
-    "releaseUrl": "https://github.com/djjproject/a11ymcp/releases/tag/v2026.12.17-07",
-    "publishedAt": "2026-12-17T05:23:00Z",
+    "releaseTag": "v2026.12.17-08",
+    "version": "2026.12.17-08",
+    "versionName": "2026.12.17-08",
+    "versionCode": "166",
+    "releaseUrl": "https://github.com/djjproject/a11ymcp/releases/tag/v2026.12.17-08",
+    "publishedAt": "2026-12-17T05:56:14Z",
     "apk": {
       "name": "a11ymcp-full.apk",
-      "id": 894156979,
-      "download": "https://github.com/djjproject/a11ymcp/releases/download/v2026.12.17-07/a11ymcp-full.apk",
-      "size": 8218107,
-      "sha256": "ec7935c2d3d498e9f6a5a6d9c58401e492378ff6f0a66545df2e1c2569d90ab7",
+      "id": 894267156,
+      "download": "https://github.com/djjproject/a11ymcp/releases/download/v2026.12.17-08/a11ymcp-full.apk",
+      "size": 8234491,
+      "sha256": "e39589a5929d80287d1f8a4c767ff6a606de702b17d856ddf0f848285c7f6a80",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "ffbfd557b7782be98f53f8aa8893dc4369692a6ebb11cd0eff60d76f006ec814"
@@ -7644,11 +7645,11 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 0
+      "downloadCount": 6
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 14
+    "githubStars": 15
   },
   {
     "name": "NotiFixer",
@@ -7699,7 +7700,7 @@
       "download": "https://github.com/dkajan19/NotiFixer/releases/download/v1.1.1/notifixer-v1.1.1.apk",
       "size": 3594723,
       "sha256": "96ff7e6b4ebb218a3e24e15eac98c0bb392c2399177e663d5459c2fc0e994fb8",
-      "downloadCount": 1520,
+      "downloadCount": 1527,
       "manifestPermissions": [
         {
           "name": "android.permission.QUERY_ALL_PACKAGES"
@@ -8687,7 +8688,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 356
+      "downloadCount": 369
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -8986,7 +8987,7 @@
       "download": "https://github.com/ericbruggema/TaskBarStats-for-Android/releases/download/v0.8.1/TaskBarStatsMobile0.8.1.apk",
       "size": 1354503,
       "sha256": "1a15e87c7bab2997232a1ec5a98d67eb423927b1182fc16422f32cde7813d42e",
-      "downloadCount": 144,
+      "downloadCount": 145,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -9171,7 +9172,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 37,
-      "downloadCount": 409
+      "downloadCount": 446
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -9376,6 +9377,7 @@
     "variants": [],
     "publisherMetadataMatched": false,
     "embeddedIcon": "data:image/webp;base64,UklGRoQDAABXRUJQVlA4IHgDAADQFgCdASqAAIAAPj0ejEQiIaESSc1MIAPEpu3V9BC5851zLr/4l/kryUncTkPDc9UP472M+gD7M/Us/UDrV+YD+H/3T9wPeV9AHoAfsB1m/oAeWh+2/wgfsl+w/uOf37NHZq/wGboMYAzn/SGogGSzrou/749GByWDY4beTRab5CFdx/kK15Sy9xXWUd//ijZAmWya0WF0YUQ6soVYoPbzS0hsjIUZZsEkQZmaFlXLx2uQB2O5uKYzbRn2bWzBQAD+pS/2AZ490PEH/19v+uDf19v9fG5LngKMyw2Ny7/lmSPXij5T8zCB1ezyIWUjrgS3lZrh1KPVT5l9mXxntu/SMrllFoOXfyKGmIAR/k2+Q9RnpDvf8xcFyIY2mm8aggXkFJg/cNVkItJyPJL0Nes9ebI0z/FDF2Z3xU/ggLagMlp0w42st3qqkSMuC5/vWYFTCG9/u1l+TbS8Xwxw0Q0IUJnGKRMhmSKycLyITiAETsZvNjHK50EtheUEdFc0ltGX30A8NyDq7FpP8uve9HFbBxbi71UfwqUcaLk4y+JWFto4UYpH1obxQG9FzunIj6cbq+jpxTwIJ5X5kOP039tPG+Mdb6hprem2adUb17wc7jvjI1aj2UcC3zPlTJfg/cIAXSHYHI451Ki8m36FAacvFYmxyc1K5h+PLvNpiFbZqn+2GEBnV1dqQh/L4HH2SgvS7F9t350J/tYa2nubBq1WUFPY9RRXxsjNv9RBVzkyX4fIhR2QYdj1bLuVpU3Ig124gdUHlyk4XohWRSEhW7/Cx7CG4z5Gz1enWoB79Sc2oBH5/HoWleR04DVcS157dmB65TL1+Rk2FHRbR6GTYZqvkavEJGNnUKZA5gfTmQLgtGinJSTaF5gzT5jIU6vzGSSQy8mCxWYhFQEgEena4tRhLF2LVHtuqg117kp93N8Ad/56tjliFbU4kqBlQcbs/+b/6hQA9ytkEgdq11UoDpbh8QPz9I9NEQouog53MJ6i1FCCOVoy/8s4Tvgl1rq0mlS7TWkcZYdxFIiHyNudAyNvpkixeGRr4YGaDGTfnsJ738pykjKYnJXc9xGy3Mk2WeAgg3pIwSPr4teL6QGwaWunzpFaaim0ZZ+DO1mKOzOSpUzgbEOXEkk7KKs9yUxhC62g76Q+0p0lN7/FebXnmf7GOs5EgsAAAAA=",
+    "detectedPrice": "free",
     "githubStars": 68
   },
   {
@@ -9508,7 +9510,7 @@
       "download": "https://github.com/eyalm2000/adns/releases/download/v2.1.9/app-foss-release.apk",
       "size": 4187461,
       "sha256": "74e8ef0a933371b04d93b08fd7a1c511c0711041cccef35d8992cb8704b54421",
-      "downloadCount": 4687,
+      "downloadCount": 4767,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
@@ -9568,7 +9570,56 @@
         "sha256": "f0c20c7f19ca8d4d7c7b236b3e7af78d00ac8c4a3e2fa4343cddfd109ccc483b",
         "versionCode": "23",
         "versionName": "2.1.9",
-        "downloadCount": 6138
+        "downloadCount": 6211,
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_COARSE_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_FINE_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.ACCESS_WIFI_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.WRITE_SECURE_SETTINGS"
+          },
+          {
+            "name": "com.eyalm.adns.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 27,
+        "targetSdkVersion": 36
       }
     ],
     "publisherMetadataMatched": false,
@@ -9663,7 +9714,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 37,
-      "downloadCount": 2221
+      "downloadCount": 8988
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -10076,7 +10127,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 11
+      "downloadCount": 12
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -10137,7 +10188,7 @@
       "signerSha256Set": [
         "a577fd45d22695081fcea82996a923ef8916fb9f303a57eb8a9a697fc1278a40"
       ],
-      "downloadCount": 41,
+      "downloadCount": 44,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -10433,7 +10484,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 179
+      "downloadCount": 228
     },
     "variants": [
       {
@@ -10512,7 +10563,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 34,
-        "downloadCount": 50
+        "downloadCount": 75
       }
     ],
     "publisherMetadataMatched": false,
@@ -10567,7 +10618,7 @@
       "download": "https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
       "size": 59200228,
       "sha256": "11e1c3c9c1bb411a48180053ffa40146ff706529fb71f68dc4179ceacb44f083",
-      "downloadCount": 26262,
+      "downloadCount": 26655,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -10827,7 +10878,7 @@
       "download": "https://github.com/GfxGamerLab/gfx-framemax-pro/releases/download/v3.1/GFX_FrameMax_Pro_v3.1-release.apk",
       "size": 13934832,
       "sha256": "ee3d9a28a13c21d8ef5fc33c928452cab144c3b729e8657e87e965f05c4c5a3c",
-      "downloadCount": 2103,
+      "downloadCount": 2137,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -11071,7 +11122,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 1761
+      "downloadCount": 2025
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -11366,7 +11417,7 @@
       "download": "https://github.com/goodeesh/monitune/releases/download/v1.3.2/app-release.apk",
       "size": 55900313,
       "sha256": "4f0aaaee6b7edf7d52b4fa21e91d61bccae9bf29a59f2a2ab33d265f8ff999d9",
-      "downloadCount": 280,
+      "downloadCount": 284,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -11488,7 +11539,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 46
+      "downloadCount": 48
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -11567,7 +11618,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 3
+      "downloadCount": 5
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -11702,12 +11753,12 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 37,
-      "downloadCount": 14877
+      "downloadCount": 16180
     },
     "variants": [],
     "publisherMetadataMatched": false,
     "detectedPrice": "free",
-    "githubStars": 1971
+    "githubStars": 1972
   },
   {
     "name": "home-assistant-os-android-manager",
@@ -12121,7 +12172,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 66
+      "downloadCount": 70
     },
     "variants": [
       {
@@ -12212,7 +12263,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 74
+        "downloadCount": 80
       }
     ],
     "publisherMetadataMatched": false,
@@ -12433,7 +12484,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 1
+    "githubStars": 2
   },
   {
     "name": "Input Leaf",
@@ -13516,8 +13567,8 @@
     "name": "clash-Trackers",
     "shortDescription": "Upgrade timers, potions and home-screen widgets for Clash of Clans, with a Material 3 Expressive interface.",
     "longDescription": "Upgrade timers, potions and home-screen widgets for Clash of Clans, with a Material 3 Expressive interface.\n\nA modern Android app and widgets that track your Home Village and Builder Base upgrade timers, potions and game events in real time, and plan what to upgrade next. Game data, pictures and event dates come from [ClashKing](https://clashk.ing) and are cached on the phone, so the last good copy stays available offline.\n\nDraggable on-screen Village Import floating button, removable with a double tap.\n\n1. **Get the APK** from the latest [release](https://github.com/Killersparrow1/clash-Trackers/releases/latest), through Obtainium, or build it with GitHub Actions. Every release has two files: `ClashTrackers-CT.apk` (everything, including the Clash Companion) and `ClashTrackers-CT-PlayProtectSafe.apk` (the same app without the accessibility service). If Google Play Protect shows \"App blocked to protect your device\" for the first one, install the PlayProtectSafe one. They share the package name and signing key, so either installs over the other, and each updates itself to its own kind.\n\n2. **Open Clash of Clans**: **Settings > Data Export > Copy**.\n\n3. **Open Clash Trackers**: the village syncs automatically (or tap **Import village from clipboard**).\n\n4. **Add a widget**: long-press the home screen, choose **Widgets > Clash Trackers**, pick the account, style and theme.\n\n5. **More accounts**: switch account in Clash of Clans, copy its export and open the app again.\n\n6. **Notifications**: turn on finish alerts in **Settings > Notifications**.\n\nRaid weekend and season end use the API only while the cached answer is fresh (under 14 days old) and sane; otherwise the built-in schedule takes over.\n\n├── app/src/main/java/com/killersparrow1/clashtrackers/\n\n│   ├── core/      # Pure Kotlin: parser, boost and timer engines, plan logic, events",
-    "changelog": "## What's Changed\n* [Minor] by @Killersparrow1 in https://github.com/Killersparrow1/clash-Trackers/pull/34\n\n\n**Full Changelog**: https://github.com/Killersparrow1/clash-Trackers/compare/CT4.2.0...CT4.3.0\n\nVirusTotal scan: clean. None of the 63 security engines flagged this file. [View the full report](https://www.virustotal.com/gui/file/bae54f43dac82b27107d32c515285842edffe7c1394c758bd6935f975aacdbb8)",
-    "icon": "https://raw.githubusercontent.com/Killersparrow1/clash-Trackers/be0711f048be42a86e91114d8d6ac359956606a1/app/src/main/assets/celebration/Icon_DC_Tick.png",
+    "changelog": "## What's Changed\n* [patch] by @Killersparrow1 in https://github.com/Killersparrow1/clash-Trackers/pull/35\n\n\n**Full Changelog**: https://github.com/Killersparrow1/clash-Trackers/compare/CT4.3.0...CT4.3.1\n\nVirusTotal scan: clean. None of the 65 security engines flagged this file. [View the full report](https://www.virustotal.com/gui/file/27b955e86e2d4abee03d8f4b8696d072e1558f611a3a1f1fc3a3018288dc15e8)",
+    "icon": "https://raw.githubusercontent.com/Killersparrow1/clash-Trackers/787a5ebb0c26d5bec35d50b41f48ae94f1f812b5/app/src/main/assets/celebration/Icon_DC_Tick.png",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -13552,18 +13603,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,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",
-    "releaseTag": "CT4.3.0",
-    "version": "CT4.3.0",
-    "versionName": "4.3.0",
-    "versionCode": "40300",
-    "releaseUrl": "https://github.com/Killersparrow1/clash-Trackers/releases/tag/CT4.3.0",
-    "publishedAt": "2026-12-15T11:37:42Z",
+    "releaseTag": "CT4.3.1",
+    "version": "CT4.3.1",
+    "versionName": "4.3.1",
+    "versionCode": "40301",
+    "releaseUrl": "https://github.com/Killersparrow1/clash-Trackers/releases/tag/CT4.3.1",
+    "publishedAt": "2026-12-17T02:58:46Z",
     "apk": {
-      "name": "ClashTrackers-CT4.3.0-PlayProtectSafe.apk",
-      "id": 884822411,
-      "download": "https://github.com/Killersparrow1/clash-Trackers/releases/download/CT4.3.0/ClashTrackers-CT4.3.0-PlayProtectSafe.apk",
-      "size": 17774849,
-      "sha256": "f6b285f48f0c6cd613f87bfc033bc5d0dab24d489b5d1cd5652cfdd30857f3a0",
+      "name": "ClashTrackers-CT4.3.1-PlayProtectSafe.apk",
+      "id": 893688945,
+      "download": "https://github.com/Killersparrow1/clash-Trackers/releases/download/CT4.3.1/ClashTrackers-CT4.3.1-PlayProtectSafe.apk",
+      "size": 22264185,
+      "sha256": "d71390c5552149272a589770c835a1d7e687bd952208bd3e0f15283bfec12d91",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "ed9e02631c00292275d56f73793e0f6929f2929760b0de367b99d0cb94b659cc"
@@ -13615,17 +13666,17 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 17
+      "downloadCount": 12
     },
     "variants": [
       {
-        "name": "ClashTrackers-CT4.3.0.apk",
-        "id": 884822406,
-        "download": "https://github.com/Killersparrow1/clash-Trackers/releases/download/CT4.3.0/ClashTrackers-CT4.3.0.apk",
-        "size": 17774981,
-        "sha256": "bae54f43dac82b27107d32c515285842edffe7c1394c758bd6935f975aacdbb8",
-        "versionCode": "40300",
-        "versionName": "4.3.0",
+        "name": "ClashTrackers-CT4.3.1.apk",
+        "id": 893688949,
+        "download": "https://github.com/Killersparrow1/clash-Trackers/releases/download/CT4.3.1/ClashTrackers-CT4.3.1.apk",
+        "size": 22264329,
+        "sha256": "27b955e86e2d4abee03d8f4b8696d072e1558f611a3a1f1fc3a3018288dc15e8",
+        "versionCode": "40301",
+        "versionName": "4.3.1",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "ed9e02631c00292275d56f73793e0f6929f2929760b0de367b99d0cb94b659cc"
@@ -13677,10 +13728,11 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 9
+        "downloadCount": 6
       }
     ],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 10
   },
   {
@@ -13999,6 +14051,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 13
   },
   {
@@ -14133,7 +14186,7 @@
       "download": "https://github.com/M0NDsuChTiG/Void-Auditor/releases/download/v1.4.5/Void-Auditor-v1.4.5.apk",
       "size": 12010200,
       "sha256": "2ce50b92df1b8d20685df2ab4d8f728a56bfda9a83d01cd5b98db2b83c256e35",
-      "downloadCount": 235,
+      "downloadCount": 236,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -14435,7 +14488,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 35,
-      "downloadCount": 84
+      "downloadCount": 85
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -14494,7 +14547,7 @@
       "download": "https://github.com/CarlenGoss/Galaxy-Tab-S10-FE-root-temporal/releases/download/v1.0.0/Tab-S10-FE-root-temporal-1.0.0.apk",
       "size": 7617795,
       "sha256": "b2a517a18ce8f82923bcf0fd9e725ba06124ead25201551cf48b663687804214",
-      "downloadCount": 137,
+      "downloadCount": 139,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -15036,7 +15089,7 @@
       "download": "https://github.com/Liuchijang/NotiGuard/releases/download/v2.1/NotiGuard-v2.1.apk",
       "size": 10849167,
       "sha256": "f2f1968719beec07eceb7eb61aa53a5af59a4c22c3d975040cfb260176124072",
-      "downloadCount": 504,
+      "downloadCount": 517,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -15147,7 +15200,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 37,
-      "downloadCount": 6
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -15703,7 +15756,7 @@
       "download": "https://github.com/lihenggui/blocker/releases/download/v2.0.6447/Blocker-2.0.6447-foss-release.apk",
       "size": 8925434,
       "sha256": "45d01da229acb53bf95c7f17d4aa02495a1bbbd0d8a4f13800be626692fa309e",
-      "downloadCount": 3297,
+      "downloadCount": 3325,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -15751,7 +15804,7 @@
         "sha256": "df4f4484286141252de38123e8ad958639d98c0bb9e14f5062178255c4b499a4",
         "versionCode": "6447",
         "versionName": "2.0.6447",
-        "downloadCount": 2577
+        "downloadCount": 2590
       }
     ],
     "publisherMetadataMatched": false,
@@ -16247,7 +16300,7 @@
       "download": "https://github.com/Arora-Sir/DarQ-Reborn/releases/download/v3.2.0/DarQ-Reborn.3.2.0.apk",
       "size": 15736330,
       "sha256": "0e6091cba0f75829403f93c1e291599296ffd5c2b4ee04fcf1f896cdb1774af8",
-      "downloadCount": 2580,
+      "downloadCount": 2618,
       "manifestPermissions": [
         {
           "name": "af.shizuku.plus.api.permission.API_V2"
@@ -17441,7 +17494,7 @@
       "signerSha256Set": [
         "e55e3c8562931d0b73846d9b34bbba48be4544c64c50ed37498192fc0c12f107"
       ],
-      "downloadCount": 7,
+      "downloadCount": 8,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -18649,7 +18702,7 @@
       "download": "https://github.com/wuliao00/PriceLens/releases/download/v2.9.1/PriceLens-2.9.1.apk",
       "size": 3689348,
       "sha256": "aa7c76fa5ff2e2d4dc711ddf0c7ecb93e3f7d78b1e2cad8751e2a80e1de04991",
-      "downloadCount": 155,
+      "downloadCount": 156,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -18781,13 +18834,284 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 249,
+      "downloadCount": 265,
       "minSdkVersion": 26,
       "targetSdkVersion": 34
     },
     "variants": [],
     "publisherMetadataMatched": false,
     "githubStars": 26
+  },
+  {
+    "name": "RawS Music",
+    "shortDescription": "RawS Music 以本地曲库为中心，把多维度分类、带注音的动态歌词、音频输出与 DSP 调节放在同一个应用中。可以用简洁的列表浏览收藏，也可以开启封面取色、流光背景与液态玻璃，打造自己的播放界面。",
+    "longDescription": "RawS Music 以本地曲库为中心，把多维度分类、带注音的动态歌词、音频输出与 DSP 调节放在同一个应用中。可以用简洁的列表浏览收藏，也可以开启封面取色、流光背景与液态玻璃，打造自己的播放界面。\n\n截图来自实际应用，使用了自定义字体与外观参数；完整设置长截图见[画廊](docs/screenshots/README.md)。封面及音乐内容的权利属于各自权利人。\n\n详细格式、适用条件与功能边界见[功能说明](docs/FEATURES.md)。\n\n1. 从 [Releases](https://github.com/QFDY-GZC/RawS-Music/releases/latest) 下载稳定 APK。当前发行包适用于 **Android 7.0 / API 24 及以上、arm64-v8a** 设备。\n\n2. 授予音频或所选文件夹的访问权限，扫描本地音乐；也可以按需配置 WebDAV。\n\n3. 在“播放与输出”选择音频路径，在“音频效果”和“外观主题”调整听感与界面。\n\n4. 使用超级岛等系统集成功能前，按应用提示配置 ROM 所需权限；部分适配需要 Shizuku。它们不是所有 Android 系统通用的能力。\n\n高采样率、Native DSD 与 USB 硬件音量取决于设备和 DAC。严格 bit-perfect 模式会绕过可能改变音频数据的处理；转换格式、提高采样率或位深不会提升源文件原本的音质。AI 工具可能需要额外下载模型，效果和速度受设备限制。\n\n`Android` / `Kotlin` / `Jetpack Compose` 描述平台与技术栈；`local music` / `lyrics` 描述主要使用场景；`DSD` / `SACD` / `DSP` 描述音频能力，具体支持条件见功能说明。\n\n徽章、访问计数及趋势图由第三方服务生成，服务不可用时不影响应用使用。\n\n本仓库主项目采用 [Apache-2.0](LICENSE)，第三方组件保留各自许可。**完整 USB 独占播放核心目前未包含在公开仓库中**；发行 APK 与公开源码的可构建范围有区别，请先阅读[构建说明](docs/BUILDING.md)。\n\n再分发应遵守许可证：提供许可证副本，保留相关版权和 NOTICE 声明，在修改文件中显著说明改动，并遵守所包含第三方组件的许可。不得把来源说明用作冒充官方身份的依据。改名、使用独立包名/签名、提供自己的反馈入口是维护建议；本声明不增加与 Apache-2.0 冲突的限制。完整说明及声明模板见 [FORK_POLICY.md](FORK_POLICY.md)。",
+    "changelog": "# RawS Music 1.1.0\n\n## 新增\n- 新增「流变」播放页，支持动态艺术字、自动分镜及双语歌词。\n- 新增「拾音 · 黑胶」播放页，支持 3D 黑胶唱机、机械换碟、唱臂交互、渐变音量指示灯及音频链路显示。\n- 新增艺术家头像文件夹，支持批量匹配本地头像。\n- 搜索结果支持跨分类长按多选及批量操作。\n- 新增长按歌曲信息复制开关。\n- 网络设备管理新增删除设备功能。\n- 新增 OPPO Enco X4、OnePlus Buds Pro 4、OnePlus Buds Clip 硬件 DSP 适配。\n\n## 优化\n- 优化列表拉伸、回弹手感及大封面联动效果。\n- 优化搜索多选菜单布局及返回手势。\n- 优化网络设备添加与管理的操作逻辑。\n- 优化 PCM 转 DSD 的调制余量及峰值控制。\n- 优化横屏侧栏标签切换动画。\n\n## 修复\n- 修复 Android 9 启动及进入音乐库时闪退的问题。\n- 修复横屏切换标签时页面残留、文字及封面重叠的问题。[#11](https://github.com/QFDY-GZC/RawS-Music/issues/11)\n- 修复列表尚未回弹完成时再次拖动出现跳变的问题。\n- 修复大封面短列表滑动时闪帧的问题。\n- 修复搜索多选弹窗无法正常返回关闭的问题。\n- 修复网络设备播放偏好不生效及图标不同步的问题。\n- 修复多声道音频被虚拟环绕重复混音的问题，仅对立体声音源启用。",
+    "icon": "https://raw.githubusercontent.com/QFDY-GZC/RawS-Music/7694fc4d656bf2ea03bee5c6d8a719fbceb6b529/app/src/main/res/drawable/ic_launcher_foreground.png",
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "README",
+      "shortDescription": "README",
+      "longDescription": "README",
+      "icon": "repository asset",
+      "changelog": "GitHub Release"
+    },
+    "package": "com.rawsmusic",
+    "repository": "QFDY-GZC/RawS-Music",
+    "sourceType": "open_source",
+    "license": "Apache-2.0",
+    "shizukuRole": "mandatory",
+    "evidence": {
+      "sourceCalls": [
+        "app/src/main/kotlin/com/rawsmusic/lyric/XiaomiXmsfNetworkHelper.kt"
+      ],
+      "sourceManifest": [
+        "Shizuku legacy permission",
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [],
+      "otherEngines": {},
+      "dexComplete": true,
+      "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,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",
+    "releaseTag": "v1.1.0",
+    "version": "1.1.0",
+    "versionName": "1.1.0",
+    "versionCode": "193",
+    "releaseUrl": "https://github.com/QFDY-GZC/RawS-Music/releases/tag/v1.1.0",
+    "publishedAt": "2026-12-14T14:42:52Z",
+    "apk": {
+      "name": "RawSMusic-1.1.0-arm64-v8a.apk",
+      "id": 880137824,
+      "download": "https://github.com/QFDY-GZC/RawS-Music/releases/download/v1.1.0/RawSMusic-1.1.0-arm64-v8a.apk",
+      "size": 21373669,
+      "sha256": "cb6409418004fe15035b28c5ecd004a76f1fc15f7f85eba6209d998ff603e8c0",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "0df4a4515498b069a8464f986e434dd419ee7cf90fd3a4d528ab4f2d5eb38389"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_COARSE_LOCATION"
+        },
+        {
+          "name": "android.permission.ACCESS_LOCAL_NETWORK"
+        },
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.BLUETOOTH",
+          "maxSdk": 30
+        },
+        {
+          "name": "android.permission.BLUETOOTH_ADMIN",
+          "maxSdk": 30
+        },
+        {
+          "name": "android.permission.BLUETOOTH_CONNECT"
+        },
+        {
+          "name": "android.permission.BLUETOOTH_SCAN"
+        },
+        {
+          "name": "android.permission.CAMERA"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_CAMERA"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+        },
+        {
+          "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.READ_EXTERNAL_STORAGE",
+          "maxSdk": 32
+        },
+        {
+          "name": "android.permission.READ_MEDIA_AUDIO"
+        },
+        {
+          "name": "android.permission.READ_PHONE_STATE"
+        },
+        {
+          "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "android.permission.VIBRATE"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+          "maxSdk": 29
+        },
+        {
+          "name": "com.rawsmusic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 24,
+      "targetSdkVersion": 37,
+      "downloadCount": 84
+    },
+    "variants": [
+      {
+        "name": "RawSMusic-1.1.0-armeabi-v7a.apk",
+        "id": 880137822,
+        "download": "https://github.com/QFDY-GZC/RawS-Music/releases/download/v1.1.0/RawSMusic-1.1.0-armeabi-v7a.apk",
+        "size": 21000903,
+        "sha256": "3aee98c8623ee3cd433b6c19643bc24c9e0332b93527aa7b8d37f92c288ca715",
+        "versionCode": "193",
+        "versionName": "1.1.0",
+        "signatureStatus": "verified",
+        "signerSha256Set": [
+          "0df4a4515498b069a8464f986e434dd419ee7cf90fd3a4d528ab4f2d5eb38389"
+        ],
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_COARSE_LOCATION"
+          },
+          {
+            "name": "android.permission.ACCESS_LOCAL_NETWORK"
+          },
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.BLUETOOTH",
+            "maxSdk": 30
+          },
+          {
+            "name": "android.permission.BLUETOOTH_ADMIN",
+            "maxSdk": 30
+          },
+          {
+            "name": "android.permission.BLUETOOTH_CONNECT"
+          },
+          {
+            "name": "android.permission.BLUETOOTH_SCAN"
+          },
+          {
+            "name": "android.permission.CAMERA"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_CAMERA"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.READ_EXTERNAL_STORAGE",
+            "maxSdk": 32
+          },
+          {
+            "name": "android.permission.READ_MEDIA_AUDIO"
+          },
+          {
+            "name": "android.permission.READ_PHONE_STATE"
+          },
+          {
+            "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.SYSTEM_ALERT_WINDOW"
+          },
+          {
+            "name": "android.permission.VIBRATE"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+            "maxSdk": 29
+          },
+          {
+            "name": "com.rawsmusic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 24,
+        "targetSdkVersion": 37,
+        "downloadCount": 5
+      }
+    ],
+    "publisherMetadataMatched": false,
+    "githubStars": 130
   },
   {
     "name": "Redirect Guard",
@@ -19687,7 +20011,55 @@
       "download": "https://github.com/everythingfreee/MediaRescue/releases/download/v1.0.9/app-release.apk",
       "size": 73488882,
       "sha256": "fb9aec12b4c2e45bf06d112218483f981b4038475b134e7bd9b6d781eea28b93",
-      "downloadCount": 962
+      "downloadCount": 964,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.READ_EXTERNAL_STORAGE",
+          "maxSdk": 32
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "android.permission.VIBRATE"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+          "maxSdk": 29
+        },
+        {
+          "name": "com.google.android.c2dm.permission.RECEIVE"
+        },
+        {
+          "name": "com.shaheer.mediarescue.mediarescue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 24,
+      "targetSdkVersion": 36
     },
     "variants": [
       {
@@ -19698,7 +20070,7 @@
         "sha256": "6d12e605b9f80159c8a1d24ed997de03cefafdee5765db06bb435803689473e9",
         "versionCode": "10",
         "versionName": "1.0.9",
-        "downloadCount": 233
+        "downloadCount": 235
       }
     ],
     "publisherMetadataMatched": false,
@@ -20364,7 +20736,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 131
+      "downloadCount": 137
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -21380,7 +21752,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 169
+      "downloadCount": 194
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -21829,7 +22201,7 @@
       "download": "https://github.com/Foxnet-Lab/GhostPad/releases/download/v3.2/GhostPad-3.2.apk",
       "size": 11541959,
       "sha256": "f3a3382f95002097a9889ce904403b72f6357c750827d09599ffaf982a479090",
-      "downloadCount": 62,
+      "downloadCount": 65,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_FINE_LOCATION",
@@ -21943,7 +22315,7 @@
       "signerSha256Set": [
         "59cd1e58ef69d9eb587065661777c60d293f996cb3b03bc3655ed4cb965cd29c"
       ],
-      "downloadCount": 139,
+      "downloadCount": 143,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -22018,7 +22390,7 @@
       "download": "https://github.com/HeshamNoaman/VoLTEEnabler/releases/download/v1.1.0/app-release.apk",
       "size": 10845121,
       "sha256": "3e3d6883ad198ae6cb552f3b82f8c636ede9c4dd4046e02294ca90060a761fae",
-      "downloadCount": 713,
+      "downloadCount": 718,
       "manifestPermissions": [
         {
           "name": "android.permission.QUERY_ALL_PACKAGES"
@@ -22487,7 +22859,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 461
+      "downloadCount": 697
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -22956,7 +23328,56 @@
         "sha256": "74aaeff74626d11444dc787ec190fb9b833c4aa599c3cfb8f427d39cf3bf7036",
         "versionCode": "12",
         "versionName": "2.6",
-        "downloadCount": 147
+        "downloadCount": 147,
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ADD_ALWAYS_UNLOCKED_DISPLAY"
+          },
+          {
+            "name": "android.permission.ADD_TRUSTED_DISPLAY"
+          },
+          {
+            "name": "android.permission.CAPTURE_SECURE_VIDEO_OUTPUT"
+          },
+          {
+            "name": "android.permission.CAPTURE_VIDEO_OUTPUT"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.SYSTEM_ALERT_WINDOW"
+          },
+          {
+            "name": "android.permission.VIBRATE"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "com.xjyzs.operator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 29,
+        "targetSdkVersion": 37
       },
       {
         "name": "app-arm64Minsdk35-release.apk",
@@ -22966,7 +23387,56 @@
         "sha256": "a80005b10478766063808719cb2bf5f964dab76d95557dd025d7b120d4ef58fc",
         "versionCode": "12",
         "versionName": "2.6",
-        "downloadCount": 120
+        "downloadCount": 120,
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ADD_ALWAYS_UNLOCKED_DISPLAY"
+          },
+          {
+            "name": "android.permission.ADD_TRUSTED_DISPLAY"
+          },
+          {
+            "name": "android.permission.CAPTURE_SECURE_VIDEO_OUTPUT"
+          },
+          {
+            "name": "android.permission.CAPTURE_VIDEO_OUTPUT"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.SYSTEM_ALERT_WINDOW"
+          },
+          {
+            "name": "android.permission.VIBRATE"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "com.xjyzs.operator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 35,
+        "targetSdkVersion": 37
       },
       {
         "name": "app-universal-release.apk",
@@ -23337,7 +23807,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 3132
+    "githubStars": 3141
   },
   {
     "name": "Quick Settings Actions",
@@ -23594,7 +24064,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 773
+      "downloadCount": 775
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -24534,7 +25004,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 35,
-      "downloadCount": 34
+      "downloadCount": 37
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -24588,7 +25058,7 @@
       "download": "https://github.com/cicerothoma/memhogs-android/releases/download/v0.3.0/memhogs-0.3.0.apk",
       "size": 1275893,
       "sha256": "584a70a9a2430b2489d5fe8cf6af513cfc77b0efd5315aa2754eb41d779df32f",
-      "downloadCount": 11777,
+      "downloadCount": 11808,
       "manifestPermissions": [
         {
           "name": "android.permission.QUERY_ALL_PACKAGES"
@@ -25097,7 +25567,7 @@
       "download": "https://github.com/KoukeNeko/EssentialKeyTools/releases/download/v1.0.18/EssentialKeyTools-v1.0.18.apk",
       "size": 2701908,
       "sha256": "76825306409229d66f92de19373036cb83b5680d5016a1d2ea899b44959c4d70",
-      "downloadCount": 1081,
+      "downloadCount": 1088,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NOTIFICATION_POLICY"
@@ -25123,6 +25593,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 38
   },
   {
@@ -25694,7 +26165,7 @@
         "sha256": "a573ff451c892d7935becffd462274c7c289cd6bc1a147a298e3632a7e6ba72c",
         "versionCode": "7",
         "versionName": "1.5.0",
-        "downloadCount": 342
+        "downloadCount": 346
       }
     ],
     "publisherMetadataMatched": false,
@@ -26489,8 +26960,8 @@
     "name": "UltraGit Uploader",
     "shortDescription": "UltraGit Uploader is an open-source Android client for pushing archives, APKs, ISO images and",
     "longDescription": "UltraGit Uploader is an open-source Android client for pushing archives, APKs, ISO images and\n\nproject bundles to GitHub **without unpacking or modifying them**. Files that exceed GitHub's\n\nper-asset limit are split into parts with a SHA-256 manifest, uploaded as release assets and can be\n\nreassembled byte-for-byte later — on the phone itself, or with any script that reads the manifest.\n\nThe app is a queue manager, not a single \"upload\" button: strategies, part sizes, parallelism,\n\nretries, bandwidth caps and verification are all explicit and visible.\n\nBeing explicit here is more useful than a feature list:\n\nNot verified here, because it needs hardware or a special repository:\n\ninstrumented UI test was run in this environment).\n\nlive test, and nothing is buffered in RAM, but a 5–50 GB run has not been executed end-to-end.\n\nWhat *is* measured: a **4 GiB** file split, hashed part by part and reassembled under a **256 MB**\n\nheap with **18 MB** peak usage (`LargeFileStreamingTest`, 109 s), so memory cost does not grow with",
-    "changelog": "# UltraGit Uploader 2.0.7 — واجهة مُعاد بناؤها\n\nالإصدار السابق كان يُرقّع الواجهة شاشةً بشاشة، فتراكمت الأخطاء: نصوص تحت شريط الحالة، شريط تنقل\nتحت شريط الإيماءات، لوحة المفاتيح تغطي حقول الوجهة، ولوحة المعلومات تكرّر عنوانها ثلاث مرات.\nهذا الإصدار يعيد بناء الهيكل بدل تعديله، وكل سبب مكتوب في `docs/ui-audit.md`.\n\n## المُصلَح\n\n- **لا شيء يُرسم تحت أشرطة النظام.** `enableEdgeToEdge()` سياسة وحيدة: الترويسة تدفع inset شريط\n  الحالة، وشريط التنقل يدفع inset شريط التنقل، و`Scaffold` لا يضيف شيئاً، و`NavHost` يستهلكها\n  ويضيف المنطقة الآمنة الأفقية (نتوءات الوضع الأفقي).\n- **لوحة المفاتيح لا تغطي ما تكتبه.** `imePadding()` على قوائم Files وRepos وSettings، وداخل كل\n  حوار، مع تمرير عندما يكون الحوار أطول من المساحة المتبقية.\n- **لوحة المعلومات بلا تكرار.** ترويسة واحدة بدل ثلاث، أربع بطاقات إحصاء بارتفاع موحّد فتنتظم\n  الأرقام، وميزانية GitHub API أصبحت مقياساً بعنوان وشريط ووقت تجديد بدل `4962 / 5000` عارية،\n  وحُذفت 64dp من الفراغ في نهاية القائمة.\n- **الشرائح تلتف بدل أن تخرج عن الحافة** (حجم الجزء، حد السرعة، المحاولات، الانتظار، السمة، اللغة،\n  استراتيجية الرفع، مرشّحات الطابور) — كان الخيار الأخير غير قابل للوصول، وأسوأها في RTL.\n- **Repositories يعرض زر تسجيل دخول حقيقياً** بدل نص ميت.\n- Files لم يعد يقول «لا ملفات» مرتين، وزر الحساب هدفه 48dp.\n- الأسهم وأيقونات الملفات `AutoMirrored` فتنقلب مع اللغة.\n\n## المُضاف\n\n- `ui/theme/Dimens.kt`: مقياس واحد للمسافات والأنصاف والأحجام، وسقف عرض 720dp للأجهزة اللوحية\n  والوضع الأفقي (المحتوى يتوسّط بدل أن يتمدّد).\n- قواعد تكيّف: الترويسة تُخفي سطرها الثاني وتقصّر زر الحساب تحت 360dp أو عند خط 200%، شبكة\n  المعلومات تصبح عموداً واحداً، بطاقة النقل الرئيسية تتكدّس، وشريط التنقل يصبح أيقونات فقط (مع\n  إبقاء أوصافها لقارئ الشاشة) عندما لا تتّسع خمس تسميات.\n- `ShellInsetsTest` و`ShellTest` و`UiGalleryTest` وهدفان جديدان في `ScreenshotTest` (320dp،\n  أفقي). 166 اختبار JVM، 0 فشل.\n- `docs/ui-audit.md`: تدقيق كل شاشة — العَرَض، السبب، ومعايير القبول.\n\n## المحذوف\n\n- `ui/AppBottomBar.kt` الذي لم يستخدمه أي شاشة بعد استبداله بشريط التنقل العائم.\n\n## الملفات\n\n| الملف | الحجم | SHA-256 |\n| --- | --- | --- |\n| `UltraGit-Uploader-2.0.7-release.apk` (موقّع) | 13 MB | `3bb5b5deebbaa814d0d5d6f2971bac57e7a250168e3ad5a2b84176c50799df49` |\n| `UltraGit-Uploader-2.0.7-debug.apk` | 20 MB | `19681168022a1d27c5af5dbd4bea3130fbeda64a3ffbdaaac7e444bd51839444` |\n| `ultragit-uploader-2.0.7-source.tar.gz` | 14 MB | `ff9c3fb6dbc0a21932c6425dab8d51db6bf5d0549f832a7459de922cfb3fe07f` |\n\nالتحقق: `sha256sum -c SHA256SUMS`.\n\n**يُثبَّت فوق 2.0.6** (نفس مفتاح التوقيع، versionCode 30). الحد الأدنى Android 7 (API 24).",
-    "icon": "https://raw.githubusercontent.com/write2mustaf-cpu/ultragit-uploader/3f493bc70db9ec2081571b6155d35f4262ee546f/app/src/main/res/drawable-hdpi/ic_launcher_foreground.png",
+    "changelog": "> هذا الوصف كتبه وكيل ذكاء اصطناعي (OpenHands) نيابة عن صاحب المشروع.\n\n## 2.2.1 — ثلاث ثقوب وجدتها الاختبارات الناقصة\n\nهذه النسخة لا تضيف ميزة جديدة، بل تُصلح ثلاثة أشياء كان يمكن أن تؤذي المستخدم في المساعد الذكي.\n\n**انهيار بدل بطاقة خطأ.** مزوّد خلف وسيط قد يرد 200 بصفحة HTML أو بنصف جسم JSON. كان المُحلّل يرمي\n`JsonDecodingException` خارج معالج `AiException`، فتخرج من الـ coroutine وتُسقط التطبيق كله. الآن كل\nردّ غير مقروء يصبح `BAD_RESPONSE` مع السبب — للردود وقوائم الموديلات على السواء.\n\n**مفتاح يبدو محفوظاً ولا يعمل.** `hasKey` كان يفحص وجود البلوب فقط، فمفتاح شُفّر بمفتاح Keystore ضاع\n(استعادة نسخة احتياطية أو مسح بيانات الاعتماد) كان يظهر «محفوظ» ثم يفشل في كل نداء. الآن يفك التشفير\nليجيب، ويحذف البلوب الذي لا يُقرأ.\n\n**اعتذار الموديل كان قابلاً للحفظ كأنه تعديل.** أحياناً يرد الموديل باعتذار أو بملف مبتور بدل التعديل،\nفتظهر بطاقة الفرق كأنها حذف ضخم دون تحذير. الآن أي إعادة كتابة تحذف معظم الملف تحمل تحذيراً صريحاً\nفوق زر الحفظ.\n\n**إضافات صغيرة:** اختيار أي ملف تريد استشارته (لا الأول فقط)، وزر «استشر المساعد» بجانب «طريقة الرفع»\nفي تبويب الملفات، واختبار `UploadWatchdogTest` لم يعد يتسابق مع استهلاك التطبيق نفسه للمؤشر عند الإقلاع.\n\n### ما تم التحقق منه\n- 249 اختباراً، 0 فشل، 6 متجاوزة. أُعيد تشغيل اختبار الـ watchdog ثلاث مرات متتالية بـ`--rerun-tasks`.\n- لقطة شاشة جديدة `16-files-strategy.png` من شجرة Compose الحقيقية تُظهر الزر في مكانه.\n- APK موقّع بنفس الشهادة `a27c425a…`، versionCode 37.\n\n### ما لم يُختبر بعد\n- لا يزال لا يوجد نداء حقيقي لمزوّد بمفتاح حقيقي في بيئة البناء؛ الشكل والرؤوس والتحليل مثبتة مقابل\n  خادم HTTP وهمي، و«اختبار الاتصال» في الشاشة هو ما يؤكده على جهازك.",
+    "icon": "https://raw.githubusercontent.com/write2mustaf-cpu/ultragit-uploader/e99247c0b505159ef29370c394a8b649dd420fbb/app/src/main/res/drawable-hdpi/ic_launcher_foreground.png",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -26526,18 +26997,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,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",
-    "releaseTag": "v2.0.7",
-    "version": "2.0.7",
-    "versionName": "2.0.7",
-    "versionCode": "30",
-    "releaseUrl": "https://github.com/write2mustaf-cpu/ultragit-uploader/releases/tag/v2.0.7",
-    "publishedAt": "2026-12-16T09:47:35Z",
+    "releaseTag": "v2.2.1",
+    "version": "2.2.1",
+    "versionName": "2.2.1",
+    "versionCode": "37",
+    "releaseUrl": "https://github.com/write2mustaf-cpu/ultragit-uploader/releases/tag/v2.2.1",
+    "publishedAt": "2026-12-17T06:38:43Z",
     "apk": {
-      "name": "UltraGit-Uploader-2.0.7-release.apk",
-      "id": 889757933,
-      "download": "https://github.com/write2mustaf-cpu/ultragit-uploader/releases/download/v2.0.7/UltraGit-Uploader-2.0.7-release.apk",
-      "size": 13327094,
-      "sha256": "3bb5b5deebbaa814d0d5d6f2971bac57e7a250168e3ad5a2b84176c50799df49",
+      "name": "UltraGit-Uploader-2.2.1-release.apk",
+      "id": 894415917,
+      "download": "https://github.com/write2mustaf-cpu/ultragit-uploader/releases/download/v2.2.1/UltraGit-Uploader-2.2.1-release.apk",
+      "size": 13412158,
+      "sha256": "efbc6a59a31741764af636d59185863cef9552f3d720273614eb76ff7d9db12b",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "a27c425a8fdb9b2cd0aa9dff22ff8f7b7448c745aab86417c719bd34f3c4dea9"
@@ -26573,7 +27044,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 5
+      "downloadCount": 3
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -26629,7 +27100,7 @@
       "download": "https://github.com/fleurdeur/Vanta/releases/download/v1.2.0/VANTA-1.2.0-release.apk",
       "size": 2767067,
       "sha256": "c91c0fcd04998e9c43dcca6b9992aa53582c7fb90e413b97b584890b273b34e3",
-      "downloadCount": 225,
+      "downloadCount": 234,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -26814,7 +27285,7 @@
       "download": "https://github.com/daisukiKaffuChino/RebootNya/releases/download/1.9.0/RebootNya_1.9.0.apk",
       "size": 3008763,
       "sha256": "f7042f8a203360e01d586b422cbd2388bad77982721a88dab4343234060ce79b",
-      "downloadCount": 10951,
+      "downloadCount": 10976,
       "manifestPermissions": [
         {
           "name": "github.daisukikaffuchino.rebootnya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -27077,7 +27548,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 1
+      "downloadCount": 2
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -27204,7 +27675,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 39
+      "downloadCount": 45
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -27583,7 +28054,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 808
+      "downloadCount": 955
     },
     "variants": [
       {
@@ -27666,7 +28137,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 105
+        "downloadCount": 119
       }
     ],
     "publisherMetadataMatched": false,
@@ -28481,7 +28952,59 @@
         "signerSha256Set": [
           "53a1ee8e69a05a6c6cdd9ac8db4a9e2ba1433574135394ece2a505318948093b"
         ],
-        "downloadCount": 65
+        "downloadCount": 65,
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_LOCAL_NETWORK"
+          },
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.ACCESS_WIFI_STATE"
+          },
+          {
+            "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.PACKAGE_USAGE_STATS"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.QUERY_ALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "android.permission.WRITE_SECURE_SETTINGS"
+          },
+          {
+            "name": "io.github.barqallayl.burkan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          }
+        ],
+        "minSdkVersion": 33,
+        "targetSdkVersion": 37
       },
       {
         "name": "Burkan-1.2.0-x86_64.apk",
@@ -28807,8 +29330,8 @@
     "name": "Freefall",
     "shortDescription": "Use OpenAI Skydive by voice with Shizuku and on-screen annotations",
     "longDescription": "Ask Skydive to point out a control, set a timer or draw an explanation over the app you’re using. Freefall runs directly on your Android device. Tap through the drawings and use the floating controls to mute the microphone, hide annotations or stop the session.\n\nFreefall is an unofficial open-source client. You need a ChatGPT account with Skydive access, Shizuku or local Portal for screen capture and control, and permission to display over other apps.\n\nLive sessions share your screen and enabled microphone with OpenAI, can interact with signed-in apps and use account quota. Close sensitive apps before connecting.",
-    "changelog": "* Added: X11 RandR display selection (`--list-displays`, `--monitors`), unified display geometry with fail-closed input guards and layout-change teardown, and click-through floating reply captions.\n* Added: Opt-in X11 bar pinning (Keep on top) and cross-platform Save bar defaults in Settings.\n* ...see CHANGELOG.md for the rest.",
-    "icon": "https://raw.githubusercontent.com/colonelpanic8/freefall/8a666efcc3a1844f5a2edfe9b27e40c6671b64e3/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "changelog": "* Fixed: Windows `computer.hold` and `computer.release` now accept the `character` field, track held keys so repeated holds and single-key releases work, keep `button` holds separate from arrow keys, and release held keys on errors and session reset.",
+    "icon": "https://raw.githubusercontent.com/colonelpanic8/freefall/b3fd82fb309a49c66202992eadacea4a610fe633/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -28826,7 +29349,7 @@
       }
     },
     "screenshots": [
-      "https://raw.githubusercontent.com/colonelpanic8/freefall/8a666efcc3a1844f5a2edfe9b27e40c6671b64e3/fastlane/metadata/android/en-US/images/phoneScreenshots/01-ink.png"
+      "https://raw.githubusercontent.com/colonelpanic8/freefall/b3fd82fb309a49c66202992eadacea4a610fe633/fastlane/metadata/android/en-US/images/phoneScreenshots/01-ink.png"
     ],
     "package": "io.github.colonelpanic8.freefall",
     "repository": "colonelpanic8/freefall",
@@ -28845,26 +29368,26 @@
         "Shizuku legacy permission"
       ],
       "dexCalls": [
-        "Lio/github/colonelpanic8/freefall/control/ShizukuControlHost;->requestPermission",
-        "Lio/github/colonelpanic8/freefall/control/ShizukuControlHost;->requireService"
+        "Lio/github/colonelpanic8/freefall/control/AndroidShizukuBridge;->bindUserService",
+        "Lio/github/colonelpanic8/freefall/control/AndroidShizukuBridge;->requestPermission"
       ],
       "otherEngines": {},
       "dexComplete": true,
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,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",
-    "releaseTag": "v0.7.0",
-    "version": "0.7.0",
-    "versionName": "0.7.0",
-    "versionCode": "7000",
-    "releaseUrl": "https://github.com/colonelpanic8/freefall/releases/tag/v0.7.0",
-    "publishedAt": "2026-12-16T12:41:19Z",
+    "releaseTag": "v0.12.1",
+    "version": "0.12.1",
+    "versionName": "0.12.1",
+    "versionCode": "12001",
+    "releaseUrl": "https://github.com/colonelpanic8/freefall/releases/tag/v0.12.1",
+    "publishedAt": "2026-12-17T06:54:53Z",
     "apk": {
       "name": "freefall.apk",
-      "id": 890424327,
-      "download": "https://github.com/colonelpanic8/freefall/releases/download/v0.7.0/freefall.apk",
-      "size": 58831056,
-      "sha256": "27d5b400c3884335b9c5339656f33fb4e044a4f4fe0f0daea4f263c4d3cd8e2d",
+      "id": 894473989,
+      "download": "https://github.com/colonelpanic8/freefall/releases/download/v0.12.1/freefall.apk",
+      "size": 58930388,
+      "sha256": "b6ec8105d96015aef69add3561c0df96b5379a0f094362111ea43bd34e362dae",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "d14f3a7305168a939fd0a110cbb334fe56953cfb188920738f60f01ea73866ec"
@@ -28898,6 +29421,9 @@
           "name": "android.permission.SYSTEM_ALERT_WINDOW"
         },
         {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
           "name": "io.github.colonelpanic8.freefall.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         },
         {
@@ -28906,11 +29432,11 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 37,
-      "downloadCount": 14
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 130
+    "githubStars": 142
   },
   {
     "name": "tempest",
@@ -29175,7 +29701,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 12
+      "downloadCount": 19
     },
     "variants": [
       {
@@ -29232,7 +29758,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 6
+        "downloadCount": 9
       },
       {
         "name": "app-x86_64-release.apk",
@@ -29288,7 +29814,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 6
+        "downloadCount": 9
       }
     ],
     "publisherMetadataMatched": false,
@@ -29602,7 +30128,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 1215
+    "githubStars": 1216
   },
   {
     "name": "Myna Call Recorder",
@@ -29827,6 +30353,90 @@
     "githubStars": 5
   },
   {
+    "name": "AnyScan CSV",
+    "shortDescription": "AnyScan CSV is a GNOME desktop app (GTK 4 + libadwaita) for the CSV recordings the",
+    "longDescription": "AnyScan CSV is a GNOME desktop app (GTK 4 + libadwaita) for the CSV recordings the\n\nphone and every recording you saved is copied to your computer by itself. Then you can see\n\nthe details and simple hints, chart it, read the raw data, export it as a readable CSV, Excel,\n\ntext summary, picture or ZIP, and share it from the computer or straight from the phone.\n\nAnyscan+ saves each recording (Live Data › Custom › Data recording › Save) to\n\n`Android/data/com.xtooltech.ANYMOBIL/files/Diagnosis/CSVRecords/`. Since Android 11, other\n\nphone apps (file managers, WhatsApp, mail) are not allowed into `Android/data`, so on the phone\n\nthe files are hard to find, share or open. Inside, the timestamps are epoch milliseconds and the\n\nheaders look like `Item--unit`.\n\nUSB debugging (adb) can still read that folder. AnyScan CSV uses it to copy the recordings, then\n\nmakes them easy to read and send.\n\n`~/Documents/AnyScan Recordings` within seconds, and a notification says so. A small background",
+    "changelog": "More useful readings, on the desktop and on Android:\n- **Engine phases**: each recording is split into idle, above idle and engine off (from RPM). The\n  overview, the `show` output and the PDF report compare idle with above idle per item\n  (`--phase idle|raised|off` for `stats` and `data`).\n- **New hints**:\n  - fuel-system status `CL-Fault` / `OL-Fault`: the ECU itself reports an O2-feedback fault;\n  - a front O2 sensor sitting at its resting voltage at idle while switching above idle (the\n    P0134 \"no activity\" pattern);\n  - short-term trim stuck at its ±20–25 % limit;\n  - long-term trim exactly 0 (the learned values were reset);\n  - idle speed judged on steady idle only.\n- **Car names by themselves**: the VIN the Anyscan app read in the same session (its VIN scans and\n  saved reports) names each recording. This is checked against the recording's make, and the\n  app never guesses between two cars. Recordings inside a session of a known car get its name,\n  and naming a car once names every recording with that VIN.\n- **Anyscan PDF reports** saved on the phone are copied too: Menu › Anyscan reports\n  (`anyscan-csv reports`; Reports screen on Android).\n- **PDF report export**: details, hints, an item table (with idle and above-idle averages) and the\n  chart, ready to send to a mechanic. Available in Save, Share, Email and ZIP.\n- **Comparison with the previous recording of the same car** in the overview.\n- `-i` understands short names: `o2`, `rpm`, `stft`, `ltft`, `trim`, `map`, `maf`, `coolant`,\n  `iat`, `throttle`, `battery`, `speed`, `load`, `status`.\n- No duplicate files in the phone's `Download/AnyScan`. The laptop leaves those copies to the\n  Android app when it is installed, and the Android app copies only recordings made after its\n  first sync.\n\n\n### Install\n- Debian 13 / Ubuntu 24.04+ : download the `.deb` below, then `sudo apt install ./anyscan-csv_*_all.deb`\n- Any distro: download the `.tar.gz`, unpack it, run `bash install.sh`\n\nSee the [README](https://github.com/LELL0/anyscan-csv#readme) for phone setup.",
+    "icon": null,
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "README",
+      "shortDescription": "README",
+      "longDescription": "README",
+      "changelog": "GitHub Release"
+    },
+    "package": "io.github.lell0.anyscancsv",
+    "repository": "LELL0/anyscan-csv",
+    "sourceType": "open_source",
+    "license": "MIT",
+    "shizukuRole": "mandatory",
+    "evidence": {
+      "sourceCalls": [
+        "android/app/src/main/java/io/github/lell0/anyscancsv/Access.kt",
+        "android/app/src/main/java/io/github/lell0/anyscancsv/MainActivity.kt"
+      ],
+      "sourceManifest": [
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [],
+      "otherEngines": {},
+      "dexComplete": true,
+      "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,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",
+    "releaseTag": "v1.3.0",
+    "version": "1.3.0",
+    "versionName": "1.3.0",
+    "versionCode": "10300",
+    "releaseUrl": "https://github.com/LELL0/anyscan-csv/releases/tag/v1.3.0",
+    "publishedAt": "2026-11-29T01:12:14Z",
+    "apk": {
+      "name": "anyscan-csv-1.3.0.apk",
+      "id": 806613099,
+      "download": "https://github.com/LELL0/anyscan-csv/releases/download/v1.3.0/anyscan-csv-1.3.0.apk",
+      "size": 2526330,
+      "sha256": "fa12eddc1c4d298c77c1c97276fa13a3a9710d6f11e4ba074b3ab0a6e36fe1ff",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "736577bbdbf632131364d44a1e97da531457c3a32109afaf673c5b02b2499658"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "io.github.lell0.anyscancsv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 29,
+      "targetSdkVersion": 35,
+      "downloadCount": 2
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 1
+  },
+  {
     "name": "OpalDesk",
     "shortDescription": "OpalDesk 是面向 Android 手机、平板和外接屏的桌面工作站。它在标准全屏应用任务与独立 VirtualDisplay 上管理窗口，由 OpalDesk 客户端绘制窗口边框、Dock、工作区和任务视图。项目优先使用 Shizuku/Sui、Wireless Debugging 或 ADB 启动 shell 守护进程，不要求常规使用 Root，也不",
     "longDescription": "OpalDesk 是面向 Android 手机、平板和外接屏的桌面工作站。它在标准全屏应用任务与独立 VirtualDisplay 上管理窗口，由 OpalDesk 客户端绘制窗口边框、Dock、工作区和任务视图。项目优先使用 Shizuku/Sui、Wireless Debugging 或 ADB 启动 shell 守护进程，不要求常规使用 Root，也不依赖厂商私有 Freeform 窗口模式。\n\n通过控制中心、设置或 Dock 切换模式。台前调度拥有独立状态和布局策略，复用底层窗口引擎；当前仍需进一步真机验证，任务组布局记忆不等同于跨重启恢复。\n\n主机端 Android 版本与 OpalCast 接收端的 Android 版本要求不同。暂不提供鸿蒙系统专项适配。外接显示器、无线显示、高刷新率、编码器和跨屏输入支持均取决于设备、ROM、连接方式与目标应用。\n\n以下画面来自页面标注的 Xiaomi Pad 8 Pro（Android 17）与 Xiaomi 14 Pro（Android 16），展示本机工作站、跨设备投屏和触控板界面。截图记录的是对应设备与版本，不代表所有机型上的兼容性或性能结果。更多画面见[真机画廊](https://lengsukq.github.io/OpalDesk/overview.html#gallery)。\n\n部分功能可能优先在内测渠道提供，具体可用性以实际发布说明和设备能力为准。具体变化见 [更新日志](CHANGELOG.md)。\n\n1. 从 [GitHub Releases](https://github.com/lengsukq/OpalDesk/releases/latest) 下载 Android 主机 APK 并安装。\n\n2. 打开 OpalDesk，按激活引导启动引擎。已配置 Shizuku/Sui 时优先使用；也可选择设备内 Wireless Debugging 或电脑 ADB。设备重启后通常需要重新激活。\n\n3. 在 OpalDesk 控制台进入桌面工作站，打开应用并通过 Dock、窗口菜单或键盘快捷键管理窗口。\n\n4. 连接另一台接收设备时，让两台设备处于同一局域网，在互联页面选择接收端并确认配对。桌面浏览器也可直接打开 [Web 接收端](https://lengsukq.github.io/OpalDesk/cast/)。\n\n5. 使用 USB-C 外接屏前，确认手机/平板支持有线视频输出；不支持 DP Alt Mode 的接口或扩展坞无法提供独立视频输出。\n\n更多步骤与排障见 [使用指南](docs/USER_GUIDE.md)。\n\n核心工作站不需要无障碍服务，也不使用悬浮标题栏拼接窗口。系统在具体功能启用时可能请求通知、局域网、蓝牙、通知读取、麦克风、摄像头或其他权限。接收端独立应用小窗需要接收设备授予悬浮窗权限；通话控制、通知同步和媒体回传也各自需要相应的可选权限。",
@@ -29987,11 +30597,11 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 37,
-      "downloadCount": 1379
+      "downloadCount": 2244
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 450
+    "githubStars": 456
   },
   {
     "name": "EmuTran",
@@ -30043,7 +30653,7 @@
       "download": "https://github.com/mayusi/EmuTran/releases/download/v0.3.4/EmuTran-v0.3.4.apk",
       "size": 3744622,
       "sha256": "28f1ace58bad39c5db5461561653b894a1b2f5248c20d8800cee44372a7f88e7",
-      "downloadCount": 540,
+      "downloadCount": 542,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -30398,6 +31008,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 75
   },
   {
@@ -30626,6 +31237,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 1
   },
   {
@@ -31054,7 +31666,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 16
+      "downloadCount": 18
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -31354,6 +31966,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 1
   },
   {
@@ -31761,7 +32374,7 @@
       "download": "https://github.com/Khh-vu/wifi-password-manager/releases/download/v1.23/app-release.apk",
       "size": 6003945,
       "sha256": "2d2d1fb4c9e8b998bc0003211bf024a068e71aa486377d292d51fdd2223955f0",
-      "downloadCount": 5327,
+      "downloadCount": 5396,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -32060,7 +32673,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 37,
-      "downloadCount": 175
+      "downloadCount": 190
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -32299,7 +32912,7 @@
       "signerSha256Set": [
         "9923cb88eb0eb38b32862001198676cedfcb6e5fe834d09c7fde27f5a75337ef"
       ],
-      "downloadCount": 214,
+      "downloadCount": 224,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -32523,7 +33136,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 37,
-      "downloadCount": 7013
+      "downloadCount": 7297
     },
     "variants": [
       {
@@ -32648,7 +33261,7 @@
         ],
         "minSdkVersion": 33,
         "targetSdkVersion": 37,
-        "downloadCount": 113
+        "downloadCount": 118
       }
     ],
     "publisherMetadataMatched": false,
@@ -32900,7 +33513,7 @@
       "download": "https://github.com/mostrowski123/homesnap/releases/download/v0.1/HomeSnap-0.1.apk",
       "size": 2163666,
       "sha256": "c00672904961632f20a984c97f268393166b55a10e98da25511c3337ab380c04",
-      "downloadCount": 332,
+      "downloadCount": 338,
       "manifestPermissions": [
         {
           "name": "android.permission.RECEIVE_BOOT_COMPLETED"
@@ -33022,7 +33635,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 36,
-      "downloadCount": 10
+      "downloadCount": 11
     },
     "variants": [
       {
@@ -33155,7 +33768,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 12
+        "downloadCount": 13
       }
     ],
     "publisherMetadataMatched": false,
@@ -33229,7 +33842,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 37,
-      "downloadCount": 14
+      "downloadCount": 15
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -33675,7 +34288,7 @@
       "signerSha256Set": [
         "5633daf36633ccd8f01e1fbaa623adfefeb48afc9f49d5705bc7f5ca82b4d1bd"
       ],
-      "downloadCount": 667
+      "downloadCount": 668
     },
     "variants": [
       {
@@ -33894,7 +34507,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 199
+      "downloadCount": 251
     },
     "variants": [],
     "publisherMetadataMatched": false,
