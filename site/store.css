@@ -419,7 +419,7 @@ dialog{width:100%;max-width:none;max-height:93dvh;margin:auto 0 0;border-radius:
 @media(min-width:701px){.spot-bg{aspect-ratio:auto;height:300px}.spot-body{height:92px;padding-inline:22px}.spot-body h2{font-size:22px}.spot-body .app-icon{width:62px;height:62px}}
 .qn{top:60px;margin-inline:-12px;padding-block:8px}.qn .chip[aria-pressed=true]{border-color:var(--chip-active-line);background:var(--chip-active-surface);color:var(--chip-active-text)}
 .toolbar{background:none;border:0;padding:0;margin:0;display:block}.adv{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px;display:grid;gap:10px;margin-bottom:10px}.adv[hidden]{display:none}.roles{display:flex!important;flex-wrap:wrap;overflow:visible}.filter-row{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}.filter-row select{flex:none;width:100%}
-@media(min-width:701px){.filter-row{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:701px){.filter-row{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .result-line{scroll-margin-top:124px;margin-top:6px}#advBtn.on::after{content:'';width:7px;height:7px;border-radius:50%;background:var(--mint)}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}.grid .pc{flex:none;width:auto}.grid.list{grid-template-columns:1fr;gap:0}
 .pc{direction:inherit}.pc b{text-align:start}.pc small{direction:inherit;text-align:start}
@@ -501,6 +501,7 @@ dialog{width:100%;max-width:none;max-height:93dvh;margin:auto 0 0;border-radius:
  .layout-deck .adv{pointer-events:auto;max-height:calc(100dvh - 145px);overflow:auto;overscroll-behavior:contain;background:var(--adv-surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 28px var(--panel-shadow)}
  .layout-deck .filter-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
  .layout-deck .filter-row select{min-width:0;width:100%;max-width:none}
+ .layout-deck .filter-row select:last-child:nth-child(odd){grid-column:1/-1}
  .shelf-preview.section-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
 }
 /* Independent result rails and a persistent, motion-aware provider carousel. */
