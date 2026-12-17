@@ -238,7 +238,7 @@ function identity(a,modal=false){
   const row=el('div','identity'),icon=appIcon(a,modal),texts=el('div','name-block'),name=el(modal?'h1':'h3','name',a.n),pk=el('bdi','package',a.pk);
   if(modal)name.id='detailTitle';name.dir='auto';pk.dir='ltr';pk.title=a.pk;texts.append(name,pk);row.append(icon,texts);return row;
 }
-function roleText(a){return a.role==='optional'&&a.usageScope.scope==='core'&&Array.isArray(a.usageScope.alternatives)&&a.usageScope.alternatives.length?t('alternative'):labelRole[a.role];}
+function roleText(a){if(a.beta&&a.role==='unclassified')return t('roleUnclassified');return a.role==='optional'&&a.usageScope.scope==='core'&&Array.isArray(a.usageScope.alternatives)&&a.usageScope.alternatives.length?t('alternative'):labelRole[a.role];}
 function publisherBadge(a){
   if(!a.publisherMetadataMatched&&!a.publisherMetadataDeclared)return null;
   const b=el('span','badge publisher-metadata',a.publisherMetadataMatched?t('publisherVerified'):t('publisherDeclared'));
