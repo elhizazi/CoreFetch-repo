@@ -116,3 +116,11 @@ class UnconfirmedDisplayTests(unittest.TestCase):
         row = {'repo': {'name': 'a/b', 'topics': ['shizuku']},
                'workMarker': [[1, 'v1', 2, '', 'x', 1000, 'app.apk']], 'binaryCache': {'2': {'package': 'a.b.app'}}}
         self.assertEqual(list(bot.unconfirmed_entries(row)), [{'package': 'a.b.app', 'releaseTag': 'v1'}])
+
+
+class PriceHintTests(unittest.TestCase):
+    def test_pending_cards_get_detected_price(self):
+        import json
+        html='<script type="application/json" id="cfPendingData">'+json.dumps({'generatedAt':'x','apps':[{'package':'a.b','repository':'o/r'}],'betaApps':[]})+'</script>'
+        out=P.augment(html,{},{'o/r':'iap'})
+        self.assertIn('"detectedPrice":"iap"',out)

@@ -200,7 +200,7 @@ def build(state, apps):
             'unconfirmedApps': hidden[:LIMIT]}
 
 
-def augment(html, lists):
+def augment(html, lists, hints=None):
     match = PAYLOAD.search(html)
     if not match or not match[2].strip():
         return html
@@ -208,14 +208,20 @@ def augment(html, lists):
     pending = {str(a.get('package')) for a in data.get('apps') or [] if isinstance(a, dict)}
     lists = dict(lists, unconfirmedApps=[a for a in lists.get('unconfirmedApps', []) if a['package'] not in pending])
     data.update(lists)
+    for group in ('apps', 'betaApps'):
+        for a in data.get(group) or []:
+            if isinstance(a, dict) and not a.get('detectedPrice') and (hints or {}).get(a.get('repository')) in ('free', 'iap', 'paid'):
+                a['detectedPrice'] = hints[a['repository']]
     safe = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     return html[:match.start(2)] + safe + html[match.end(2):]
 
 
 def augment_files(public, state, apps):
     lists = build(state, apps)
+    hints = {(r.get('repo') or {}).get('name'): (r.get('priceHint') or {}).get('value')
+             for r in (state.get('repos') or {}).values()}
     for name in ('index.html', 'details.html'):
         path = Path(public) / name
         if path.is_file():
-            path.write_text(augment(path.read_text(encoding='utf-8'), lists), encoding='utf-8')
+            path.write_text(augment(path.read_text(encoding='utf-8'), lists, hints), encoding='utf-8')
     return {k: len(v) for k, v in lists.items()}
