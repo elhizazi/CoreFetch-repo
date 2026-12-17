@@ -140,6 +140,8 @@ def unconfirmed(repos, published_packages, published_repos):
                     'githubStars': stars if isinstance(stars, int) and stars >= 0 else 0,
                     'license': _text(info.get('license'), 60), 'shizukuRole': 'unclassified',
                     'sourceType': 'source_unverified', 'unconfirmed': True, 'pendingReview': True}
+            if (row.get('priceHint') or {}).get('value') in ('free', 'iap', 'paid'):
+                item['detectedPrice'] = row['priceHint']['value']
             if TAG.match(tag):
                 item.update(releaseTag=tag, version=tag, releaseUrl=f'https://github.com/{name}/releases/tag/{tag}')
             if isinstance(binary.get('versionName'), str) and binary['versionName'].strip():

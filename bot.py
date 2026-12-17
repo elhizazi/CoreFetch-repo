@@ -1042,6 +1042,39 @@ def unconfirmed_entries(row):
             yield {'package':b['package'],'releaseTag':m[1]}
 
 
+def refresh_price_hints(api,rows,max_repos=150,ttl_days=14):
+    """Detect free/iap/paid from README + descriptions for repos with shown apps. Display data only."""
+    import price_detect
+    now=time.time()
+    due=[]
+    for row in rows:
+        repo=row.get('repo') or {}
+        if not repo.get('name') or not (row.get('apps') or 'shizuku' in (repo.get('topics') or [])):
+            continue
+        old=row.get('priceHint') or {}
+        if now-float(old.get('at') or 0)<ttl_days*86400:
+            continue
+        due.append((bool(row.get('apps')) is False,float(old.get('at') or 0),repo['name'],row))
+    done=0
+    for *_,row in sorted(due,key=lambda r:r[:3]):
+        if done>=max_repos:
+            break
+        api.check()
+        repo=row['repo']
+        try:
+            readme=api.raw(raw_url(repo['name'],repo.get('branch') or 'HEAD','README.md')) or ''
+        except (OSError,ValueError,TimeoutError):
+            continue
+        texts=[readme,repo.get('description')]
+        for app in row.get('apps',[]):
+            texts+= [app.get('shortDescription'),app.get('longDescription')]
+            for v in (app.get('publisherDetails') or {}).values():
+                texts.append(v.get('detailed_description') if isinstance(v,dict) else None)
+        row['priceHint']={'value':price_detect.detect(*texts),'at':now}
+        done+=1
+    return done
+
+
 def refresh_cached_display(api,rows,max_apps=24):
     """Refresh static display fields on saved entries independently of release scan."""
     due=[]
@@ -1582,6 +1615,8 @@ def emit(st,out,run,repo_renames=None):
     for repo_id,r in st['repos'].items():
         for app in r.get('apps',[]):
             app=dict(app)
+            if (r.get('priceHint') or {}).get('value') in ('free','iap','paid'):
+                app['detectedPrice']=r['priceHint']['value']
             cm.copy_count(app,'githubStars',r['repo'].get('githubStars'))
             public=apply_repo_rename(app,repo_id,repo_renames) if repo_renames else app
             groups.setdefault(app['package'],[]).append((app['repository'],public))
@@ -1803,6 +1838,7 @@ def main():
         run['iconsRecovered']=refresh_missing_artwork(api,st['repos'].values(),max_apps=8,max_bytes=120*1024**2)
         run['pendingIconsRecovered']=refresh_missing_artwork(api,st['repos'].values(),max_apps=10,max_bytes=120*1024**2,for_review=True)
         run['unconfirmedIconsRecovered']=refresh_missing_artwork(api,st['repos'].values(),max_apps=25,max_bytes=250*1024**2,for_unconfirmed=True)
+        run['priceHintsChecked']=refresh_price_hints(api,st['repos'].values())
         refresh_publisher_badges(api,st['repos'].values())
     except Stop as e:
         run['status']=str(e)

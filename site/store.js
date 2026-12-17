@@ -211,7 +211,7 @@ function editionLabel(a){
   if(/(?:^|[-_.])github(?:[-_.]|$)/.test(file))return t('githubVariant');
   return t('mainEdition');
 }
-function priceOf(a){const d=a&&a.publisherDetails&&typeof a.publisherDetails==='object'?a.publisherDetails.default:null;const v=d&&typeof d==='object'?str(d.price):'';return v==='free'||v==='iap'||v==='paid'?v:'';}
+function priceOf(a){const d=a&&a.publisherDetails&&typeof a.publisherDetails==='object'?a.publisherDetails.default:null;const v=d&&typeof d==='object'?str(d.price):'';if(v==='free'||v==='iap'||v==='paid')return v;const g=str(a&&a.detectedPrice);return g==='free'||g==='iap'||g==='paid'?g:'';}
 function priceMatch(v,f){return !f||(f==='iapPaid'?v==='iap'||v==='paid':v===f);}
 function matchProject(project,role,source,publisher,terms,lic,cat,price){
   const eligible=project.builds.filter(a=>(!role||a.role===role)&&(!source||(source==='google_play'?!!a.play:a.source===source))&&(!publisher||a.publisherMetadataMatched||a.publisherMetadataDeclared)&&(!lic||(a.license||'—')===lic)&&priceMatch(a.price,price)&&(!cat||a.cats.includes(cat)));

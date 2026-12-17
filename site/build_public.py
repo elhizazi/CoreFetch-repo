@@ -136,6 +136,8 @@ def build(source, dest):
                     if item.get('price') in ('free','iap','paid'):clean['price']=item['price']
                     if clean:localized[k]=clean
                 if localized:app['publisherDetails']=localized
+        if row.get("detectedPrice") in ("free","iap","paid"):
+            app["detectedPrice"]=row["detectedPrice"]
         if row.get("roleSource") in ("publisher","release_docs") or (external and row.get("roleSource")==distribution+"_docs"):
             app["roleSource"]=row["roleSource"]
         scope=row.get("shizukuUsageScope")
