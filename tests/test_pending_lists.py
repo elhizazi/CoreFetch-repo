@@ -124,3 +124,11 @@ class PriceHintTests(unittest.TestCase):
         html='<script type="application/json" id="cfPendingData">'+json.dumps({'generatedAt':'x','apps':[{'package':'a.b','repository':'o/r'}],'betaApps':[]})+'</script>'
         out=P.augment(html,{},{'o/r':'iap'})
         self.assertIn('"detectedPrice":"iap"',out)
+
+
+class AssetDownloadTests(unittest.TestCase):
+    def test_counts_are_attached_to_matching_asset_only(self):
+        asset = (1, 'app.apk', 1000, '')
+        apk = P._apk('o/r', 'v1', asset, {}, {'v1/app.apk': 7, 'v1/other.apk': 9})
+        self.assertEqual(apk['downloadCount'], 7)
+        self.assertNotIn('downloadCount', P._apk('o/r', 'v1', asset, {}, {'v2/app.apk': 3}))

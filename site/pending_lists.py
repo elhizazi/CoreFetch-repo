@@ -46,7 +46,7 @@ def _candidates(row):
             yield {'package': entry['package'], 'tag': str(entry.get('releaseTag') or tag), 'binary': {}, 'asset': None}
 
 
-def _apk(repo, tag, asset, binary):
+def _apk(repo, tag, asset, binary, counts=None):
     """Download description for a release asset; never claims a verified signature that was not checked."""
     if not asset or not safe_tag(tag):
         return {}
@@ -58,6 +58,8 @@ def _apk(repo, tag, asset, binary):
     if not exact_github(url, repo, 'releases/download/' + tag + '/' + name):
         return {}
     apk = {'name': name, 'size': size, 'download': url}
+    if isinstance(counts, dict) and type(counts.get(f'{tag}/{name}')) is int and counts[f'{tag}/{name}'] >= 0:
+        apk['downloadCount'] = counts[f'{tag}/{name}']
     certs = verified_signers(binary)
     if certs:
         apk.update(signatureStatus='verified', signerSha256Set=list(certs))
@@ -150,7 +152,7 @@ def unconfirmed(repos, published_packages, published_repos):
                 item['versionCode'] = binary['versionCode']
             if c['asset'] and isinstance(c['asset'][3], str):
                 item['publishedAt'] = c['asset'][3][:40]
-            if apk := _apk(name, tag, c['asset'], binary):
+            if apk := _apk(name, tag, c['asset'], binary, row.get('assetDownloads')):
                 item['apk'] = apk
             if icons.get(package):
                 item['embeddedIcon'] = icons[package]

@@ -69,6 +69,10 @@ def update_downloads(row, releases):
             return
         target['downloadCount'] = value
 
+    # Counts for every observed asset, so shown-but-unconfirmed repositories get a download figure too.
+    seen = {f'{tag}/{name}': value for (tag, name), (_, value) in observed.items()}
+    if seen:
+        row['assetDownloads'] = dict(sorted(seen.items())[:80])
     for app in row.get('apps', []):
         apply(app.get('releaseTag'), app.get('apk'))
         for apk in app.get('variants', []):
@@ -84,7 +88,8 @@ def update_downloads(row, releases):
 def refresh(api, rows, stamp, limit=MAX_BATCH):
     """At most 40 extra API calls per run, no downloads or source probes."""
     def eligible(row):
-        return (row.get('apps') or any(r.get('verifiedApk') for r in row.get('reviews', []))
+        return (row.get('apps') or 'shizuku' in (row['repo'].get('topics') or [])
+                or any(r.get('verifiedApk') for r in row.get('reviews', []))
                 or (row.get('betaReleaseRecord') or {}).get('status') == 'verified')
 
     due = [r for r in rows if eligible(r) and stamp-r.get('catalogStatsChecked', 0) >= REFRESH_AGE]
