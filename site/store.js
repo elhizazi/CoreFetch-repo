@@ -620,7 +620,11 @@ function summaryBadges(a,builds=[a],{grid=true,shortPending=false}={}){
     }
     if(grid){
       w.classList.add('badge-grid');
-      if(pills.length%2)pills.at(-1).classList.add('badge-wide');
+      // A badge never wraps: multi-word or long labels take a full row, the rest pair up.
+      const long=x=>/\s/.test(x.textContent.trim())||x.textContent.trim().length>11;
+      for(const x of pills)if(long(x))x.classList.add('badge-wide');
+      const single=pills.filter(x=>!x.classList.contains('badge-wide'));
+      if(single.length%2)single.at(-1).classList.add('badge-wide');
     }
   }
   w.append(state,platforms);return w;
