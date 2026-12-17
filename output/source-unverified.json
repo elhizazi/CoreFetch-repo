@@ -286,7 +286,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 17
+      "downloadCount": 18
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -1350,7 +1350,7 @@
       "download": "https://github.com/svimran46/CacheCleaner/releases/download/v1.2/CacheCleaner-1.2.apk",
       "size": 12405458,
       "sha256": "a2c242457b704a708bed6f36e4e3713d8f3d144dd7ba6d8073788876bc0e412b",
-      "downloadCount": 135,
+      "downloadCount": 140,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -1370,7 +1370,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 1
+    "githubStars": 3
   },
   {
     "name": "Mi Tool (Tool Xiaomi)",
@@ -2023,6 +2023,88 @@
     "githubStars": 232
   },
   {
+    "name": "Hyperfix",
+    "shortDescription": "An independent Android utility for the **Xiaomi 18 Pro CN** running HyperOS. The development build was tested on Android 17 with HyperOS 4.0.33. Other models and firmware builds ma",
+    "longDescription": "An independent Android utility for the **Xiaomi 18 Pro CN** running HyperOS. The development build was tested on Android 17 with HyperOS 4.0.33. Other models and firmware builds may use different system services or hardware key codes.\n\n1. Install the APK and start [Shizuku](https://shizuku.rikka.app/guide/setup/) using wireless debugging. Authorise Hyperfix in Shizuku. Check the service after every reboot.\n\n2. Allow **Background autostart** and set battery saver to **No restrictions** for Hyperfix and Shizuku. Enable notifications. The optional Accessibility service helps keep Hyperfix alive.\n\n3. In HyperOS Settings, search for **AI button**. Set **Single tap → None** to prevent conflicts. Disable other button remappers.\n\n4. For Circle to Search, enable Google services and update [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox) and [Speech Recognition & Synthesis](https://play.google.com/store/apps/details?id=com.google.android.tts). Both were present in the tested setup. Set Google as your digital assistant and allow screen context. [Availability varies by device](https://support.google.com/android/answer/14508957?hl=en).\n\n5. In **AI key**, configure the single and double press actions. Turn on **Continuous listening** and test the physical button on an unlocked screen. HyperOS handles long presses.\n\nShizuku grants powerful shell-level access. The AI key listener filters for the dedicated key. Accessibility is optional and cannot read window contents. The Google assistant may receive screen context when invoked. Hyperfix stores preferences, selected app names and saved wallpapers locally. No analytics or tracking SDK is included. Review diagnostics before sharing.\n\nFCM protection can change HyperOS background restrictions for Google Play services. Turning off monitoring does not necessarily undo earlier system changes.\n\nUse JDK 17, Android SDK Platform 35 and Build Tools 34.0.0. Set ANDROID_HOME to your SDK directory. On Linux run the following from the project root.\n\nThe debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Tests use simulated data and generated APK fixtures. Device behaviour requires a compatible phone. A self-signed build cannot update a release signed with a different key.\n\nThe public application ID is `app.hyperfix.android`. Do not run two copies with active listeners on the same phone.\n\nIncludes the [Shizuku API licence](app/src/main/assets/LICENSE-Shizuku). Hyperfix is independent of Xiaomi, Google and Shizuku.",
+    "changelog": "Hyperfix is an independent utility for the Xiaomi 18 Pro CN running HyperOS. This first public release includes configurable AI button shortcuts, FCM protection, system colours, wallpaper controls, battery measurements and an APK installer.\n\n[Download the 30-second tour with sound](https://github.com/sammydeni/Hyperfix/releases/download/v1.40/Hyperfix-Tour-EN.mp4) · [Screenshots and project credits](https://github.com/sammydeni/Hyperfix#screenshots)\n\n### Getting started\n\n1. Download **Hyperfix-1.40.apk** below. Use **SHA256SUMS** to verify the download.\n2. Start Shizuku and authorise Hyperfix. Open **Home → Setup guide** for the [full instructions](https://github.com/sammydeni/Hyperfix/blob/v1.40/app/src/main/assets/SETUP.md).\n3. In HyperOS, set **AI button → Single tap → None** before enabling continuous listening.\n\nThe public app uses `app.hyperfix.android`. If you already use a development build, disable its listeners before starting the public version. Preferences do not transfer between different app IDs.\n\n**Important** — Theme protection is optional and can cancel unrelated system alarms. Review the warnings before enabling it. Compatibility with other devices and firmware is unverified.",
+    "icon": null,
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "README",
+      "shortDescription": "README",
+      "longDescription": "README",
+      "changelog": "GitHub Release"
+    },
+    "package": "app.hyperfix.android",
+    "repository": "sammydeni/Hyperfix",
+    "sourceType": "source_available",
+    "license": null,
+    "shizukuRole": "mandatory",
+    "evidence": {
+      "sourceCalls": [
+        "app/src/main/java/app/hyperfix/android/Bridge.java",
+        "app/src/main/java/app/hyperfix/android/Main.java"
+      ],
+      "sourceManifest": [
+        "Shizuku legacy permission",
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [
+        "Lapp/hyperfix/android/Bridge;->call",
+        "Lapp/hyperfix/android/Main;->lambda$manageShizuku$7"
+      ],
+      "otherEngines": {},
+      "dexComplete": true,
+      "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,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",
+    "releaseTag": "v1.40",
+    "version": "1.40",
+    "versionName": "1.40",
+    "versionCode": "43",
+    "releaseUrl": "https://github.com/sammydeni/Hyperfix/releases/tag/v1.40",
+    "publishedAt": "2026-12-16T20:51:00Z",
+    "apk": {
+      "name": "Hyperfix-1.40.apk",
+      "id": 892404458,
+      "download": "https://github.com/sammydeni/Hyperfix/releases/download/v1.40/Hyperfix-1.40.apk",
+      "size": 292320,
+      "sha256": "f1f7b6e35323b4bfe5f60fa1218a2c7a7d3302e5aba0a7b4fcc8a1bfd49b7080",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "f92840be681b2002e57db2d96aaefd1dce8a0cf8f9e05afead163572da7c4143"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "android.permission.SET_WALLPAPER"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 29,
+      "targetSdkVersion": 35,
+      "downloadCount": 4
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 0
+  },
+  {
     "name": "jard",
     "shortDescription": "what: A disk analyzer and cleaner for Windows and Android",
     "longDescription": "what: A disk analyzer and cleaner for Windows and Android\n\nlanguages: [Arabic (right-to-left, first), English]\n\nstatus: Version 0.1.9 (Android microSD & USB OTG Storage Support)\n\nThe latest version is on the [releases page](https://github.com/mahmoudteirdev/jard/releases/latest).\n\nThe Windows files have no code-signing certificate yet, so Windows may warn about an unknown publisher. To check a download, compare its fingerprint with `SHA256SUMS.txt` on the same page.\n\nYou need Rust, Node with pnpm, and for Android, Android Studio.\n\n./gradlew :app:testDebugUnitTest :app:assembleDebug\n\nEvery push to `main` builds both apps on GitHub, and a version tag publishes a release. See [`docs/RELEASING.md`](docs/RELEASING.md). Building a signed release needs your own keys, and activation files need your own license key. None of them are in this repository.\n\nThe full spec and the decisions behind it are in [`design/HANDOFF.md`](design/HANDOFF.md), in Arabic.\n\nAll rights reserved. The code is public to read, and no license is granted to use, copy or distribute it. The IBM Plex fonts are under the SIL Open Font License, and the Shizuku API library is under MIT. The full list and texts are on the About screen. See also the [privacy policy](docs/PRIVACY.md).",
@@ -2124,7 +2206,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 5
+      "downloadCount": 6
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -2608,7 +2690,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 12
+      "downloadCount": 13
     },
     "variants": [
       {
@@ -2857,7 +2939,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 36,
-      "downloadCount": 3629
+      "downloadCount": 4373
     },
     "variants": [
       {
@@ -2925,7 +3007,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 599
+        "downloadCount": 733
       },
       {
         "name": "wearos-release.apk",
@@ -2997,11 +3079,11 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 36,
-        "downloadCount": 209
+        "downloadCount": 307
       }
     ],
     "publisherMetadataMatched": false,
-    "githubStars": 1984
+    "githubStars": 1990
   },
   {
     "name": "SceneBox",
@@ -3260,6 +3342,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "iap",
     "githubStars": 2038
   },
   {
@@ -3415,6 +3498,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "iap",
     "githubStars": 2038
   },
   {
@@ -3665,7 +3749,7 @@
       "download": "https://github.com/layiix11/X-KeepAlive/releases/download/1.0.3/x-keepalive-1.0.3.apk",
       "size": 8459914,
       "sha256": "a8809bfae05aaaf95a3358652def30ebda2f9b33b57a9e48996c62a21e35a2e8",
-      "downloadCount": 290,
+      "downloadCount": 296,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -3883,7 +3967,32 @@
       "download": "https://github.com/maicongoe/AA-Cluster/releases/download/v0.10.1/AA-Cluster-0.10.1-about.apk",
       "size": 71108498,
       "sha256": "c2c230bd38741afa01c959c6869b9c608f3b0a64fe93fff235e6330959644373",
-      "downloadCount": 25
+      "downloadCount": 25,
+      "manifestPermissions": [
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.READ_EXTERNAL_STORAGE"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+        },
+        {
+          "name": "br.com.redesurftank.aacluster.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 28,
+      "targetSdkVersion": 28
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -4205,7 +4314,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 34,
-      "downloadCount": 71
+      "downloadCount": 107
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -4400,7 +4509,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 28,
-      "downloadCount": 5
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -4642,7 +4751,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 5,
+      "downloadCount": 6,
       "minSdkVersion": 29,
       "targetSdkVersion": 36
     },
@@ -5679,7 +5788,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 28,
-      "downloadCount": 14
+      "downloadCount": 17
     },
     "variants": [
       {
@@ -5775,7 +5884,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 28,
-        "downloadCount": 12
+        "downloadCount": 13
       },
       {
         "name": "covey-android-armeabi-v7a.apk",
@@ -6200,7 +6309,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 2342
+      "downloadCount": 2775
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -6258,7 +6367,7 @@
       "download": "https://github.com/superboyyy/HOneClick/releases/download/v2.0/HOneClick-2.0.apk",
       "size": 38034624,
       "sha256": "e66936930bf35c70a069159c47de3b2b11689438509dbba890ff3fd177ac5c8c",
-      "downloadCount": 975,
+      "downloadCount": 994,
       "manifestPermissions": [
         {
           "name": "android.permission.REQUEST_INSTALL_PACKAGES"
@@ -6351,7 +6460,7 @@
       "download": "https://github.com/aistra0528/Hail/releases/download/v1.11.0/Hail-v1.11.0.apk",
       "size": 5760575,
       "sha256": "3be0c4a210b0472198ea3b675fcbd5720fa16288dcff119557644ea947003236",
-      "downloadCount": 117286,
+      "downloadCount": 118008,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -6420,7 +6529,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 7784
+    "githubStars": 7787
   },
   {
     "name": "Dynamic-Island-",
@@ -6679,7 +6788,7 @@
       "download": "https://github.com/aliernfrog/pf-tool/releases/download/v2.3.0/pftool.apk",
       "size": 3325906,
       "sha256": "c08049097953f54e278b7ddd2a1d4c7f47ef2b47c74e3d0405abc480b5c3dbc0",
-      "downloadCount": 253,
+      "downloadCount": 264,
       "manifestPermissions": [
         {
           "name": "android.permission.INTERNET"
@@ -7074,8 +7183,8 @@
     "name": "Sunshine for Android",
     "shortDescription": "把 Android 手机或平板作为串流主机，在另一块屏幕上接收画面与声音，并远程操作。支持 Moonlight，也支持基于串流协议开发自定义接收端。",
     "longDescription": "把 Android 手机或平板作为串流主机，在另一块屏幕上接收画面与声音，并远程操作。支持 Moonlight，也支持基于串流协议开发自定义接收端。\n\n作者：[七鬼 · nanaoniiiii](https://github.com/nanaoniiiii)。\n\nSunshine 主机OPPO Android 11常见问题设置 → 维护官网nanaoni.tech\n\n接收端示例三星 Android 13项目介绍作者与链接项目入口\n\n以上应用截图截取自 v2026.10.14.1–v2026.10.14.2，可能与您使用的版本有所出入。\n\n1. 准备 Android 10 或以上手机／平板，以及能运行 Moonlight 的电脑、手机或其他客户端，两端接入同一可互通的局域网。\n\n2. 从[官网](https://nanaoni.tech)下载安装包，也可使用 [GitHub Releases](https://github.com/nanaoniiiii/sunshine/releases/latest)：多数现代手机选 `arm64-v8a`；32 位 ARM 选 `armeabi-v7a`；不确定时选 `universal`。若通用包以 ZIP 提供，请先解压其中的 APK 再安装。\n\n3. 安装并启动 [Shizuku](https://github.com/RikkaApps/Shizuku/releases)，按[官方手册](https://shizuku.rikka.app/zh-hans/guide/setup/)完成无线调试或电脑 USB 启动。\n\n4. 打开 Sunshine，在主页授予 Shizuku 及提示的录屏、录音、通知权限，确认服务运行，记下主机 IP。\n\n5. 在 Moonlight 添加该 IP，点击主机，在 Sunshine 弹窗或“设备”页输入 **Moonlight 显示的 4 位 PIN**，然后选择桌面或应用开始串流。\n\n系统无线调试配对用于启动 Shizuku，Moonlight PIN 配对用于连接 Sunshine，是两个独立流程。\n\n应用使用 Kotlin、Jetpack Compose / Material 3 与原生 Android 串流引擎。需要 JDK 17、Android SDK 34；最低 SDK 29。仓库包含两种 ARM ABI 的原生库。",
-    "changelog": "本版本修复特殊分辨率导致的编码启动失败，也改进引擎退出后的串流和录屏恢复。\n\n- 全屏竖屏和其他特殊宽高比按硬件编码器的能力选择尺寸。已验证 Moonlight 请求 1125×2436 时，S20 以 1126×2436 成功输出 HEVC 视频帧。一次编码错误只结束当前串流。\n- 引擎连接超时后会重新绑定，系统温度过高时推迟重连。已配对的客户端可以使用现有录屏授权重新建立会话。\n- 修复重复配对标识导致设备列表崩溃。改进采集尺寸切换和网络变化时的主机发现。本地管理接口采用回环地址和身份验证。\n\n在 Galaxy S20（Android 13）分别用 H.264 和 HEVC 验证六组横竖屏尺寸，并用平板完成实际竖屏串流。引擎退出和录屏会话失效后的恢复在常温下做了真机验证。\n\n完整结果见 [串流恢复与编码尺寸验收](https://github.com/nanaoniiiii/sunshine/blob/v2026.12.10.2/docs/validation/streaming-recovery-and-encoder-geometry-2026-12-10.md)。\n\n多数现代 Android 手机选择 `arm64-v8a`，32 位 ARM 设备选择 `armeabi-v7a`，不确定时选择 `universal`。三个安装包均使用既有签名，支持覆盖升级。版本代码为 `20261049`。",
-    "icon": "https://raw.githubusercontent.com/nanaoniiiii/sunshine/bc6e6df8dcf98afbf130e9f4c250c6ea242060a4/app/src/main/res/drawable-nodpi/sunshine_icon.png",
+    "changelog": "## 本次更新\r\n\r\n- 修复宿主静音、调节音量后 Moonlight 仍应收到独立音频的问题；宿主与接收端音量独立。\r\n- 修复小米 Android 17 开机即连、应用划走后后台连接恢复；优化首页录屏状态，避免自动恢复时闪现未授权按钮。\r\n- 实验性菜单默认隐藏：在首页或设置中的版本号连续点击 7 次，输入 `000000` 解锁。解锁跨升级和重启保留，清除数据或重装后重置。实验功能默认关闭，关闭时只显示相应开关，开启后才展开详情。\r\n- USB 管理统一处理支持的本机外设授权、DAPLink、CDC 串口、剪贴板和中英文输入同步；优先已授权的 Shizuku。仅本机回环接口无需配对令牌，Android 系统权限及 Moonlight 配对仍保留。\r\n- 全局触控板适配独立于串流，修复横竖屏方向、轻触单击、双击、双击后保持拖动、物理按键拖动、双指自然滚动、三指和四指手势。DroidDeck 中的多指快捷操作通过原版客体输入接口发送，不修改 DroidDeck。\r\n\r\n## 注意事项\r\n- 实验性功能仍是自愿启用；如 Shizuku 服务未运行，全局适配无法接管，需恢复 Shizuku。DroidDeck 的工作区切换取决于其已有虚拟桌面布局；原版相对指针路径的横向滚轮与捏合缩放支持仍受接收应用限制。\r\n- 已验证 S20+ / 小米音频与启动恢复，以及 Tab S8+ 的 USB 和真实触控板事件；未声称所有设备、软件和手势均完成真机覆盖。\r\n\r\n[官网更新与下载](https://nanaoni.tech) · [USB 管理说明](https://github.com/nanaoniiiii/sunshine/blob/main/docs/usb-management.md)",
+    "icon": "https://raw.githubusercontent.com/nanaoniiiii/sunshine/cfc59f507b8221050ea2a1eb2d6098c0df453166/app/src/main/res/drawable-nodpi/sunshine_icon.png",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -7096,7 +7205,10 @@
         "app/src/main/java/com/alkaidlab/sunshine/service/RemoteInputWakeManager.kt",
         "app/src/main/java/com/alkaidlab/sunshine/service/SunshineRuntimeManager.kt",
         "app/src/main/java/com/alkaidlab/sunshine/service/VirtualScreenClient.kt",
-        "app/src/main/java/com/alkaidlab/sunshine/ui/MainActivity.kt"
+        "app/src/main/java/com/alkaidlab/sunshine/ui/MainActivity.kt",
+        "app/src/main/java/com/alkaidlab/sunshine/ui/components/UsbManagementSettings.kt",
+        "app/src/main/java/com/alkaidlab/sunshine/usb/UsbGlobalPointerAdapter.kt",
+        "app/src/main/java/com/alkaidlab/sunshine/usb/UsbShizukuPermissionBroker.kt"
       ],
       "sourceManifest": [
         "Shizuku legacy permission",
@@ -7110,25 +7222,29 @@
         "Lcom/alkaidlab/sunshine/controller/ControllerAdapter;->bindService",
         "Lcom/alkaidlab/sunshine/service/RemoteInputWakeManager;->onInput",
         "Lcom/alkaidlab/sunshine/service/SunshineRuntimeManager;->initShizukuInput",
+        "Lcom/alkaidlab/sunshine/usb/UsbGlobalPointerAdapter;->bind",
+        "Lcom/alkaidlab/sunshine/usb/UsbShizukuPermissionBroker;->grantInUserService$lambda$9",
+        "Lcom/alkaidlab/sunshine/usb/UsbShizukuPermissionBroker;->tryGrantChecked",
         "Lcom/alkaidlab/sunshine/service/VirtualScreenClient$binding$1;->bind",
-        "Lcom/alkaidlab/sunshine/ui/MainActivity;->requestShizukuPermission"
+        "Lcom/alkaidlab/sunshine/ui/MainActivity;->requestShizukuPermission",
+        "Lcom/alkaidlab/sunshine/ui/components/UsbManagementSettingsKt$UsbManagementSettings$2$1;->invoke"
       ],
       "otherEngines": {},
       "dexComplete": true,
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
-    "releaseTag": "v2026.12.10.2",
-    "version": "2026.12.10.2",
-    "versionName": "v2026.12.10.2",
-    "versionCode": "20261049",
-    "releaseUrl": "https://github.com/nanaoniiiii/sunshine/releases/tag/v2026.12.10.2",
-    "publishedAt": "2026-12-09T19:45:18Z",
+    "releaseTag": "v2026.12.17.1",
+    "version": "2026.12.17.1",
+    "versionName": "v2026.12.17.1",
+    "versionCode": "20261050",
+    "releaseUrl": "https://github.com/nanaoniiiii/sunshine/releases/tag/v2026.12.17.1",
+    "publishedAt": "2026-12-16T20:16:30Z",
     "apk": {
-      "name": "Sunshine-v2026.12.10.2-universal.apk",
-      "id": 856956433,
-      "download": "https://github.com/nanaoniiiii/sunshine/releases/download/v2026.12.10.2/Sunshine-v2026.12.10.2-universal.apk",
-      "size": 10808909,
-      "sha256": "ea1f1d10d9e129a281789ca25f372ca4aec5365cb0aaa15f3e4cb9151b3b1737",
+      "name": "Sunshine-v2026.12.17.1-universal.apk",
+      "id": 892268576,
+      "download": "https://github.com/nanaoniiiii/sunshine/releases/download/v2026.12.17.1/Sunshine-v2026.12.17.1-universal.apk",
+      "size": 10823585,
+      "sha256": "ecae1b1d82acd76d5ba64a6497758515a52db1646fe60a5811c5722a452d204c",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "a0723827bf638e1abe779a5805c3f7722d2408722d4960e105db705b29809183"
@@ -7182,17 +7298,17 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 34,
-      "downloadCount": 47
+      "downloadCount": 5
     },
     "variants": [
       {
-        "name": "Sunshine-v2026.12.10.2-arm64-v8a.apk",
-        "id": 856956417,
-        "download": "https://github.com/nanaoniiiii/sunshine/releases/download/v2026.12.10.2/Sunshine-v2026.12.10.2-arm64-v8a.apk",
-        "size": 7387669,
-        "sha256": "34eacc9c0fee1b23b9d4952cee52560b898c45089704393c567d554266fa1fd5",
-        "versionCode": "20261049",
-        "versionName": "v2026.12.10.2",
+        "name": "Sunshine-v2026.12.17.1-arm64-v8a.apk",
+        "id": 892268583,
+        "download": "https://github.com/nanaoniiiii/sunshine/releases/download/v2026.12.17.1/Sunshine-v2026.12.17.1-arm64-v8a.apk",
+        "size": 7441033,
+        "sha256": "1470281abfc2788b0601982ca4eea1d8b478f4b6cd8e5d8bc15117fe985cf292",
+        "versionCode": "20261050",
+        "versionName": "v2026.12.17.1",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a0723827bf638e1abe779a5805c3f7722d2408722d4960e105db705b29809183"
@@ -7246,16 +7362,16 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 34,
-        "downloadCount": 133
+        "downloadCount": 10
       },
       {
-        "name": "Sunshine-v2026.12.10.2-armeabi-v7a.apk",
-        "id": 856956427,
-        "download": "https://github.com/nanaoniiiii/sunshine/releases/download/v2026.12.10.2/Sunshine-v2026.12.10.2-armeabi-v7a.apk",
-        "size": 6421245,
-        "sha256": "60f9047727cf5c5011e923a14e0ee499d197bd5ac8d6eee7f7edbd64a09e7720",
-        "versionCode": "20261049",
-        "versionName": "v2026.12.10.2",
+        "name": "Sunshine-v2026.12.17.1-armeabi-v7a.apk",
+        "id": 892268575,
+        "download": "https://github.com/nanaoniiiii/sunshine/releases/download/v2026.12.17.1/Sunshine-v2026.12.17.1-armeabi-v7a.apk",
+        "size": 6483825,
+        "sha256": "b0d912b3d340cd461a6c9e8f262650ca756288a8dc65a8a077fea20aa32be5bf",
+        "versionCode": "20261050",
+        "versionName": "v2026.12.17.1",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a0723827bf638e1abe779a5805c3f7722d2408722d4960e105db705b29809183"
@@ -7309,7 +7425,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 34,
-        "downloadCount": 19
+        "downloadCount": 5
       }
     ],
     "publisherMetadataMatched": false,
@@ -7443,7 +7559,7 @@
       "signerSha256Set": [
         "14f241748fd4519105351ba1760b8235c3cb4e2ab926a8fd2c5cdd5f82d7a467"
       ],
-      "downloadCount": 1247,
+      "downloadCount": 1251,
       "manifestPermissions": [
         {
           "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
@@ -7634,7 +7750,7 @@
       ],
       "minSdkVersion": 16,
       "targetSdkVersion": 36,
-      "downloadCount": 367
+      "downloadCount": 1402
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -7976,18 +8092,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRpwCAABXRUJQVlA4IJACAAAQFgCdASqAAIAAPj0ci0OiIaEWjxQAIAPEoA1i4Bfx2qW89/HP+UfsByGvdz8OecpOp0L/QPtO9zv9A9gHmAf5zoAeYD9af0591X+6/7H+Ae6LeHf5h/O/Ya/Zn00f1g+GPydNWI8KfyuZxqv6azo6rY6VV1SkXiSN+xvaaRxyMjJ8GKHNeZvUKDs7OYcbas1FJVrcMb/sTBOWO12B+I1IgwaOMs7goFI4TWm3xQ9v0MsS/yyXZDo6SAD+9Ykf71X2Y4FSK/6k+eTWNMAAAED1V/7RXZ//9XjepLtP+FIzFv3frLRi1GetTH75MxMOwPPE7hv0bDidw4bbHJEBPRgcoHZxv8h/dXz2A3yKAODDp7qzTH8OTcFWfIHiX5PAxAgy/GnYQcFE3Xcf/xJ3g3irZtdDQ38t9CsHi6bBMbW7DtYOm/ff/EOsvfmoOXHm+BHy06LH1mjtsRlypkHpK1iC9vpeObx/hMmbjmaz3ts8/Sj0+/RFImVXKXa0gpe15gY+JjW8zGctgeYYNBm2YjjsX7Rwy2bDZvnvb7vQMYUc5O4s+g9asRb4es9Ka6kvSdRmikgn2EbW5t8Jlh3szEu+gq4XE+vRBI0AU/YEI7IcUoNhHUsMy2auprtoNhqwbYHAB79NwmIVyVwmLFhyy4efBm7ZLiV8fmelqSECRB323Hk4/j6f1QpWuvuEYdGzRYb67ztEIuZhTQ/fV8ujICm97Y+NlMWogSDeqGD/xcCYumdk1GPWYuertkI9xMJqQQyHv8BsWgwEK8djS+BbIZfVAybCDthwkgpn6351+Eeu/ZWpJuLd/z5vXSuVxrBe7aoulgeFKp/Nfk1f3uZMlWE2w0skS0uogE5PkV0AAAAAAA==",
-    "releaseTag": "v2.1.2",
-    "version": "2.1.2",
-    "versionName": "2.1.2",
-    "versionCode": "2102",
-    "releaseUrl": "https://github.com/angelonmx/mega-equalizer/releases/tag/v2.1.2",
-    "publishedAt": "2026-12-13T23:08:23Z",
+    "releaseTag": "v2.1.3",
+    "version": "2.1.3",
+    "versionName": "2.1.3",
+    "versionCode": "2103",
+    "releaseUrl": "https://github.com/angelonmx/mega-equalizer/releases/tag/v2.1.3",
+    "publishedAt": "2026-12-17T03:10:11Z",
     "apk": {
-      "name": "mega-equalizer-2.1.2-universal.apk",
-      "id": 876824217,
-      "download": "https://github.com/angelonmx/mega-equalizer/releases/download/v2.1.2/mega-equalizer-2.1.2-universal.apk",
-      "size": 9178797,
-      "sha256": "5b9546cc71bcef533a611aa478f746c4d914f7346bc9a622e84519bf7e1a4a4c",
+      "name": "mega-equalizer-2.1.3-universal.apk",
+      "id": 893729297,
+      "download": "https://github.com/angelonmx/mega-equalizer/releases/download/v2.1.3/mega-equalizer-2.1.3-universal.apk",
+      "size": 9178628,
+      "sha256": "f39c923d18f0ed4b7d6d1e427d792d1f2e790f042ae4b3a08379792d140f47b5",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "4e516988538b3d20a8fe9bf40a14edd4e277feee97275aac874f0de495578717"
@@ -8049,17 +8165,17 @@
       ],
       "minSdkVersion": 21,
       "targetSdkVersion": 37,
-      "downloadCount": 14
+      "downloadCount": 1
     },
     "variants": [
       {
-        "name": "mega-equalizer-2.1.2-arm64-v8a.apk",
-        "id": 876824220,
-        "download": "https://github.com/angelonmx/mega-equalizer/releases/download/v2.1.2/mega-equalizer-2.1.2-arm64-v8a.apk",
-        "size": 9175056,
-        "sha256": "7063f4fcfbabe80921cf27e896d2a6cb5ef62d039e363a0dddac364a5b763d21",
-        "versionCode": "2102",
-        "versionName": "2.1.2",
+        "name": "mega-equalizer-2.1.3-arm64-v8a.apk",
+        "id": 893729296,
+        "download": "https://github.com/angelonmx/mega-equalizer/releases/download/v2.1.3/mega-equalizer-2.1.3-arm64-v8a.apk",
+        "size": 9174886,
+        "sha256": "20ecdba0fcf887370d733008c3935a02bde15504ead8d3dfd28901df3e017115",
+        "versionCode": "2103",
+        "versionName": "2.1.3",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "4e516988538b3d20a8fe9bf40a14edd4e277feee97275aac874f0de495578717"
@@ -8121,16 +8237,16 @@
         ],
         "minSdkVersion": 21,
         "targetSdkVersion": 37,
-        "downloadCount": 22
+        "downloadCount": 4
       },
       {
-        "name": "mega-equalizer-2.1.2-armeabi-v7a.apk",
-        "id": 876824219,
-        "download": "https://github.com/angelonmx/mega-equalizer/releases/download/v2.1.2/mega-equalizer-2.1.2-armeabi-v7a.apk",
-        "size": 9174963,
-        "sha256": "6ca05fcf8cc733659e6ef4a5858706e68511b70602cb1acb3adc879fe0bcb957",
-        "versionCode": "2102",
-        "versionName": "2.1.2",
+        "name": "mega-equalizer-2.1.3-armeabi-v7a.apk",
+        "id": 893729298,
+        "download": "https://github.com/angelonmx/mega-equalizer/releases/download/v2.1.3/mega-equalizer-2.1.3-armeabi-v7a.apk",
+        "size": 9174788,
+        "sha256": "c82b9797a38fde8040058fe71c608bb36f05a6a0046b244da4c24006aa1713c8",
+        "versionCode": "2103",
+        "versionName": "2.1.3",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "4e516988538b3d20a8fe9bf40a14edd4e277feee97275aac874f0de495578717"
@@ -8192,7 +8308,7 @@
         ],
         "minSdkVersion": 21,
         "targetSdkVersion": 37,
-        "downloadCount": 13
+        "downloadCount": 1
       }
     ],
     "publisherMetadataMatched": false,
@@ -8410,7 +8526,7 @@
         "sha256": "da058823c3617bd183b2fa5d324b0f393ffc0ef0dc595282f4c54e6eae52f86c",
         "versionCode": "296",
         "versionName": "2.9.9",
-        "downloadCount": 138
+        "downloadCount": 142
       },
       {
         "name": "aoooa-adb-2.9.9-armeabi-v7a.apk",
@@ -8694,6 +8810,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 38
   },
   {
@@ -8982,6 +9099,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 37
   },
   {
@@ -9894,7 +10012,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 34,
-      "downloadCount": 45
+      "downloadCount": 54
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -9951,7 +10069,7 @@
       "download": "https://github.com/oneroomlife/blyy/releases/download/v3.1.0/3.1.0.apk",
       "size": 32324169,
       "sha256": "b08d986635908859c7b760deb835b66acd1551f12d818f6d65e6a9a7601c7482",
-      "downloadCount": 351,
+      "downloadCount": 364,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -10305,6 +10423,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 3
   },
   {
@@ -10356,7 +10475,7 @@
       "download": "https://github.com/sabin-poudel-46/battery-cutoff-android/releases/download/v1.0.0/BatteryCutoff.apk",
       "size": 1777560,
       "sha256": "dc119dad9879db3a7d046c7454bdab4cc26032988279c45fe62b30fd7ac46303",
-      "downloadCount": 30,
+      "downloadCount": 31,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -10568,7 +10687,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 34,
-      "downloadCount": 17
+      "downloadCount": 39
     },
     "variants": [
       {
@@ -10608,7 +10727,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 34,
-        "downloadCount": 3
+        "downloadCount": 13
       }
     ],
     "publisherMetadataMatched": false,
@@ -10781,7 +10900,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 26
+      "downloadCount": 29
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -11743,7 +11862,8 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 399
+    "detectedPrice": "free",
+    "githubStars": 402
   },
   {
     "name": "Buge Files",
@@ -11854,6 +11974,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 78
   },
   {
@@ -13690,6 +13811,7 @@
         "longDescription": "NetToggle is a lightweight Android Quick Settings (QS) tile app for cellular network control. Create custom tile cycles, target one or both SIMs, build shortcuts, secure broadcast automation, and troubleshoot failures with detailed diagnostics.<br><br>\n<b>⚙️ NETWORK MODES</b>\n<ul>\n<li><b>Preferred 5G (5G/4G/3G/2G)</b>: Recommended for daily use. Allows 5G SA and NSA, including UW, UC, 5G+, or 5G++ where supported, with LTE and legacy fallback.</li>\n<li><b>5G Only (NR Only)</b>: Disables 4G, 3G, and 2G. Intended for 5G SA networks. Service and calls may fail on NSA networks or without SA and VoNR.</li>\n<li><b>Preferred 4G (4G/3G/2G)</b>: Disables 5G while retaining LTE and legacy fallback. Useful for battery saving, reduced heat, or unstable 5G.</li>\n<li><b>4G Only (LTE/LTE-A)</b>: Locks to LTE without 3G/2G fallback. Calls require VoLTE; carrier aggregation is controlled by the modem and network.</li>\n<li><b>Preferred 3G (3G/2G)</b>: Disables 4G and 5G while allowing supported 3G and 2G networks.</li>\n<li><b>2G Only (GSM/EDGE)</b>: Locks to 2G where legacy service remains available.</li>\n</ul>\nIf calls or service fail in an Only mode, return to Preferred 5G or Preferred 4G.<br><br>\n<b>🔄 QUICK TILE CYCLE</b>\n<ul>\n<li><b>Custom Sequence</b>: Choose an ordered cycle of 2 or 3 modes.</li>\n<li><b>Live State</b>: Shows the active mode with an Auto, SIM 1, SIM 2, or Both badge.</li>\n<li><b>Auto Restore</b>: Optionally restores the last selected mode if Android, thermal management, or the carrier changes it.</li>\n<li><b>Efficient Refresh</b>: Controlled checks avoid continuous polling.</li>\n</ul>\n<b>📱 TARGET SIM</b>\n<ul>\n<li><b>Auto</b>: Resolves the active data subscription and physical SIM slot.</li>\n<li><b>SIM 1 or SIM 2</b>: Applies changes to the selected SIM.</li>\n<li><b>Both SIMs</b>: Offers mutually supported modes, applies changes to both, and reports partial failures.</li>\n</ul>\nIf Auto detection fails, select a SIM manually.<br><br>\n<b>🪄 SHORTCUTS & ROUTINES</b><br>\nCreate up to 4 capability-aware actions with custom names, modes, and SIM targets. Use app shortcuts, pin actions, or integrate with supported OEM routines.<br><br>\n<b>📡 BROADCAST AUTOMATION</b><br>\nIntegrate with Tasker, MacroDroid, Automate, and similar tools. External automation is disabled by default and requires opt-in.<br><br>\n<b>🔌 REQUIREMENTS & PERMISSIONS</b>\n<ul>\n<li><b>Root or Shizuku Required</b>: Either must be active and authorized. Shizuku is recommended and can run through Root, ADB, or Wireless Debugging. Trusted forks may add start on boot, watchdog, or TCP mode. Root supports Magisk, KernelSU, APatch, and compatible su solutions.</li>\n<li><b>Read Phone State</b>: Optional permission for faster native SIM and capability detection. Without it, privileged shell fallbacks are used where available.</li>\n<li><b>Run at Startup</b>: Briefly clears stale tile state after boot or app update. No persistent background service is used.</li>\n</ul>\nSome root managers require manual authorization. Shizuku users must authorize NetToggle.<br><br>\n<b>🧠 SMART CAPABILITY FILTERING</b><br>\nEvaluates device, SIM, and carrier information to hide unsupported modes. Both-SIM operation offers mutually supported modes. A registry helps hide legacy options on known 2G/3G sunset networks.<br><br>\n<b>🎨 DESIGN & THEMES</b><br>\nPortrait and landscape layouts include guided setup and Auto, Light, Dark, and AMOLED themes.<br><br>\n<b>🛠️ DIAGNOSTICS</b><br>\nCopyable reports include commands, exit codes, output, exceptions, execution state, and SIM resolution.<br><br>\n<b>💻 COMPATIBILITY</b><br>\nSupports Android 7.0 and newer. Availability varies by Android version, OEM, ROM, modem, SIM, local network, and carrier.<br><br>\n<b>🛡️ PRIVACY</b>\n<ul>\n<li>No advertisements, analytics, telemetry, or trackers.</li>\n<li>No Internet permission or transmission of user data.</li>\n</ul>"
       }
     },
+    "detectedPrice": "free",
     "githubStars": 93
   },
   {
@@ -15290,7 +15412,7 @@
     "name": "EYU文件管理器",
     "shortDescription": "一个开源、可扩展的 Android 文件管理器。提供双面板管理、多存储引擎切换、完整的压缩包处理、APK 工具链与媒体浏览，代码按功能拆分为多个文件，便于维护和二次开发。",
     "longDescription": "一个开源、可扩展的 Android 文件管理器。提供双面板管理、多存储引擎切换、完整的压缩包处理、APK 工具链与媒体浏览，代码按功能拆分为多个文件，便于维护和二次开发。\n\nRelease 构建需要在 `app/build.gradle.kts` 或环境变量中配置签名信息，请勿将 keystore 提交到仓库。\n\n加密 7z 写入依赖内置 arm64 的 `7zz`（7-Zip 23.01），位于 `app/src/main/jniLibs/arm64-v8a/`。\n\n启动图标为青绿色文件夹 + 白色 EYU 镂空字，采用 Android 自适应图标（前景层 + 背景色 + mask），\n\n兼容新旧启动器。资源位于 `app/src/main/res/mipmap-*`，颜色定义于 `values/ic_launcher_colors.xml`。\n\n图标基于开源文件夹造型（Tabler Icons，MIT / Material Design Icons，Apache-2.0）用代码原创重绘，\n\n字体为 DejaVu Sans Bold；均可商用与再分发。详见 `app/src/main/LAUNCHER_ICON_LICENSE.txt`。\n\n├── MainActivity.kt / AppRoot.kt / MainScreen.kt   # 入口与全屏页面路由\n\n├── MainViewModel.kt + MainViewModel*.kt           # ViewModel 扩展文件（按功能拆分）\n\n├── FilePanel.kt / FilePanelRow.kt / FilePanelToolbar.kt / FileActionDock.kt\n\n├── DrawerContent.kt / DrawerContentGrouped.kt     # 抽屉入口 / 按类型分组折叠版\n\n├── LogViewerScreen.kt / LogViewerScreenFixed.kt   # 日志查看器 / 紧凑布局修复版",
-    "changelog": "## EYU文件管理器 自动构建版本\n\n- **构建时间**：2026.12.16 (UTC+8)\n- **内部版本**：2026.12.16.0617 (Code: 235)\n- **提交**：0e2d942f534795eed14778978b10479c8bceb50a\n- **类型**：Release APK（R8 混淆 + 资源压缩，proguard 带 `-dontoptimize`）\n\n### 本次变更\n- 补全加密ZIP浏览提取与加密ZIP、7z包内编辑\n- 修复编译：去掉ZipFile密码调用与secure字段单行的参数\n- 接通加密7z浏览：ArchiveBrowser支持密码、浏览状态加密码输入与重试\n- 接通加密7z解压：新增Encrypted7zReader并在ArchiveEngine按密码分流\n- 修正ArchiveRewriter多余括号\n- 修复7z重写写入方式与括号错误\n- 扩展压缩包删除/添加/重命名支持 7z 与 tar 系格式\n- 修复剩余编译错误：Application 泛型与 Socket 流获取\n- 修复编译错误：类型推断、suspend调用、权限与状态字段\n- 新增压缩包内文本编辑、蓝牙/WiFi Direct 传文件、回收站按容量清理\n- fix: FTP导入与扫码ImageProxy编译修复\n- feat: FTP客户端/实时扫码/Office预览/批量多目标复制/文件锁\n- feat: 文件大小单位切换（二进制/十进制）\n- fix: 修正 BinaryBitmap 包名\n- fix: 修复二维码工具编译错误(导入/解码API)\n- feat: 新增二维码工具（生成/相册识别，新建引擎+界面+入口）\n\n### 安装说明\n1. 下载下方 APK 文件\n2. 允许「未知来源」安装\n3. 可直接覆盖安装旧版本\n\n### 校验\n文件旁边附带 `SHA256SUMS.txt`，可用 App 内的「批量校验哈希」核对完整性。",
+    "changelog": "## EYU文件管理器 自动构建版本\n\n- **构建时间**：2026.12.16 (UTC+8)\n- **内部版本**：2026.12.16.2147 (Code: 236)\n- **提交**：0e2d942f534795eed14778978b10479c8bceb50a\n- **类型**：Release APK（R8 混淆 + 资源压缩，proguard 带 `-dontoptimize`）\n\n### 本次变更\n- 补全加密ZIP浏览提取与加密ZIP、7z包内编辑\n- 修复编译：去掉ZipFile密码调用与secure字段单行的参数\n- 接通加密7z浏览：ArchiveBrowser支持密码、浏览状态加密码输入与重试\n- 接通加密7z解压：新增Encrypted7zReader并在ArchiveEngine按密码分流\n- 修正ArchiveRewriter多余括号\n- 修复7z重写写入方式与括号错误\n- 扩展压缩包删除/添加/重命名支持 7z 与 tar 系格式\n- 修复剩余编译错误：Application 泛型与 Socket 流获取\n- 修复编译错误：类型推断、suspend调用、权限与状态字段\n- 新增压缩包内文本编辑、蓝牙/WiFi Direct 传文件、回收站按容量清理\n- fix: FTP导入与扫码ImageProxy编译修复\n- feat: FTP客户端/实时扫码/Office预览/批量多目标复制/文件锁\n- feat: 文件大小单位切换（二进制/十进制）\n- fix: 修正 BinaryBitmap 包名\n- fix: 修复二维码工具编译错误(导入/解码API)\n- feat: 新增二维码工具（生成/相册识别，新建引擎+界面+入口）\n\n### 安装说明\n1. 下载下方 APK 文件\n2. 允许「未知来源」安装\n3. 可直接覆盖安装旧版本\n\n### 校验\n文件旁边附带 `SHA256SUMS.txt`，可用 App 内的「批量校验哈希」核对完整性。",
     "icon": "https://raw.githubusercontent.com/y3881811-oss/ertyu/0e2d942f534795eed14778978b10479c8bceb50a/app/src/main/res/mipmap-hdpi/ic_launcher.png",
     "banner": null,
     "declaredRequiresShizuku": null,
@@ -15323,18 +15445,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,UklGRsIFAABXRUJQVlA4ILYFAABQIwCdASqwALAAPj0ejUSiIaERGQUgIAPEsbdwtuBzbw/s2xk91/Ir9gOr54xkL70+Ybyl/wPs5+enoj8wD9KP836R3qd8w38g/u/+n/xHu0/5T9jPdh6AH67daR6BX7Qemh+1/wl/tp+3ntAf+nNOe1z/OVz/+d4QdqXeAsf/5u2dzJ/Hd9H+jT1tBuzMzMzMzMzMzMzMxZi8WwY/6ztFa78e27tFJv2Y3KMmuJHVkIP3hlRm0GhwMhMFCuFmEoKmh53aIhWoVBFN+v6bFw2IoMdDz56/6Jws06l1MnCXY0JkpGnOvVSa7SelR4UsydpasTOjp8yXS0AyK+L12QlSTz+8mTNI8mWsFs0y+jRwo6Ojo6LbCd7u7u7u7u7u7u7u7cAA/vtO35mvjfSPp/4oksMRCf+JxAAACfmW1PeurbJBJ7w4PvMc2ghgWP/w3/VKRfGr0BK45fMgLvnf83bE/ysaBESECUc+f/g14oGI07x7zPxCdbyUamdafA9EicK2PWI2SjnL5Jl9dhB/8Gv9BDwI//DUin+O+X/ICYzZJlRWBDsRuoQ5ZIZsT0f8psf8+WZfdoL4bMPQHw0Tb1H4iobCA/+fB3J5lv3U0iEaKpXN3Rn7GfbKvgahDeF5TVwpfh5z1PSFmrv2++5rFzwuWD4c6HmIj4xUvyO8djYwjMGoTWeSR6PqzW/ptxwMWbfWJ6uktjgkC1FVyj5PEj4Df4/rAIkho1YN4h16oYD/Fh2GcXPr5HniPSKYlD9ZoS+RLKJl2FBcjX/bmXioZAYnxQpd9Aycp/vgHBSoTZRJjYly+yXazAmPNgw37MGl2M7r5OxSMXQcIYEiomU8tXCtJ/ixX+aHXVXoC5mR44yv/wHncHu3U/QrNiTkam+37Gd7hFHj+Heewr4DYmXDfJxcIc9bc6CrNO2EbqLJOJKOHPiCazKtWeJC/CYd6lelFSnHBwqlCuf4cTYPW0W0Tcz5a4/Aj/c+U/afOZOpo8F88/zXfoj1bUGu5d3UJv/vCpMk9rwXmXHMZZahKVFpTl5eVhJcjhnuWiKxnl8ADGYyQfTnkgpOqJUcmhatIxW0e1KC3uWdwr5jMODV68S8l9w4TNY2x7hZ/o55x/BphXcSbrKOiDr44x23VMBbY2VQOpfAo5V8Y01kQ9cv8lYV8ureb9vEnfMauJ/4tBO1wyOGRyf3f9rh6SpUhv1f1pzKrG27Ddm414AyTdjyue+3GAHvJKL67gFs18ytxYZVFmT0dc3/aBVD8wHgjczPacfQed6Umhx1UTuqNz6CbLI9eqNIf2gC5Y9Vn8fz9MugaO9bP+MOgN/ddaH70/pxDJnKZJeUZy0A5p3TUcT6bDybB8x/y4lWFQZoapT6skDbAuoEswI35ESGYEb8mmmo1U2OA/IWixURt/dDGkkB49/Yp8UtFe+gTW28pxUOMIwVhz/vwor4StuSdYX4fXuqbsVcfkddQmB7G5V36q/Z7XvdJOyH+RfSMX1rLOIWh6T+iFuXPPQL2QvYh341dU8Nc4SZsZQ8ked7b7ch8UFVrbnwiiTCTvPFjTw4A2l1NE07FIlmvyFs5TCyNuAWr0Q/maChpTWkw7kSOXpcstVwvd+pUS1n/sKgf6V6/hBfFDJFyhmhlo+tjVL4Xa+2rgZSk3vVmeusnMaZ2F01uCNytcKRVZFlt8gUDVyZpiifYzL2ZQOZgYsU+B8VvlwfXIub0FqF1RBGz9bK4Txsy7yOFqrT4MnuLVrGLwoeoCM+WhGRpFh9tXqDL8Vk8ME0BKM/6j5iIq6R92u1KKbcfsWWakEdk9f9EfjbdP5N661t5oNCM1GWDyBZkweI3fpQ8vamGwUjM0ahdpwIXMvNT6jpL+zEdDgtdD3599QeuLZ+KLJHp5ddysl+JgmFPa/yKilwHO5yRdLqh2LRqL1RYeCqMKPWIK/+2ZAAAAAA",
-    "releaseTag": "v2026.12.16-0617",
-    "version": "2026.12.16-0617",
-    "versionName": "2026.12.16.0617",
-    "versionCode": "235",
-    "releaseUrl": "https://github.com/y3881811-oss/ertyu/releases/tag/v2026.12.16-0617",
-    "publishedAt": "2026-12-15T22:20:15Z",
+    "releaseTag": "v2026.12.16-2147",
+    "version": "2026.12.16-2147",
+    "versionName": "2026.12.16.2147",
+    "versionCode": "236",
+    "releaseUrl": "https://github.com/y3881811-oss/ertyu/releases/tag/v2026.12.16-2147",
+    "publishedAt": "2026-12-16T13:50:12Z",
     "apk": {
-      "name": "EYU-FileManager-v2026.12.16-0617.apk",
-      "id": 887419104,
-      "download": "https://github.com/y3881811-oss/ertyu/releases/download/v2026.12.16-0617/EYU-FileManager-v2026.12.16-0617.apk",
+      "name": "EYU-FileManager-v2026.12.16-2147.apk",
+      "id": 890694441,
+      "download": "https://github.com/y3881811-oss/ertyu/releases/download/v2026.12.16-2147/EYU-FileManager-v2026.12.16-2147.apk",
       "size": 19166710,
-      "sha256": "5f033713c89c5dc0603acdc7d412dcf27bf83d8dc337e3bf51d103dc33ae3608",
+      "sha256": "57f714f19147ae55b149ab75af69071fbf4e04882f60289265f622d3a3379bd5",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "7c0ed0ee997b779f669252f10b8d70f17ae289021c4d0322129fb4564a3ce7b3"
@@ -15408,7 +15530,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 28,
-      "downloadCount": 7
+      "downloadCount": 5
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -17086,7 +17208,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 46,
+      "downloadCount": 47,
       "minSdkVersion": 26,
       "targetSdkVersion": 34
     },
@@ -17607,7 +17729,7 @@
       "download": "https://github.com/Yukstarlight/guang-lab/releases/download/v1.60/GuangLab-1.60.apk",
       "size": 4593528,
       "sha256": "9d8966f88bd051c32c272ad40dbaa5021d27789dc56fe1859874b29f02764d2e",
-      "downloadCount": 228,
+      "downloadCount": 246,
       "manifestPermissions": [
         {
           "name": "android.permission.CHANGE_COMPONENT_ENABLED_STATE"
@@ -18271,6 +18393,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 1
   },
   {
@@ -18325,7 +18448,7 @@
       "download": "https://github.com/superisuer/battery-stats-changer/releases/download/1.0/BSC_release.apk",
       "size": 6348784,
       "sha256": "89ccecd9ed7a59c97cc9978f618f7257f94659095a55e4de6a6528f136b0d8f0",
-      "downloadCount": 4541,
+      "downloadCount": 4555,
       "manifestPermissions": [
         {
           "name": "android.permission.VIBRATE"
@@ -18393,7 +18516,7 @@
       "download": "https://github.com/superisuer/dumpsys-battery-manager/releases/download/105/app-release.apk",
       "size": 4858664,
       "sha256": "d738bb91cffdaeea59a737a3b75f8d6f42094ea4deda2589dd90c59c48ba65c0",
-      "downloadCount": 1597,
+      "downloadCount": 1600,
       "manifestPermissions": [
         {
           "name": "com.huker667.dumpsysmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -18512,7 +18635,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 48
+      "downloadCount": 55
     },
     "variants": [
       {
@@ -18573,7 +18696,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 355
+        "downloadCount": 404
       },
       {
         "name": "magic_v2ray-v7.1-armeabi-v7a.apk",
@@ -18633,7 +18756,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 9
+        "downloadCount": 10
       },
       {
         "name": "magic_v2ray-v7.1-x86.apk",
@@ -18693,7 +18816,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 4
+        "downloadCount": 5
       },
       {
         "name": "magic_v2ray-v7.1-x86_64.apk",
@@ -18753,7 +18876,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 5
+        "downloadCount": 6
       }
     ],
     "publisherMetadataMatched": false,
@@ -19009,7 +19132,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 101
+    "githubStars": 103
   },
   {
     "name": "Kavi",
@@ -19298,14 +19421,15 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 0
   },
   {
     "name": "凚（Jin）",
     "shortDescription": "名单里的应用可冻结 / 隐藏 / 解冻 / 取消隐藏，也能在列表内直接启动；",
     "longDescription": "名单里的应用可冻结 / 隐藏 / 解冻 / 取消隐藏，也能在列表内直接启动；\n\n冻结后无法在后台运行，隐藏后如同没安装。支持半屏面板与全屏列表两种形态。\n\n使用前提：需要 Root、Shizuku 或 Dhizuku 授权；应用仅在「检查更新」时访问 GitHub Releases，不收集任何数据\n\n冻结 / 解冻本身不申请任何危险权限，全部通过 Root、Shizuku 或 Dhizuku 通道执行系统命令。\n\n环境：JDK 17、Android SDK（compileSdk 35）、Gradle 8.9。\n\nWindows 下用 `gradlew.bat`。工程根目录的 `gradle.properties` 已关闭 AGP 的非 ASCII 路径检查，可放在中文路径下。\n\n`app/build.gradle` 的 release 构建默认使用 `signingConfigs.debug`，方便直接出包自测。\n\nstoreFile file(System.getenv(\"JIN_KEYSTORE\") ?: \"release.jks\")\n\nstorePassword System.getenv(\"JIN_STORE_PASS\")\n\nkeyAlias System.getenv(\"JIN_KEY_ALIAS\")\n\nkeyPassword System.getenv(\"JIN_KEY_PASS\")\n\nrelease { signingConfig signingConfigs.release }",
-    "changelog": "v2.10.61 · 2026-12-15\n优化：一键暂停提速 29%；\n优化：一键解冻提速 74%；\n优化：取消暂停提速 22%；\n优化：外部快捷一键压制/解禁提速；\n说明：以上是 200 应用测试；\n增加：一键解冻/暂停旋转动画；\n优化：暂停/冻结互转时的动画；\n优化：长按图标菜单运行改为启动；\n优化：多选返回移到右上角且返回之前的界面；\n修复：冻结下单独暂停无标识，无取消暂停问题；\n修复：暂停时在桌面打开，回后台置灰问题；",
-    "icon": "https://raw.githubusercontent.com/by32mu/JIN-Freeze/e334d8a3e840d93f0b0b32f12c56d7ab9b70b798/app/src/main/res/drawable-nodpi/ic_sc_logo.webp",
+    "changelog": "修复：弹窗一起显示问题；\n新增：默认RootFlash-放置一个root后台，耗电忽略不计；\n调整：普通root模式现在可以自选，改名为RootLite；\n新增：RootFlash可滑块/锁屏/回后台定时，无需凚后台；\n说明1：RootF在原生Rom下，开划卡可能导致上滑应用被冻结；\n说明2：如果发生此问题，请使用lsp特权模式；\n新增：特权-定时任务(beta)，可设置定时解冻/冻结时间；\n说明1：计划任务锁屏后是否能定时，需要你们反馈；\n说明2：计划任务无需后台，激活后会在首页有标识；\n已知：关联功能有些无法在原生ROM拉起，激活lsp解决；",
+    "icon": "https://raw.githubusercontent.com/by32mu/JIN-Freeze/79d73bba2466ee1e5143ae5242ce8aabf3695a9a/app/src/main/res/drawable-nodpi/ic_sc_logo.webp",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -19336,11 +19460,11 @@
         "Shizuku legacy permission"
       ],
       "dexCalls": [
-        "Lcom/jin/freeze/core/C;->d",
-        "Lcom/jin/freeze/core/G;->T",
+        "Lcom/jin/freeze/core/G;->d",
+        "Lcom/jin/freeze/core/J;->H",
         "Lcom/jin/freeze/core/ShizukuLite;->lambda$bind$13",
-        "Lcom/jin/freeze/core/n;->i",
-        "Lcom/jin/freeze/core/n;->m0"
+        "Lcom/jin/freeze/core/n;->e",
+        "Lcom/jin/freeze/core/n;->q0"
       ],
       "otherEngines": {
         "dhizuku": [
@@ -19351,18 +19475,18 @@
       "roleBasis": "Other runtime engine detected; functional scope is inferred"
     },
     "embeddedIcon": "data:image/webp;base64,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",
-    "releaseTag": "v2.10.61",
-    "version": "2.10.61",
-    "versionName": "2.10.61",
-    "versionCode": "299",
-    "releaseUrl": "https://github.com/by32mu/JIN-Freeze/releases/tag/v2.10.61",
-    "publishedAt": "2026-12-15T11:24:35Z",
+    "releaseTag": "v2.10.62",
+    "version": "2.10.62",
+    "versionName": "2.10.62",
+    "versionCode": "300",
+    "releaseUrl": "https://github.com/by32mu/JIN-Freeze/releases/tag/v2.10.62",
+    "publishedAt": "2026-12-16T13:57:44Z",
     "apk": {
-      "name": "Jin-2.10.61.apk",
-      "id": 886244375,
-      "download": "https://github.com/by32mu/JIN-Freeze/releases/download/v2.10.61/Jin-2.10.61.apk",
-      "size": 2457082,
-      "sha256": "41f8066b60b971d4fa2e94cc22c5a094f874d68b27470acffe30e8d84472c1ef",
+      "name": "Jin-2.10.62.apk",
+      "id": 891525458,
+      "download": "https://github.com/by32mu/JIN-Freeze/releases/download/v2.10.62/Jin-2.10.62.apk",
+      "size": 2497967,
+      "sha256": "09354e49894eda603c797aaeaa33aa944cd8c735a5cec2b146bf96c157a74cbd",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "ad0839499d59090e1a4241ea48e320cbe047c145b5967d9ff0fa6a533a88f4cc"
@@ -19390,10 +19514,16 @@
           "name": "android.permission.QUERY_ALL_PACKAGES"
         },
         {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
           "name": "android.permission.REORDER_TASKS"
         },
         {
           "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.SCHEDULE_EXACT_ALARM"
         },
         {
           "name": "android.permission.SYSTEM_ALERT_WINDOW"
@@ -19406,6 +19536,9 @@
         },
         {
           "name": "android.permission.VIBRATE"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
         },
         {
           "name": "android.permission.WRITE_EXTERNAL_STORAGE",
@@ -19427,7 +19560,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 34,
-      "downloadCount": 31
+      "downloadCount": 12
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -19688,6 +19821,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 1
   },
   {
@@ -19809,7 +19943,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 102
+    "githubStars": 104
   },
   {
     "name": "JoJo-GH-Arabic-Launcher",
@@ -19986,7 +20120,7 @@
       "signerSha256Set": [
         "89cd74c05a2bf5d50e742614926d5e5d015b9b344d8576963f130310347b10f5"
       ],
-      "downloadCount": 4962,
+      "downloadCount": 5038,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -20378,7 +20512,7 @@
       "download": "https://github.com/kellyiscute/hciscope/releases/download/v1.0.0/hciscope-1.0.0.apk",
       "size": 6554468,
       "sha256": "e5dc239b497f5389768a6e27cb66774c692adb9a0b3a0c9d872c0cc16eef8ff3",
-      "downloadCount": 166,
+      "downloadCount": 171,
       "manifestPermissions": [
         {
           "name": "com.kelly.bledebugger.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -20532,7 +20666,7 @@
       "download": "https://github.com/kinou-p/android-open-mapper/releases/download/v1.4.0/OpenMapper-latest.apk",
       "size": 2261409,
       "sha256": "43e32356994c515371001a3f31cfe22dba2eba92c77060fac895634cd2a75e08",
-      "downloadCount": 3100,
+      "downloadCount": 3132,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -20584,7 +20718,7 @@
         "sha256": "43e32356994c515371001a3f31cfe22dba2eba92c77060fac895634cd2a75e08",
         "versionCode": "16",
         "versionName": "1.4.0",
-        "downloadCount": 1075,
+        "downloadCount": 1092,
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -20850,7 +20984,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 429
+      "downloadCount": 434
     },
     "variants": [
       {
@@ -21011,7 +21145,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 45
+        "downloadCount": 47
       },
       {
         "name": "omnishizuku-v2.0.54-manager-universal-release.apk",
@@ -21171,11 +21305,11 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 119
+        "downloadCount": 128
       }
     ],
     "publisherMetadataMatched": false,
-    "githubStars": 150
+    "githubStars": 151
   },
   {
     "name": "galaxy-optimization-advanced-tool",
@@ -21294,11 +21428,11 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 35,
-      "downloadCount": 391
+      "downloadCount": 465
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 21
+    "githubStars": 22
   },
   {
     "name": "LY Files · 岚文件",
@@ -22943,7 +23077,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 38
+      "downloadCount": 46
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -23030,7 +23164,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 137
+      "downloadCount": 146
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -23179,7 +23313,7 @@
       "download": "https://github.com/yashsaxena15/FrameScope/releases/download/v1.3.0/FrameScope-1.3.0.apk",
       "size": 213422,
       "sha256": "eac5867102db260485c789ac8dfa8dfebc3795b05528ae86b5c11422dc65d4e5",
-      "downloadCount": 915,
+      "downloadCount": 933,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -23857,6 +23991,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 8
   },
   {
@@ -24216,7 +24351,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 109
+      "downloadCount": 112
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -24629,6 +24764,7 @@
       }
     ],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 1
   },
   {
@@ -24963,7 +25099,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 7,
+      "downloadCount": 8,
       "minSdkVersion": 31,
       "targetSdkVersion": 35
     },
@@ -25021,7 +25157,7 @@
       "download": "https://github.com/Yukstarlight/NekoType/releases/download/NekoType-latestversion/NekoType-v3.0.0.apk",
       "size": 8548501,
       "sha256": "118ab64626272327d7d499cfa83999497f3e1b05ec1e367945164bc7260c9ef8",
-      "downloadCount": 559,
+      "downloadCount": 562,
       "manifestPermissions": [
         {
           "name": "android.permission.BIND_ACCESSIBILITY_SERVICE"
@@ -25834,11 +25970,11 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 777
+      "downloadCount": 879
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 115
+    "githubStars": 116
   },
   {
     "name": "NNA Clicker",
@@ -25917,7 +26053,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 15
+    "githubStars": 16
   },
   {
     "name": "🥧 LMT Launcher Revived",
@@ -26099,7 +26235,7 @@
       "download": "https://github.com/northmendo/Appzuku/releases/download/Release-1.3.16/Appzuku-1.3.16.apk",
       "size": 2889835,
       "sha256": "ea8142c38ed78f02253825131db41fbee3d42aae6c1b27c07625f45f2d6fe27d",
-      "downloadCount": 13476,
+      "downloadCount": 13505,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -26320,7 +26456,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 22
+      "downloadCount": 23
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -26628,7 +26764,7 @@
       "download": "https://github.com/pkok1099/imgtxd-studio/releases/download/v3.5.1/GTA_Img_Studio.apk",
       "size": 4704899,
       "sha256": "e19a776ce9ef72b1c666841076da7ec7501f8472f67783af6f0de63c8b415804",
-      "downloadCount": 179,
+      "downloadCount": 188,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -27273,7 +27409,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 4855
+    "githubStars": 4864
   },
   {
     "name": "PadDisplay v1.0.6",
@@ -27451,6 +27587,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 1
   },
   {
@@ -27554,7 +27691,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 36,
-      "downloadCount": 40
+      "downloadCount": 63
     },
     "variants": [
       {
@@ -27685,7 +27822,7 @@
       }
     ],
     "publisherMetadataMatched": false,
-    "githubStars": 28
+    "githubStars": 29
   },
   {
     "name": "PersonalGuard",
@@ -28020,6 +28157,115 @@
     "githubStars": 0
   },
   {
+    "name": "幻声AI · PhantomVoice",
+    "shortDescription": "1. **下载安装**：前往 [Releases](https://github.com/dafeiyu-ya/PhantomVoice/releases/latest) 下载最新 `PhantomVoice-v*-release.apk` 安装（要求 **Android 14+**，`arm64-v8a`）。",
+    "longDescription": "1. **下载安装**：前往 [Releases](https://github.com/dafeiyu-ya/PhantomVoice/releases/latest) 下载最新 `PhantomVoice-v*-release.apk` 安装（要求 **Android 14+**，`arm64-v8a`）。\n\n3. **填入语音密钥**：进入「设置 → 03 豆包语音服务」填入火山引擎 `X-Api-Key`（需开通豆包流式 ASR 与 Seed TTS 3.0）并点击试听确认连通；使用实时翻译时按需在「04 翻译引擎」配置方舟或同声传译 2.0 密钥。\n\n4. **勾选应用并启动**：在「应用」页勾选需要生效的目标 App，回到「声控」首页点击启动，切至目标应用后会自动出现波浪悬浮球。\n\ngradle :app:testDebugUnitTest :app:lintRelease :app:assembleRelease",
+    "changelog": "## v2.4.12 — 冷门边界清零补丁\n\n### 核心修复\n- **修复旋屏/折叠屏切换期间启动预检回调已销毁 Activity 崩溃**：`PhantomViewModel` 改为通过一次性事件流 `startPreflightPassedEvents` 通知预检通过，`MainActivity` 在 `lifecycleScope` + `repeatOnLifecycle(STARTED)` 中收集触发权限申请与启动（附 `isFinishing || isDestroyed` 防御），彻底杜绝调用已注销 `permissionLauncher` 抛 `IllegalStateException`，同时旋屏后无缝接续启动。\n- **修复录音发送首帧发布顺序与作用域自动收尾竞态**：`VoiceChangerPipeline.startRecordClip()` 改为先重置计时与 VAD 状态再通过 `@Volatile` 发布 `stagedRecordCh`；自动收尾通过 `finishRecordClipInternal(expectedCh)` 校验通道归属，杜绝旧录音自动收尾误关新录音通道。\n- **修复 WebSocket 空 Close 帧（`code == 1005`）误报连接故障**：新增 `safeWebSocketCloseCode` 过滤 RFC 6455 保留码（`1004..1006 / 1015`）与越界码统一回退 `1000` 并 `runCatching` 包裹，覆盖豆包语音客户端与同传 2.0 全部 `onClosing` 回调。\n\n### 质量验证\n- 单元测试：**127 项**（126 通过、1 项实网跳过、0 失败）\n- Release Lint：**0 错误 / 0 警告**，Kotlin 编译：**0 警告**",
+    "icon": "https://raw.githubusercontent.com/dafeiyu-ya/PhantomVoice/86e13e0458efc316882bf65c847ad2702e843377/app/src/main/res/drawable-nodpi/voice_logo.png",
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "README",
+      "shortDescription": "README",
+      "longDescription": "README",
+      "icon": "repository asset",
+      "changelog": "GitHub Release"
+    },
+    "package": "com.phantomvoice.app",
+    "repository": "dafeiyu-ya/PhantomVoice",
+    "sourceType": "source_available",
+    "license": "GPL-3.0",
+    "shizukuRole": "mandatory",
+    "evidence": {
+      "sourceCalls": [
+        "app/src/main/java/com/phantomvoice/app/bridge/ShizukuBridgeHelper.kt"
+      ],
+      "sourceManifest": [
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [
+        "Lrj1;->h"
+      ],
+      "otherEngines": {},
+      "dexComplete": true,
+      "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
+    },
+    "releaseTag": "v2.4.12",
+    "version": "2.4.12",
+    "versionName": "2.4.12",
+    "versionCode": "114",
+    "releaseUrl": "https://github.com/dafeiyu-ya/PhantomVoice/releases/tag/v2.4.12",
+    "publishedAt": "2026-12-16T22:30:55Z",
+    "apk": {
+      "name": "AI-v2.4.12-release.apk",
+      "id": 892772574,
+      "download": "https://github.com/dafeiyu-ya/PhantomVoice/releases/download/v2.4.12/AI-v2.4.12-release.apk",
+      "size": 4844275,
+      "sha256": "9787673c0829c8dc1403aa1ee8df6ac4b904f51f9a16f7f75779bc0985c10edb",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "102e836f63fccf06d556bbcb01280d16360eae833dc89bb8ae8cba3f3d973d9b"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.POST_PROMOTED_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.QUERY_ALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.READ_PHONE_STATE"
+        },
+        {
+          "name": "android.permission.RECORD_AUDIO"
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "android.permission.VIBRATE"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "com.phantomvoice.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 34,
+      "targetSdkVersion": 37,
+      "downloadCount": 5
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 1
+  },
+  {
     "name": "Phone Inspector PRO 6.6.0 (experimental)",
     "shortDescription": "Universal Android diagnostics based on Galaxy Inspector 5.2. General Android APIs and manual hardware checks target Android 8+ (API 26); Local ADB deep scan requires Android 11+ (A",
     "longDescription": "Universal Android diagnostics based on Galaxy Inspector 5.2. General Android APIs and manual hardware checks target Android 8+ (API 26); Local ADB deep scan requires Android 11+ (API 30), compatible OS, approved pairing and Wi-Fi. Older WebView versions may need updating. Manufacturer profiles: Samsung, Xiaomi/Redmi/POCO, Google, OnePlus/Oppo/Realme, Vivo/iQOO, Motorola/Lenovo, Huawei/Honor, Nothing and generic fallback. Profiles read candidate OEM nodes; availability varies. No claim of testing all models. Non-Android Huawei HarmonyOS and iOS are not supported. Samsung-only ASOC/usage interpretation is isolated; generic cycle count uses reported direct counts. Capacity ratio uses same battery node charge_full and charge_full_design, not current charge percentage. Categorical health is not a capacity measurement. No vendor repair-history database or guaranteed component authenticity.\n\nLocal-only Android diagnostics. One button starts automatic port discovery, pairing assistance, deep scan, and hardware test workflow. First-time Android approval, enabling Wireless debugging, and entering the six-digit code are still required if not already authorized. Pairing code can be entered via notification or split screen. Persistent key stored in private no-backup directory. Optional, explicit WRITE_SECURE_SETTINGS consent enables future auto-toggle on supported devices; it is a broad persistent developer permission, not required for normal tests. App only writes adb_wifi_enabled and grants its own permission after explicit opt-in. Disconnects and attempts to restore initially-off wireless debugging; verifies status and warns if restoration fails. Does not change developer options master switch or revoke unrelated pairings. Forget Galaxy Inspector manually in paired devices to remove trust. No arbitrary shell input, no remote hosts, no cloud data. Any OEM may deny settings changes and access; no root or bypass of security prompts. Debug APK build only; real phone testing pending. New application ID avoids debug-signature conflicts with earlier builds. Build: JDK17, SDK35, Gradle8.9, AGP8.7.3. Dependencies: libadb-android 3.1.1, Conscrypt, Bouncy Castle. The test wizard retains user-confirmed tests. Diagnostic results do not prove component originality.\n\nLocal baseline is saved only by user choice; comparison requires matching readable device serial and model. Candidate OEM sysfs fields may be absent or blocked. Changed IDs and counter/date changes are evidence, not proof of replacement; matching IDs do not prove factory originality. No direct access to official vendor repair records is implemented. Dashboard separates ASOC estimate, charge-equivalent cycles and battery first-use date. App uses new ID to avoid debug signing conflicts; first pairing and settings consent are required again. Tests cover classification logic, not physical devices.\n\nForeground-only, explicit charging/discharging session; no ADB, forced load, battery setting change or background monitoring. Samples Android BatteryManager current, remaining charge counter, level, temperature, plug and status every 5 seconds. Ends on app leaving foreground, unsafe/unknown temperature, plug/status changes, large sample gap, charge boundaries, 30 percentage points target, or user stop. Requires at least 20 percentage points and 15 minutes. Computes counter-delta and signed trapezoidal current integration separately. Both originate in the phone fuel gauge and are not independent laboratory measurements. If both estimates disagree by >15%, no combined capacity. Single-source estimate is limited-confidence. Optional user-confirmed design reference converts capacity to estimated health. Shows ASOC and raw BSOH separately; no proof of tampering. Last result is local only. Device tests pending. New application ID avoids debug-signature conflicts; prior app data does not migrate.\n\nSamsung cumulative-use estimate is preserved separately from generic direct counters, including when a generic counter reports zero. The primary deep scan tile and general battery tile update after a successful scan. Disagreement is shown with provenance. Regression fixtures exercise the real parser. New application ID avoids debug signing conflicts; initial pairing and local data must be set up again.\n\nPermanent package com.phoneinspector.mobile from 6.2.0 onward. Earlier debug builds have different packages and signing identities: install this signed release once. Setup repository Actions secret PHONEINSPECTOR_SIGNING with two lines (private PKCS12 password and base64 PKCS12), alias phoneinspector; retain it privately. Only the certificate fingerprint is public. Do not commit the signing key, password, or base64. With missing secret, CI compiles release but does not publish an unsigned update. Stable releases include PhoneInspector.apk and update.json. Increment both versionCode and versionName for every release. Updater checks GitHub when launched, downloads on user consent, validates package, higher version, size, SHA-256, pinned signing certificate; Android installer independently checks APK signature. Only allowed HTTPS GitHub asset hosts; no phone reports transmitted. Android may require allow-from-this-source and explicit installation confirmation. Updates do not require ADB and never bypass OS security. Existing diagnostic functions remain usable offline. Real-device installation test pending.\n\nSingle deep scan automatically executes bounded read-only probes, parses raw LLB calibration/manufacturing fields, panel OCTA/cell/date and camera module/calibration paths; records a narrow healthd efs_buf line if readable and discovers candidate repair services/packages without invoking private methods. Source references: https://github.com/yunsoft-inc/Samsung-ADB-Battery-Checker/blob/main/main.py ; https://github.com/Paranjayy/samsung-battery-analyzer/blob/main/battery_analyzer.py ; https://github.com/salvogiangri/UN1CA/blob/main/target/a71/patches/camera/ueventd.rc.diff ",
@@ -28129,7 +28375,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 13
+      "downloadCount": 14
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -28502,7 +28748,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 8
+      "downloadCount": 10
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -28896,7 +29142,7 @@
       "download": "https://github.com/ramizarif/ramrom-emu-manager/releases/download/v0.1.2/RamROM-Emu-Manager-0.1.2.apk",
       "size": 32049214,
       "sha256": "3b5591514f609a02ff71f2acee2ce08d9f2bb3152d772658143c8157c8a4ceee",
-      "downloadCount": 104,
+      "downloadCount": 111,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -29066,7 +29312,7 @@
       "download": "https://github.com/rayenghanmi/RyTuneX-Android/releases/download/v2.0.0/RyTuneX-Android-v2.0.0.apk",
       "size": 3262795,
       "sha256": "cef181d102fc9b4070a3f2aa34ec404c093d9fddb3d63fbe7b51b544864144b6",
-      "downloadCount": 785,
+      "downloadCount": 794,
       "manifestPermissions": [
         {
           "name": "android.permission.INTERNET"
@@ -29366,7 +29612,7 @@
       "signerSha256Set": [
         "3420d02c511820aadb9eac28190f2d95d115101d8245e9c488a6e356226babc8"
       ],
-      "downloadCount": 280,
+      "downloadCount": 290,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -29560,7 +29806,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 35,
-      "downloadCount": 7
+      "downloadCount": 8
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -30119,7 +30365,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 31
+      "downloadCount": 43
     },
     "variants": [
       {
@@ -30192,7 +30438,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 7
+        "downloadCount": 8
       },
       {
         "name": "app-universal-release.apk",
@@ -30264,11 +30510,138 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 39
+        "downloadCount": 46
       }
     ],
     "publisherMetadataMatched": true,
     "githubStars": 38
+  },
+  {
+    "name": "Zai",
+    "shortDescription": "精简、轻量的 Android 手机 AI 操控客户端，专为单机高效操控手机设计。",
+    "longDescription": "精简、轻量的 Android 手机 AI 操控客户端，专为单机高效操控手机设计。\n\n1. 前往 [GitHub Releases](https://github.com/haaharden/Zai/releases/latest) 下载 `Zai-v*.apk` 直接安装。\n\n2. 后续升级打开 **Zai → 设置 → 应用更新与内核热更 → 检查更新**：\n\n产物自动输出至 `app/src/main/assets/pi/host.js` 与 `index.html`。\n\n.\\gradlew.bat testDebugUnitTest assembleRelease\n\nRelease APK 位于：`app\\build\\outputs\\apk\\release\\app-release.apk`。",
+    "changelog": "## Agent 输出排版引擎与 DSH 风格过程卡片全面重构（v0.2.23）\n\n### 出版级 Markdown 排版（[ZaiMarkdownParser] & [ZaiMarkdown]）\n- **新增 GFM 表格卡片**：支持表头加粗、斑马纹轻分隔、左/中/右列对齐、智能列宽与横向滑动\n- **新增 GitHub Callout 提示卡与任务清单**：支持 > [!NOTE/TIP/IMPORTANT/WARNING/CAUTION] 语义卡片与 - [ ] / - [x] 勾选清单\n- **重做块间节奏与全高引用块**：差异化标题前距 / 段距 / 列表项紧凑距、分级项目符号（• / ◦ / –）、IntrinsicSize.Min 撑满整段高度的左侧圆角引用条\n- **递归嵌套行内解析**：彻底修复 **加粗里的 \\code\\**、**[链接](url)** 露原始星号问题，优化行内代码微着色与流式尾部脉动光标\n\n### 多语言代码语法高亮（[ZaiCodeHighlighter]）\n- 零依赖内置词法高亮器，支持 Kotlin / Python / JS / TS / Go / Rust / Bash / JSON / YAML / SQL / Diff，配 Apple Light 与 Deep Space Dark 双主题低饱和配色\n- 代码块新增「自动换行切换」、长代码一键收起与带震感反馈的复制按钮\n\n### DSH Go 风格 Agent 过程卡片（[ChatMessageViews]）\n- **思考过程卡**：思考中自动展示 2 行实时末尾预览 + 实时计时（深度思考中 · 3.2s），开始输出正文后平滑收起，展开后支持 Markdown 排版\n- **工具调用时间线卡**：默认收起为单行摘要胶囊（状态灯 + 当前动作 / 总步数），点击弹簧展开为结构化纵向时间线（每步状态、工具名徽章、详情展开）",
+    "icon": "https://raw.githubusercontent.com/haaharden/Zai/6cebdcd7b2b47babc592835ad180e69a56df559a/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "README",
+      "shortDescription": "README",
+      "longDescription": "README",
+      "icon": "repository asset",
+      "changelog": "GitHub Release"
+    },
+    "package": "com.self.zai",
+    "repository": "haaharden/Zai",
+    "sourceType": "source_available",
+    "license": null,
+    "shizukuRole": "mandatory",
+    "evidence": {
+      "sourceCalls": [
+        "app/src/main/kotlin/com/self/zai/shell/ShizukuBridge.kt"
+      ],
+      "sourceManifest": [
+        "ShizukuProvider"
+      ],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [
+        "Lcom/self/zai/shell/ShizukuBridge$ensureService$2;->invokeSuspend",
+        "Lcom/self/zai/shell/ShizukuBridge;->bindAsync",
+        "Lcom/self/zai/shell/ShizukuBridge;->requestPermission"
+      ],
+      "otherEngines": {},
+      "dexComplete": true,
+      "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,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",
+    "releaseTag": "v0.2.23",
+    "version": "0.2.23",
+    "versionName": "0.2.23",
+    "versionCode": "35",
+    "releaseUrl": "https://github.com/haaharden/Zai/releases/tag/v0.2.23",
+    "publishedAt": "2026-11-29T03:07:17Z",
+    "apk": {
+      "name": "Zai-v0.2.23-release.apk",
+      "id": 806895231,
+      "download": "https://github.com/haaharden/Zai/releases/download/v0.2.23/Zai-v0.2.23-release.apk",
+      "size": 4391566,
+      "sha256": "de9dc1d0a2d0fc032bfd8f0b1d84b99fe10532f981bdab8fccf21f0cfe39d9ec",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "cc25853039cf371263bc76b54034b7230403aeaafbe7881db2d143f66ef9fbcd"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.ACCESS_NETWORK_STATE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.QUERY_ALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.READ_CALENDAR"
+        },
+        {
+          "name": "android.permission.READ_CONTACTS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.RECORD_AUDIO"
+        },
+        {
+          "name": "android.permission.REORDER_TASKS"
+        },
+        {
+          "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+        },
+        {
+          "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "android.permission.WRITE_CALENDAR"
+        },
+        {
+          "name": "android.permission.WRITE_SECURE_SETTINGS"
+        },
+        {
+          "name": "com.android.alarm.permission.SET_ALARM"
+        },
+        {
+          "name": "com.self.zai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        }
+      ],
+      "minSdkVersion": 29,
+      "targetSdkVersion": 35,
+      "downloadCount": 5
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 1
   },
   {
     "name": "SeparateAppSound",
@@ -30355,7 +30728,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 756
+      "downloadCount": 815
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -30456,7 +30829,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 37,
-      "downloadCount": 2049
+      "downloadCount": 2094
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -30540,7 +30913,7 @@
       "download": "https://github.com/sklndev/Service-Keeper/releases/download/v1.0.5/app-arm64-v8a-release.apk",
       "size": 20793164,
       "sha256": "e6802c63cb71037c0d562c491d4ca0796afc443942ae3f4bebf8431187a1a37d",
-      "downloadCount": 1080,
+      "downloadCount": 1087,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -30641,7 +31014,7 @@
         "sha256": "4d706d6ba666943dd3841df7c937189f4adf7e723324152b55718ee1153515fc",
         "versionCode": "4",
         "versionName": "1.0.5",
-        "downloadCount": 1641,
+        "downloadCount": 1647,
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -30802,7 +31175,7 @@
       "download": "https://github.com/shynoiddev/FireWall-Blocks/releases/download/v1.5.shynoid/FireWall.Blocks.V.1.5.shynoid.apk",
       "size": 12681333,
       "sha256": "39b1fea1663241083d2bf2d8358dbe31388c4e2a7379d7abb685655eb586ab85",
-      "downloadCount": 7147,
+      "downloadCount": 7173,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -31208,7 +31581,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 13
+      "downloadCount": 14
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -31293,7 +31666,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 60
+      "downloadCount": 67
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -31426,7 +31799,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 5
+      "downloadCount": 15
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -31659,7 +32032,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 37,
-      "downloadCount": 412
+      "downloadCount": 536
     },
     "variants": [
       {
@@ -31799,11 +32172,11 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 37,
-        "downloadCount": 360
+        "downloadCount": 462
       }
     ],
     "publisherMetadataMatched": false,
-    "githubStars": 448
+    "githubStars": 451
   },
   {
     "name": "sth key",
@@ -32127,11 +32500,11 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 37,
-      "downloadCount": 51
+      "downloadCount": 159
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 63
+    "githubStars": 68
   },
   {
     "name": "SplitSwipe",
@@ -32202,7 +32575,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 6
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -32572,7 +32945,7 @@
       "signerSha256Set": [
         "535359416f5dff1186d0ef3ec289b5d4a9e8e7ae4c7e05ab5af7e183df4fdfd7"
       ],
-      "downloadCount": 26,
+      "downloadCount": 28,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -32804,7 +33177,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 37,
-      "downloadCount": 150
+      "downloadCount": 157
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -32865,7 +33238,7 @@
       "download": "https://github.com/aunchagaonkar/NetworkSwitch/releases/download/v1.1.0/NetworkSwitch-v1.1.0.apk",
       "size": 3540843,
       "sha256": "29cc70db20c866b0eccefa8467b07fe156f5a62962fbcb6c02b95e63e89c3841",
-      "downloadCount": 26432,
+      "downloadCount": 26460,
       "manifestPermissions": [
         {
           "name": "com.supernova.networkswitch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -32943,7 +33316,7 @@
       "download": "https://github.com/thejaustin/SuperShade/releases/download/v1.9.37/supershade-v1.9.37.apk",
       "size": 6992845,
       "sha256": "f120bde95c46967f385944f6c597d8126c8b7b92a06f50a1ca1da5f991b4b1b5",
-      "downloadCount": 1295,
+      "downloadCount": 1357,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -33432,6 +33805,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 42
   },
   {
@@ -33575,6 +33949,7 @@
         "longDescription": "SysReadout Monitor shows everything your Android phone will tell you about itself, grouped into pages you swipe between. Each page looks like a KDE Konsole session on Fedora: Breeze colours, the Hack font and a bash prompt, with colour used only for meaning (green fine, orange warning, red critical).\n\nIt works only while you look at it, and only for the page on screen, so it costs almost nothing the rest of the time. Three optional background features are off by default: live home-screen widgets (digits, a gauge, a graph with 24 hours of history, in your colours), a live number in the status bar, and a permanent readout notification. You accept one consent for all of them. When you switch one on, a background service keeps it up to date. The lock screen shows nothing by default, and a swipe on a notification switches its feature off.\n\nThe pages:\n* sys (fastfetch): device, chipset, GPU and display; the Android build, fingerprint, security patch and how old it is, Play system update, encryption, verified boot and SELinux; how the kernel was built, bootloader and baseband; WebView and Play services versions; uptime.\n* cpu (top): a meter per core, clocks, load, thermal status, every temperature sensor, the busiest processes.\n* mem (free -h): RAM and swap meters, memory detail, processes by memory.\n* power (upower -d): everything the battery reports: meter, voltage, current, watts, charger, cycles, capacity; with Shizuku, drain since the last charge with the screen on and off, doze, time left, use by part of the phone and by app, wake locks.\n* net (ip addr; ss -tunp): connection, Wi-Fi and mobile signal in words, IP, serving cell, 5G and LTE-CA, traffic today and this month, open connections per app with server names, DNS lookups per app.\n* scan: every Wi-Fi access point and Bluetooth device in range with its signal in dBm and %, how steady it is, and whether it's getting stronger. Find the best network in the garden shed, or tap a lost watch and walk until the meter fills.\n* apps: screen time and unlocks today, notifications per app, foreground services still running.\n* sensors: light, pressure, compass, GPS fix and every satellite, sunrise and sunset, moon phase, steps, Bluetooth devices and their battery, what's playing, next alarm.\n* storage (df -h): storage meters, file systems, the biggest apps.\n* journal (journalctl -f): a live event log: network and power changes, installs, app switches, services, screen and lock, new processes and connections, errors from logcat, DNS lookups, notifications.\n* shell: type commands and see their output, as your own shell on the phone.\n\nLong-press any line to copy it; pinch to change the text size. The gear icon on the tab strip opens Settings, with normal Android screens.\n\nDeeper monitoring, when you allow it. Every permission is asked for only when you tap the thing that needs it:\n* Shizuku (optional, guided setup inside the app): processes, connections, per-core load, temperatures, wake locks, battery use per app, logcat, and the shell runs with the access adb has. Everything else works without it.\n* Usage access: screen time, traffic per app, app sizes, app and screen events.\n* Notification access: notification counts and events, what's playing.\n* Location, phone, nearby devices, Bluetooth, activity: Wi-Fi and cell details, satellites, Bluetooth signal, steps.\n* The optional DNS monitor, a local VPN that carries only DNS: which app looks up which server.\n\nNo ads, no analytics, no tracking, no accounts. Nothing is sent anywhere; the only network use is the optional DNS monitor passing your apps' own lookups on to the DNS server your network names, and optional reverse-DNS lookups of connection addresses.\n\nForked from SysReadout Launcher. Free software under the GNU GPL v3.\n\nSupport: the app is free. Donations are optional: https://ko-fi.com/asnidev"
       }
     },
+    "detectedPrice": "free",
     "githubStars": 29
   },
   {
@@ -33729,7 +34104,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 5
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -33792,7 +34167,7 @@
       "signerSha256Set": [
         "a4c0eec5b98a245332b5bcfe48f1b3b925e3dac87dbffd9b8f4286918b143ca4"
       ],
-      "downloadCount": 173283,
+      "downloadCount": 178755,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -33880,7 +34255,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 775
+    "githubStars": 793
   },
   {
     "name": "Bypass Charging (Samsung Galaxy) — v2.1",
@@ -34480,6 +34855,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 35
   },
   {
@@ -34560,7 +34936,7 @@
       ],
       "minSdkVersion": 21,
       "targetSdkVersion": 35,
-      "downloadCount": 5
+      "downloadCount": 8
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -35566,7 +35942,7 @@
       "signerSha256Set": [
         "1cdaaa9b7fdbaa1abefdd61b59d8f72aa6e63f656c2988b8f47b9ee5ab95eefc"
       ],
-      "downloadCount": 1383,
+      "downloadCount": 1671,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -40419,7 +40795,7 @@
       "download": "https://github.com/trinadhthatakula/Thor/releases/download/v1.98.0/foss-release.apk",
       "size": 5134978,
       "sha256": "73320d370e230e785444e18448e73432388c1820b04ebfc6de3bd3c0895e8be4",
-      "downloadCount": 2392,
+      "downloadCount": 2427,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -40495,7 +40871,7 @@
         "sha256": "663c84c8c83aea0eb9bde58b67f04d30f9b6a513edc1346ddb96f34d1884416d",
         "versionCode": "1980",
         "versionName": "1.98.0",
-        "downloadCount": 1828,
+        "downloadCount": 1855,
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -40567,7 +40943,7 @@
       }
     ],
     "publisherMetadataMatched": true,
-    "githubStars": 703
+    "githubStars": 704
   },
   {
     "name": "Vanillify",
@@ -40658,6 +41034,7 @@
         "longDescription": "Vanillify makes your Android phone vanilla again: it removes the apps your phone came with that you never asked for, stops background data sharing and always-on listening, and keeps it that way. No root and no computer needed: it works through Shizuku, which gives it the same rights as adb.\n\nEvery change can be undone, and nothing happens until you confirm it.\n\nWhat it does:\n* Apps: every preinstalled app with its real name, icon and a safety rating from the Universal Android Debloater community list (about 5,400 packages from all major manufacturers and carriers), plus Vanillify's own findings verified on real phones, such as which apps upload usage data or hold a device-financing lock. Remove, disable or restore one app or many at once.\n* Dependencies: before you remove an app, see which apps depend on it, what it depends on, and whether the system uses it as your home screen, keyboard, phone, SMS or browser app. Vanillify warns you before you remove something other apps need.\n* Privacy settings: stop Wi-Fi and Bluetooth scanning while they are off, stop uploading your apps and Wi-Fi scans to Google, turn off crash reports, and choose an encrypted Private DNS that blocks ads and trackers in every app.\n* Microphone: block the microphone for the apps that run all the time, such as \"Hey Google\", which Android's \"only while using the app\" does not cover.\n* Per-app firewall (Android 14 and later): cut an app off from the internet using Android's own firewall. No VPN slot taken.\n* Kept that way: Android resets microphone and network blocks at every restart. Vanillify puts them back as soon as Shizuku runs again, and reminds you if it isn't running.\n* One tap: \"Vanillify\" lists every recommended change with a checkbox, with the safe ones pre-selected. You review, then apply.\n* History: every change is recorded and can be undone, one at a time or several together.\n\nApps are removed for your user only (pm uninstall --user 0): nothing on the system partition changes, so a removed app can always come back. A factory reset restores everything.\n\nPermissions:\n* Shizuku (required to make changes): runs the same commands adb would. Browsing the app lists works without it.\n* Query all packages: to list every app with its name and icon.\n* Start at boot and notifications: to put your blocks back after a restart, or tell you Shizuku needs starting.\n\nVanillify has no internet permission: it cannot send anything anywhere. No ads, no analytics, no accounts.\n\nApp ratings come from the Universal Android Debloater Next Generation community list (GPL-3.0). Free software under the GNU GPL v3."
       }
     },
+    "detectedPrice": "free",
     "githubStars": 35
   },
   {
@@ -40984,7 +41361,7 @@
       "download": "https://github.com/vinstall/VInstall/releases/download/v0.4.6/VInstall-v0.4.6.apk",
       "size": 2988467,
       "sha256": "f2f0b266763948ecef1b20841e4ebd472be34a3788fb903f2fbf89d7f5b1a9de",
-      "downloadCount": 2027,
+      "downloadCount": 2055,
       "manifestPermissions": [
         {
           "name": "android.permission.DELETE_PACKAGES"
@@ -41545,7 +41922,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 2
+      "downloadCount": 3
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -42106,7 +42483,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 16
+      "downloadCount": 17
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -42598,7 +42975,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 105
+    "githubStars": 107
   },
   {
     "name": "杏菜的口袋",
@@ -42714,7 +43091,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 16
+      "downloadCount": 23
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -42768,7 +43145,7 @@
       "download": "https://github.com/yshalsager/ShizukuShortcuts/releases/download/v0.6.1/ShizukuShortcuts-v0.6.1-release.apk",
       "size": 1263491,
       "sha256": "8602b13598689a45501b6045ca73ed9c11af8fb4d9f479292e2dfe76c7645260",
-      "downloadCount": 594,
+      "downloadCount": 606,
       "manifestPermissions": [
         {
           "name": "com.yshalsager.shizukushortcuts.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -43501,7 +43878,9 @@
       "download": "https://github.com/zhizhu0002/ZhiCode/releases/download/1.1.0/ZhiCode.1.1.0.apk",
       "size": 69523853,
       "sha256": "f660fcc46e8a57cc865ce64a12a7cbc8061412e1146ae605344395700993f7af",
-      "downloadCount": 115
+      "downloadCount": 115,
+      "minSdkVersion": 24,
+      "targetSdkVersion": 28
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -43703,7 +44082,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 102
+    "githubStars": 103
   },
   {
     "name": "ScrollIt (Internal Samsung Auto-Scroll Tool)",
@@ -44343,7 +44722,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 20
+      "downloadCount": 29
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -44802,7 +45181,7 @@
       "signerSha256Set": [
         "da952ed6afcdd58650604eb3e75166a9d6cf0d85c6b668cf98b404f324bb7b51"
       ],
-      "downloadCount": 9999,
+      "downloadCount": 10275,
       "manifestPermissions": [
         {
           "name": "android.permission.INTERNET"
@@ -45058,6 +45437,7 @@
     ],
     "publisherMetadataMatched": false,
     "embeddedIcon": "data:image/webp;base64,UklGRigFAABXRUJQVlA4IBwFAABQHACdASqAAIAAPj0ai0MiIaEYvFRoIAPEsoBrrLZeV/mIkB+Lt6B5gP4R6f/n/3yPkMviv+zWbOch9w8uO8HeAfw3+Q/lLwBPFf5p/qv6TyHaQKZP+xvmy+lP+1/lv7T8gP8t/s//O7FnodG/4Ub6f82El//Meun/wDaCkF7sWnxiz9X7WPgDpVT66Ml73wFt33EswlOzFbf6QLudTKAf2k5UKiH/yhiU+2h6EDyky49nU3d/0TPZuMrlHwng+WmeucxbuO9P4PzF+v+X+qdOK+HD/E5WZqsXheaX1D83vZ0nhnBorjKDACqAAP770Zf/hWrA8rVvgCSRLZHkPiQKqL1YE8e1xbLb1MFJC+vdryZOPqGiwV9mEoRTeJYttcwm9BoL9h5EgPrroyhe3ZwONZZs7bvK/7n/+kGsL8K8f5/rAYfl0AFqjfDtLE+wSu24ilWcWzOCAA8S5bYAmaLXcFtmdZaOk1v0ixd6Kl1GBD7sw5Hv24fNwUqcWizN+mfyNGS+5tXkv3cbHihR31Wv2CsPd4hcDgj7SYcGOXh9XmzLZgsTNc/4ERJsX23aYogaVtgUNMOFrNbSXiEv+Dt3eue2I9bezw22XMgfd4ajvCIBgyQWqgGcODz9DL3p4Zz/14FVHHgNHNWohKRsN8T4JSb4LOsZ3gjWIhNsBPkNBV4jTRtT1DfgtqXh2S1SV0qmLxf9WyymOoLWsP51c+I/W0jzoL+Yz90rgriaHUDGVFx9ilE9020yewGNGiZ6D3L8VhvwpdkfipdAM0fdxVxFvxvLi4CqP1QbnOJcIjRWOJo7VTNwGOH8kHsPZm5lK8w7agJSAa3SYYCycrKmODXxzqEwLXkk6WI+ldoF50qleZPO6YflFAjLiwJiAPxy79ajVRstyvYcEs/w4DYgPGP3X6tIHwfP5+OlRCr3/b0CPAYfmfkwM+ss7qg6uErNYHmRGS9t943/8k33K/9C+SrfEIXPEymAq1z04PbV2D80n56KeQHpRhmNag4/lilktXDeWj7BIAOiiTdLNDbbOAQH262tK+9meLTFFQyYtod5TJgBQFwofZ1JVrXRYqzWdsxc6HWNSD4X5esgImENV6ZQNEGs+y4Zo/KHMCZmz5/byMR8CdVW2jCMckSWiv/iZ2/XFtaqJZ0z37zYaQK8bl2LlHyNAKFq1B7dvb/BtwaEFWl9EbcMn/EtrEez4rBroNx6SUyMi6mhGxA/lJLkJ2JBq5x8eeTZ+vPw728gYXJnEkASs/7/7PHhLgSDqiZxJekZc+PWSr8ops6k6ECDp/8f6LQpKxWocSdO6/e/zUY4/7W/dhSTYyerLZpf+4QfZpynnw4253V1PCb7jecja6ADMQxP1Az26gqLWAsqCyxTH00i33d+fnb0y/BswASLxEXkrOBm2N/a8Y/i6C64zizIIACZS6bP7X2i6NYqa1oCoQHqKPZWADGOnAzfRpMDyYEgXjHwI1Rk4FLWPrVr6GLjOSXK1YKAM6D4205CKKTLQjcYdScgPl4MLmCbyodEWXHOAzuFJhGLq+w0KeyOePzm3nvgz7QzX74g2jGqcGG0VKKM5efXqqsLxNzVM504ICoEPc/NRouMWzdHL94E0RF+XjLNY9oUv+XCWOTTc05W/KNSFB3GEZOpTcpXNuNYJc2T2wLa3J5dDwbPtuHgNULEKa+hOuQiUZKT8sFSQaPrOwJtB/mcQnB/FcotgMj/8Me/93PyBS4IGrgAAAA=",
+    "detectedPrice": "free",
     "githubStars": 199
   },
   {
@@ -45301,7 +45681,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 6
+    "githubStars": 7
   },
   {
     "name": "Disk Visualizer",
@@ -45656,7 +46036,7 @@
       ],
       "minSdkVersion": 34,
       "targetSdkVersion": 35,
-      "downloadCount": 169
+      "downloadCount": 183
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -45949,10 +46329,11 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 35,
-      "downloadCount": 107
+      "downloadCount": 551
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 233
   },
   {
@@ -46186,7 +46567,7 @@
       ],
       "minSdkVersion": 31,
       "targetSdkVersion": 36,
-      "downloadCount": 14
+      "downloadCount": 16
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -46507,7 +46888,7 @@
       "download": "https://github.com/xLexip/Adaptive-Theme/releases/download/v2.6.0/Adaptive-Theme-v2.6.0-foss.apk",
       "size": 3874970,
       "sha256": "0545ee7e445f4c66e10702ba3ab60a566e94f470ed71c2e90fad285b26bb3b2b",
-      "downloadCount": 3840,
+      "downloadCount": 3869,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -47313,7 +47694,7 @@
       ],
       "minSdkVersion": 34,
       "targetSdkVersion": 36,
-      "downloadCount": 73
+      "downloadCount": 74
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -47897,11 +48278,11 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 37,
-      "downloadCount": 2554
+      "downloadCount": 2934
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 347
+    "githubStars": 348
   },
   {
     "name": "Morphe Helper",
@@ -48003,7 +48384,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 2998
+      "downloadCount": 3561
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -48256,6 +48637,7 @@
     "variants": [],
     "publisherMetadataMatched": false,
     "embeddedIcon": "data:image/webp;base64,UklGRvoFAABXRUJQVlA4IO4FAACwIQCdASqAAIAAPj0ci0MiIaEWinVcIAPEoA0m5AP7/rnLI7nd6+hj4b8q/KPUn8wD9AP71/RPx64QH8Y/p/UR/2/qAf6/qOfRA8uT2Jv2s/dj2Xv//nEn9r/GTv7/zFkb+yX53hl2p/8N+NXB4cv/rX+64zdI1Oc/zP65eaP83/uP7JfAB+qn/C9YD2X/rX7FP7C//9EcWGJBLwpHG31C9jGtLnX1WU2bGlhHL9qdp3BQPxfSJuppbFICCjVXnuuf0FMuVtxTvjPA5cY0P4Czk4JnJmm+ET25aimXK2JHn177Lxh9laGd4u+9f6MZ/wfUYi26japnu2tCzdZ5rdRUKz78Kw/rQLjo+BESh/p9j7WGhFA+oAD+/gzLng1qB6YK/hDpwLw0xO9rWW/4Poo/Ebf1H4bekH2qBhvqvNjSF9uxP/jETva5stzYZ/XFYxGyJqB3GhCK+1V7zzEWKr+GQseOMGhoUrIYlgBNLUCykAXkPtKnfZMxnBNiYWtmzyB7lIYghLZ2Zm7Tb0EY4avwt9kyafWzLSsBP6ak4WOenB0+woWMUuxqkgsuYnUQxjB1NtMr7XHsL48AmcbFf45dG9XH666tLV6u7K0pgR4HA5W5l4J5QdS5fUkeTDciHrnhsD7givEZ+GTf/6RjDATLSrdSW+J7miC1SsEhBr4Uap7k8hovsDRPF4CwfgkZEw2eWCYlIQt5qYQ31xQlgd5Gke3WpqfLXXXyOn/3B05Rt2w2yjF2JPkH7r+KzLnojMBQxMm/4jc4pnZ/h0aj0iZRAog9SggaXEGvqnNbIV0ekX3tgvjkRQSsocQ/d++0UpP0DIiqGuzh5c4mbWq7TGFHECnbgJiX2M6YxRbTDDdZ4E+13RJtTomjHsnnvz+uxATlcuT+F/UUGmYhI9HXY3d8eX/r+Fep12ScQvmpc2gQydCXTJ0dZoyfiUr+GBJAvuUJEOFlT4nm01Q7gIb6homriESjIaELV8TFr+fxBXiLumKdNBvOJOve+nZy4BvOF8X82jmVaBLdNfksoQD6M81dtTKG7tzh9+Ur4polgtjZ9XWzAisQrtrmC16tqkiv4hLqBY3uaGBeJFq/8VL6BpzGAXkZPfozKYLXVfi+AWpE5C/XzkenMcDlEvPWk2O8QUPaOwAYupTHJhqd/dqQpxIKLwAvQ2oxSCTAqRHEwOVpQpGsY8wj/fOnXr8Bz5x4chsKyO3BjnKqiP9TnFm8ON6Sdrx+suSZDPA82Zym/EVXm97cCyzEXOZXugETbl+rRZmfs5Q+/HJx38whuCF5Ye7TSmUrdOKiEDgFQtujCeEeVCfuwgMAIYJBpKizMHAKtffmlSvzlTKDfCJUepVysmCAYujLiJvblrVJPBVH8whk+4BC2iNTee4nhhbi7ZzPUJUxlrt2+T7KDLZyw28IAkDdtfDPVZxcnVFif2/50MTcvyW665oLa54jfid1BtJCtaXhYylxNkxL+U4O0KCIKCF8t5Oh3ohKShjFkbKlLUrSFA1JLMGymecBRN5MMP9NCIgxDyQ3aknA91kDKKprrAB8udd9hlqha+sHesAh6wcJKgxsZ2xNFBd+hDIT6d3tReayDDSuNKhFK4TThyFKWBUvIun+0YokbVKXgGpL/vuGuU9aUYdjF9jABVdB9Qe2nRLbGMA8LNVEmQiWrdL7N0rMMWLuptXF0L0LjjhWieJmbUUGDgVDrjovQMlddS3OhI5p8ZGwS+fELzVQcS9+XDa52351UURL/nQXmXEDPti/+iRhnW8/bQeaAllUIIrlrhCH7CDH10cNEc3XGs5tPMZWEUKuXeQ/1A9Tnj7Jx44Pb0KJBQZUXTsMv850sEjLKyWKh2hwW64ePhunBPi3Yd5/KdIcIB3+LpBo+kbmgAtMt/NkJEueIYjAf+pJipym4qZ8MI5e7va3vvIpltCSNsANKS7vlze5s3jdlCGolXAipQtHiYib6Hwwh7vIxV+x5Y/ALZfTXOsMt4TG7blyoEWggBhIX2QfocVzHNAAAAA=",
+    "detectedPrice": "free",
     "githubStars": 2
   },
   {
@@ -48419,7 +48801,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 35,
-      "downloadCount": 5
+      "downloadCount": 7
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -48886,7 +49268,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 537,
+      "downloadCount": 548,
       "minSdkVersion": 26,
       "targetSdkVersion": 36
     },
@@ -48961,6 +49343,7 @@
     "variants": [],
     "publisherMetadataMatched": false,
     "embeddedIcon": "data:image/webp;base64,UklGRsQCAABXRUJQVlA4ILgCAABwFACdASqAAIAAPj0ci0OiIaEWymQAIAPEs4Bqb9ANsA9f+yVfJJ1XrxR/Ru2TGFzmvy3CD6AM8I4T/Pv8vbRPZfTV9876Z/5fuDfyH+pf7TgACmrsbbm+EoEyUp7crA8XCAZVQVYiNi//uQvBTg0Sz8fC7XIfFG6xHXyd4JbAWSqRIEM+G0SBw/GtEJBHqT6sYPiQ/dnoGJIXaSo8oUgrASUB/cy88nyaPIzAAP79BcfxhNJbVWCABOqbiDf8fkVsH84WxuK7fLwDBuMU2pNgP/W1mKyfr6eX0nENX3uvP3J9PvDvq9X3Qmqeprf81vmwbn3WJ7SRT6MAftD770vRIu0t0Sf5vmsH+3vD1HbFIb/1/+woOMD9hacIw7SfcdWOmVK5zzVXTDF4JDa20yaAq9AN/tO7M1jlxJ63ZinEKbH3aYQ0yBC4JyOKQv0sTb4QGa1Xv0kD9PlQTdMsL6RYgEN0C3NDr8fdd/+nUE/+7Hfp/X2109PAQRRvwH1DlITQdlmnmJcfHKxKPNXx5Ze1/Xtl1zVVlpmZ4pe6E4DBiz6Zrbbb0zP0BNI53KMJVr1z+OZmP23vrs7MZJ6DyRcZc2d3OJEwFgntCrYh/Mml71DhuBdt77wCu20Ey0wcVmXs4+FE8/ugpyHV4il9Y+p2/txJOxx8a/9x4Q/zLEyxI2XYS67UjZpJXZ6BSj70nK7hbsD3R+/eq18uwSmadkKMGy4K75mltfxOj1dmyvexOf/+K3Zx74JWb3OBay9JaS8vrVAQ77L2h5PPcp7LAGxPc0QrkfLOujMSE9EnfbqU6webOxjjfyhnzjxA3z7/v+knDuajilp0aS2EhzICXBUcEpWq4DNfYqGnNBPUCw2zcMzvXRj6zZ/9a81OG+m27rHlsrYOGPbCFcHD8bP37L20DsBuHIAAAAA=",
+    "detectedPrice": "free",
     "githubStars": 1
   },
   {
@@ -49233,7 +49616,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 11
+      "downloadCount": 12
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -49536,7 +49919,7 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 35,
-      "downloadCount": 104
+      "downloadCount": 109
     },
     "variants": [
       {
@@ -49591,7 +49974,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 35,
-        "downloadCount": 12
+        "downloadCount": 13
       },
       {
         "name": "app-lite-arm64-v8a-release.apk",
@@ -49642,7 +50025,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 35,
-        "downloadCount": 64
+        "downloadCount": 66
       },
       {
         "name": "app-lite-armeabi-v7a-release.apk",
@@ -49751,7 +50134,7 @@
       "download": "https://github.com/nd4y/netswitcher/releases/download/v1.20/netswitcher-v1.20.apk",
       "size": 23833409,
       "sha256": "71bc980831f10e401958341f7f55b60527018e8de6a321c68e36d0fc67e91e86",
-      "downloadCount": 1738,
+      "downloadCount": 1748,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_FINE_LOCATION"
@@ -50125,7 +50508,7 @@
       }
     ],
     "publisherMetadataMatched": true,
-    "githubStars": 2794
+    "githubStars": 2795
   },
   {
     "name": "🚀 AppVaultX",
@@ -50178,7 +50561,7 @@
       "download": "https://github.com/sunilpaulmathew/AppVaultX/releases/download/v0.6/app-release.apk",
       "size": 2289398,
       "sha256": "23699fb4f92ef24608e1815b7df37776727d99ec78c0447c3c91f10a43a9bd92",
-      "downloadCount": 2264,
+      "downloadCount": 2291,
       "manifestPermissions": [
         {
           "name": "android.permission.QUERY_ALL_PACKAGES"
@@ -50433,7 +50816,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 242
+    "githubStars": 245
   },
   {
     "name": "MP Manager",
@@ -50865,7 +51248,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 36,
-      "downloadCount": 224
+      "downloadCount": 250
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -50919,7 +51302,7 @@
       "download": "https://github.com/bl3xand/APK-Toolbox/releases/download/v1.1.6/APK-Toolbox-1.1.6-universal.apk",
       "size": 93988579,
       "sha256": "5060abdc8e7ae044e8f76d8c24631a38c167f0c375cf1b7f073fcb9bbcfe8403",
-      "downloadCount": 1354
+      "downloadCount": 1359
     },
     "variants": [
       {
@@ -50930,7 +51313,7 @@
         "sha256": "ccd6d51265538eebe753ef4639918a749a0c1d14f042b80e94a5b5fafb739b4f",
         "versionCode": "14",
         "versionName": "1.1.6",
-        "downloadCount": 4425
+        "downloadCount": 4479
       },
       {
         "name": "APK-Toolbox-1.1.6-armeabi-v7a.apk",
@@ -50940,7 +51323,7 @@
         "sha256": "fcc62bf3800be5d84cd8be77114a2d7d79f825f0f8f7892a10f71676bd3873b9",
         "versionCode": "14",
         "versionName": "1.1.6",
-        "downloadCount": 305
+        "downloadCount": 309
       },
       {
         "name": "APK-Toolbox-1.1.6-x86.apk",
@@ -50960,7 +51343,7 @@
         "sha256": "f74a4739ef9f742d930e8a5693f6af38b42e130caa5dd924f8b7070efbaa3c42",
         "versionCode": "14",
         "versionName": "1.1.6",
-        "downloadCount": 152
+        "downloadCount": 153
       }
     ],
     "publisherMetadataMatched": false,
@@ -51017,7 +51400,7 @@
       "download": "https://github.com/burakgon/stop/releases/download/v1.0.0/stop-1.0.0.apk",
       "size": 3312205,
       "sha256": "13026204657c23a5a53dd2b55c812006c6abdd17d2c2cc5cbf5729432ebcd66c",
-      "downloadCount": 3002,
+      "downloadCount": 3041,
       "manifestPermissions": [
         {
           "name": "android.permission.POST_NOTIFICATIONS"
@@ -51412,7 +51795,7 @@
       ],
       "minSdkVersion": 33,
       "targetSdkVersion": 36,
-      "downloadCount": 15
+      "downloadCount": 17
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -51618,7 +52001,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 24
+    "githubStars": 25
   },
   {
     "name": "FA — Find Anonymity",
@@ -53387,11 +53770,11 @@
       ],
       "minSdkVersion": 34,
       "targetSdkVersion": 36,
-      "downloadCount": 58
+      "downloadCount": 71
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 7
+    "githubStars": 8
   },
   {
     "name": "GestureEVO",
@@ -53754,8 +54137,8 @@
     "name": "auto-asmr：KU100 双耳 ASMR 空间化",
     "shortDescription": "把任意人声处理成\"有人在你耳边 / 身边说话\"的双耳效果，戴耳机听。基于 Neumann KU100 人工头的实测近场 HRIR。Rust 版另有\"掏耳\"预设，把棉签、刮擦这类触发音做成在耳朵里掏的效果；还有\"听歌\"预设，给音乐用。",
     "longDescription": "把任意人声处理成\"有人在你耳边 / 身边说话\"的双耳效果，戴耳机听。基于 Neumann KU100 人工头的实测近场 HRIR。Rust 版另有\"掏耳\"预设，把棉签、刮擦这类触发音做成在耳朵里掏的效果；还有\"听歌\"预设，给音乐用。\n\nRust 版：从 GitHub Release 下载程序，或者自己构建：\n\ncd auto-asmr && cargo build --release\n\nPython 版（需要 [uv](https://docs.astral.sh/uv/)，第一次运行会自动下载约 16 MB 的 HRIR 数据）：\n\n详细说明都在 [`doc/`](doc/README.md)：\n\n代码采用 [GPL-3.0-or-later](LICENSE)。HRIR、房间、耳机补偿数据来自 TH Köln，耳廓数据来自 TU Berlin HUTUBS，均为 CC BY 4.0，出处见[数据与许可](doc/data-license.md)。",
-    "changelog": "**Full Changelog**: https://github.com/nasuiyile/auto-asmr/compare/v1.1.3...v1.1.4",
-    "icon": "https://raw.githubusercontent.com/nasuiyile/auto-asmr/dd7715dd6dc60c5010fc1a1eeaf8c46b1b32e4d3/auto-asmr-chromium/extension/icons/icon128.png",
+    "changelog": "**Full Changelog**: https://github.com/nasuiyile/auto-asmr/compare/v1.1.5...v1.1.6",
+    "icon": "https://raw.githubusercontent.com/nasuiyile/auto-asmr/33df359d2eaa0e7e5ea404be7ce5749cca7c717a/auto-asmr-chromium/extension/icons/icon128.png",
     "banner": null,
     "declaredRequiresShizuku": null,
     "sources": {
@@ -53787,18 +54170,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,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",
-    "releaseTag": "v1.1.4",
-    "version": "1.1.4",
-    "versionName": "v1.1.4",
-    "versionCode": "14",
-    "releaseUrl": "https://github.com/nasuiyile/auto-asmr/releases/tag/v1.1.4",
-    "publishedAt": "2026-12-16T02:16:30Z",
+    "releaseTag": "v1.1.6",
+    "version": "1.1.6",
+    "versionName": "v1.1.6",
+    "versionCode": "16",
+    "releaseUrl": "https://github.com/nasuiyile/auto-asmr/releases/tag/v1.1.6",
+    "publishedAt": "2026-12-17T03:39:50Z",
     "apk": {
       "name": "auto-asmr-android.apk",
-      "id": 888215896,
-      "download": "https://github.com/nasuiyile/auto-asmr/releases/download/v1.1.4/auto-asmr-android.apk",
-      "size": 24275927,
-      "sha256": "d1a349a8ed9a7e015b888b4950e92fb3b79b01e1a690d7a40e0c81b21d05cb01",
+      "id": 893824566,
+      "download": "https://github.com/nasuiyile/auto-asmr/releases/download/v1.1.6/auto-asmr-android.apk",
+      "size": 24373467,
+      "sha256": "2b707eb4c4f123cd224e1a15aa9456853a6ccf7af1eb77983d4ef8204dfb291c",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "aa4d214381c07beda0b4c533bf80f6b8efba52b734ddd7f5e6da17eff061f660"
@@ -53831,7 +54214,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 10
+      "downloadCount": 6
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -53887,7 +54270,7 @@
       "download": "https://github.com/oytuncagil/ethertether/releases/download/v1.0.0/EtherTether-1.0.0.apk",
       "size": 5197709,
       "sha256": "eecc33c9f04271a8e46173f2db078e998dbfa612e73dfe7c214cf4755514efa3",
-      "downloadCount": 814,
+      "downloadCount": 823,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -54022,7 +54405,7 @@
       ],
       "minSdkVersion": 28,
       "targetSdkVersion": 37,
-      "downloadCount": 14
+      "downloadCount": 80
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -54226,7 +54609,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 35,
-      "downloadCount": 214
+      "downloadCount": 286
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -54329,7 +54712,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 253
+      "downloadCount": 269
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -54574,7 +54957,7 @@
       "signerSha256Set": [
         "f01991ef705e9946b9122b825de6200918f5fcf88a9517ad64702981638ec563"
       ],
-      "downloadCount": 274,
+      "downloadCount": 282,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -54768,11 +55151,11 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 36,
-      "downloadCount": 226
+      "downloadCount": 268
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 38
+    "githubStars": 39
   },
   {
     "name": "Voice SIP Agent",
@@ -54879,7 +55262,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 36,
-      "downloadCount": 492
+      "downloadCount": 527
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -55170,7 +55553,7 @@
           "name": "moe.shizuku.manager.permission.API_V23"
         }
       ],
-      "downloadCount": 721,
+      "downloadCount": 761,
       "minSdkVersion": 21,
       "targetSdkVersion": 36
     },
@@ -55409,11 +55792,11 @@
             "name": "moe.shizuku.manager.permission.API_V23"
           }
         ],
-        "downloadCount": 1755
+        "downloadCount": 1837
       }
     ],
     "publisherMetadataMatched": false,
-    "githubStars": 234
+    "githubStars": 256
   },
   {
     "name": "FrameGen: frame generation for Android games",
@@ -56005,7 +56388,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 1
+      "downloadCount": 3
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -56156,7 +56539,7 @@
       "download": "https://github.com/Xtratter/droidtop/releases/download/v1.12.1/DroidTop-v1.12.1.apk",
       "size": 198600,
       "sha256": "40aa5d1e01ac5a66d2712d984f1c82dc0935fd86f449f6b2dccb890f985e8479",
-      "downloadCount": 856,
+      "downloadCount": 865,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -56771,7 +57154,7 @@
       ],
       "minSdkVersion": 30,
       "targetSdkVersion": 34,
-      "downloadCount": 11
+      "downloadCount": 23
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -58384,7 +58767,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 36,
-        "downloadCount": 19
+        "downloadCount": 20
       },
       {
         "name": "VoAny-v0.3.0-x86_64.apk",
@@ -58601,7 +58984,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
-    "githubStars": 294
+    "githubStars": 298
   },
   {
     "name": "GKD-XAP 融合版 [](https://github.com/10268697/GKD-XAP/releases/latest)",
@@ -59159,7 +59542,7 @@
       "download": "https://github.com/elhizazi1/Castix/releases/download/v1.2.0/app-release.apk",
       "size": 2363202,
       "sha256": "de9ca23d73a6749c71795e1cb53a226e478ba9304a136fea2869c83dd87e52de",
-      "downloadCount": 643,
+      "downloadCount": 665,
       "manifestPermissions": [
         {
           "name": "android.permission.FOREGROUND_SERVICE"
@@ -59388,15 +59771,16 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 3
   },
   {
     "name": "kiosk-satellite",
     "shortDescription": "Kiosk Satellite is an Android app designed for dedicated Home Assistant kiosks, with native Voice Satellite support, synchronized music playback and photo screensavers.",
     "longDescription": "Kiosk Satellite is an Android app designed for dedicated Home Assistant kiosks, with native Voice Satellite support, synchronized music playback and photo screensavers.\n\nKiosk Satellite is fully local and free for personal, non-commercial use.\n\nDownload · Get started · Docs · Ground Control\n\n&bull; **Native voice control:** Kiosk Satellite is a Home Assistant Assist satellite on its own, with [Voice Satellite](https://kiosksatellite.com/docs/voice-satellite/) built in: ten skins, timers, announcements and wake word detection that works with the screen off or, with background listening enabled, while another app is open. Nothing to install in Home Assistant.\n\n&bull; **Dashboard performance:** Optional [optimizations](https://kiosksatellite.com/docs/optimizations/) reduce unnecessary dashboard updates and pause rendering during screensavers to lower CPU and GPU usage on older devices. Voice and the Home Assistant connection stay active.\n\n&bull; **[Native dashboards](https://kiosksatellite.com/docs/native-dashboards/):** Dashboards drawn directly by Kiosk Satellite with no WebView in between, so they open fast and scroll smoothly, even on an Echo Show 5. Start from a template filled with your own entities, then change it in the editor on the kiosk or in the remote admin. Skins and cards from [plugins](https://kiosksatellite.com/docs/plugins/) give them a look of their own.\n\n&bull; **[Music playback](https://kiosksatellite.com/docs/sendspin/):** Synchronized Music Assistant audio through Sendspin, AirPlay from an iPhone, iPad or Mac and the option to follow a Home Assistant or Sonos player. The full-screen Now Playing view shows album art, playback controls and supported lyrics, and the [Music Library](https://kiosksatellite.com/docs/music-library/) browses Music Assistant, Home Assistant or Sonos and plays on any speaker.\n\n&bull; **Screensavers:** [Immich albums](https://kiosksatellite.com/docs/immich/), local photos, clocks, weather mood and a live night sky, with motion, face or presence detection to wake the kiosk.\n\n&bull; **[Motion, face and person detection](https://kiosksatellite.com/docs/camera/):** The device camera detects motion and faces on the device itself. Motion wakes the screen when someone walks up and holds off the screensaver while the room is in use. Face detection wakes it only when someone looks at the screen, so people walking past leave the screensaver up. Person detection uses the built-in sensor on supported devices. Motion and person also show up in Home Assistant as sensors for your automations.\n\n&bull; **Home Assistant integration:** The built-in [ESPHome connection](https://kiosksatellite.com/docs/esphome/) exposes screen controls, volume and device sensors. An optional Bluetooth proxy relays nearby Bluetooth devices to Home Assistant.\n\n&bull; **Remote administration:** Configure the app, view live screenshots, read logs and back up settings from a browser. [Fleet management](https://kiosksatellite.com/docs/fleet/) shares configuration profiles and coordinates updates across multiple kiosks.\n\n&bull; **Intercom:** Make voice or video calls between kiosks or broadcast to all kiosks at once using the [Intercom](https://kiosksatellite.com/docs/intercom/) feature. Kiosks are auto discovered in the local network.",
-    "changelog": "## What's new in Kiosk Satellite 2026.12.23\r\n\r\nThis release fixes animated images that stopped after their first frame in native dashboard Picture and Camera cards. It also fixes DLNA media that played behind native dashboards and Compass views.\r\n\r\n### Fixes\r\n\r\n- **Animated GIFs, WebPs and APNGs in Picture and Camera cards (#1958).** Picture and Camera cards on native dashboards showed only the first frame of an animated image when Android's transition animation scale was off. A camera entity also came back from Home Assistant as a still JPEG, and the 10 second refresh cut longer radar loops short. Animated GIFs, WebPs and APNGs now play while on screen and pause when off screen. Animated cameras keep all their frames, static cameras still get server-scaled stills and Camera cards refresh animated images once a minute instead of every 10 seconds.\r\n- **DLNA media playing behind native dashboards and Compass views (#1957).** Media sent over DLNA was drawn under Compass views, native dashboards, popups and link pages. A video played behind the dashboard with sound only or flickered inside a live camera card, and a tap on the screen went to the dashboard instead of stopping playback. DLNA playback now shows on top of all of them. Covered dashboards pause and live camera cards release their streams until playback stops. Tapping the screen or pressing Back or Home stops DLNA first. A camera view opened over DLNA, such as a doorbell, still shows on top.",
-    "icon": "https://raw.githubusercontent.com/jxlarrea/kiosk-satellite/0a55417849ba9c2201c222327d2684474290b276/app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
-    "banner": "https://raw.githubusercontent.com/jxlarrea/kiosk-satellite/0a55417849ba9c2201c222327d2684474290b276/app/remote-ui/static/ks_banner_dark.svg",
+    "changelog": "## What's new in Kiosk Satellite 2026.12.24\r\n\r\nThis release is going to make a lot of you very happy: Update check schedule is here and allows pausing release checks for up to a week.  Native dashboard cards get more control over how they look: an icon scale for cards, a fixed value scale on Mini graphs, icons on Heading cards, badges with no background and a power button on the Mini media player card. Intercom calls can now be ended by voice, and every built-in card has the same padding. It also fixes stopped Sonos speakers on the Mini media player card, the brightness range on the Pixel 9 phones and alarms that rang with no Snooze and Stop after the screensaver changed. Ground Control 2026.12.12 is out too, with a new Voice Isolator model and faster isolation.\r\n\r\n### New Feature: Update check schedule\r\n\r\nThe app looked for a new release 20 seconds after every start and then every 12 hours, so each kiosk showed an update notice in Home Assistant soon after every release. **Settings > Device > Updates** now has two settings for when the app checks. Both are also in the remote admin and sync across a fleet. See [Updating Kiosk Satellite](https://github.com/jxlarrea/kiosk-satellite/blob/main/docs/updates.md#check-schedule).\r\n\r\n- **Check for updates.** How long the app waits between checks: **Every 12 hours**, **Every 24 hours**, **Every 3 days** or **Once a week**. The default is every 12 hours, as before. Pick a longer schedule to see fewer update notices on the device and in Home Assistant.\r\n- **Check on app start.** Checks 20 seconds after every app start. On by default. With it off, the app only checks on the schedule, and the wait carries on across app restarts and reboots. An update found before a restart stays on the notice.\r\n- **Missed checks and checks by hand.** If a check gets no answer from the release source, the app tries again 12 hours later. A check started by hand always runs and restarts the wait.\r\n- **Kiosk Satellite only.** The schedule applies to the app's own updates. Plugin updates and the Echo images keep their own checks.\r\n\r\n### New Feature: End intercom calls using the wake word, stop word or both\r\n\r\n- Wake word detection pauses during an intercom call, so a call could only be ended by touch, a gesture, a hardware button or Home Assistant. **Settings > Intercom > Talk** now has **Hang up call by saying** with **Stop word**, **Wake word** and **Stop word or wake word**. Saying the picked word ends a call being placed, a live call or either end of an announcement, and the wake word starts no voice command during a call. Both words will most likely trigger during a regular conversation and end the call, so only enable it if truly needed. It is **Disabled** by default, and the stop word needs **Stop word interruption** on. See [Intercom](https://github.com/jxlarrea/kiosk-satellite/blob/main/docs/intercom.md#in-a-call).\r\n\r\n### Improvements: New Ground Control Voice Isolator\r\n\r\nGround Control 2026.12.12 comes with an updated Voice Isolator model and faster isolation. Existing voiceprints still work without re-enrolling anyone.\r\n\r\n- **Voice Isolator v1.4.** Overlapping TV and background speech under your words is removed more cleanly.\r\n- **Short commands and follow-ups.** Background voices are removed much more reliably during short commands and follow-ups of about a second, such as \"Okay, thank you\".\r\n- **Fewer missed turns.** Fewer spoken turns are mistaken for silence across different rooms and on kiosks using neural echo cancellation or hardware noise suppression.\r\n- **Speaker checks across turns.** In continuing Assist conversations, speaker checks carry over from one turn to the next, so TV speech is left out instead of starting a follow-up.\r\n- **Noisy wake-ups with face recognition.** When someone is recognized by face during a noisy wake-up, the command starts only once their voice is clear and keeps the first word intact.\r\n- **Faster on CPU.** CPU processing is about 25% faster with the same audio quality. A five-second command now takes 284 ms on an M5 Pro, 349 ms on an Intel i9-13900H and 1.91 seconds on an Intel N100.\r\n- **Faster on NVIDIA GPUs.** CUDA processing is about 15% faster, at 50 ms on a GB10 with `KEEP_GPU_MEMORY=true` and 101 ms on an RTX 3050.\r\n\r\n### Improvements\r\n\r\n- **Icon scale for native dashboard cards (#1968).** A card's icon had one size, so a large Button that shows only its icon had a small icon in the middle of it. Button, Tile, Template, Glance, Entities and Badges cards now have **Icon scale** under **Size**, from 50% to 400%. A card sized to its content grows with its icons. A Tile, a Template card or a card with a set number of rows keeps its height and draws the icon as large as fits. Stacks, Swipe cards and Tabs cards pass their Icon scale to the cards they hold. In code the key is `icon_scale`.\r\n- **Fixed value scale on the Mini graph card (#1969).** A Mini graph always fit its scale to the readings, so a battery that sat at 15% all day filled the whole graph and looked full. The card now has **Min** and **Max**, both **Auto** by default. With Min at 0 and Max at 100, 15% fills 15% of the graph. **Stretch to fit readings** widens the scale for a reading past either end instead of cutting it off. In code the keys are `lower_bound` and `upper_bound`, and mini-graph-card's `~` marks a bound that stretches, such as `lower_bound: ~0`. See [Mini graphs](https://github.com/jxlarrea/kiosk-satellite/blob/main/docs/native-dashboards.md#mini-graphs).\r\n- **Icon on the Heading card (#1973).** A Heading card now has **Icon** under **Heading**, so sections such as lights, climate and security are easier to tell apart. The icon shows before the heading in the heading's color and follows its **Style** and **Alignment**. In code the key is `icon`, as on Home Assistant's heading card.\r\n- **Badges with no background (#1974).** The Badges card has a new **Show background** switch, on by default. Turn it off to show each badge as its icon and its text",
+    "icon": "https://raw.githubusercontent.com/jxlarrea/kiosk-satellite/14b75b743dd20e762260d00558a648a4a64a5782/app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+    "banner": "https://raw.githubusercontent.com/jxlarrea/kiosk-satellite/14b75b743dd20e762260d00558a648a4a64a5782/app/remote-ui/static/ks_banner_dark.svg",
     "declaredRequiresShizuku": null,
     "sources": {
       "shortDescription": "README",
@@ -59431,18 +59815,18 @@
       "roleBasis": "No supported alternative engine found in matching source or DEX; inferred"
     },
     "embeddedIcon": "data:image/webp;base64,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",
-    "releaseTag": "2026.12.23",
-    "version": "2026.12.23",
-    "versionName": "2026.12.23",
-    "versionCode": "404",
-    "releaseUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/tag/2026.12.23",
-    "publishedAt": "2026-12-16T10:20:05Z",
+    "releaseTag": "2026.12.24",
+    "version": "2026.12.24",
+    "versionName": "2026.12.24",
+    "versionCode": "405",
+    "releaseUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/tag/2026.12.24",
+    "publishedAt": "2026-12-16T22:51:03Z",
     "apk": {
-      "name": "kiosk-satellite-2026.12.23.apk",
-      "id": 889972857,
-      "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.23/kiosk-satellite-2026.12.23.apk",
-      "size": 268925092,
-      "sha256": "99885e2ce8f40a159e384fd65b0133fc5f3ae7bdf93666dfd04cb6d53773d1f6",
+      "name": "kiosk-satellite-2026.12.24.apk",
+      "id": 892897638,
+      "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.24/kiosk-satellite-2026.12.24.apk",
+      "size": 268977948,
+      "sha256": "4756842b6fb371204935df7de67dfb470411281be6ef4d94cea8ad9ffd3e7aea",
       "signatureStatus": "verified",
       "signerSha256Set": [
         "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
@@ -59577,17 +59961,17 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 36,
-      "downloadCount": 53
+      "downloadCount": 87
     },
     "variants": [
       {
-        "name": "kiosk-satellite-2026.12.23.arm64-v8a.apk",
-        "id": 889973674,
-        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.23/kiosk-satellite-2026.12.23.arm64-v8a.apk",
-        "size": 117342807,
-        "sha256": "1309c644deae6cfbc23c25e7034322e2f4eb1053ec606ee9958d1ab5fa2bc035",
-        "versionCode": "404",
-        "versionName": "2026.12.23",
+        "name": "kiosk-satellite-2026.12.24.arm64-v8a.apk",
+        "id": 892898414,
+        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.24/kiosk-satellite-2026.12.24.arm64-v8a.apk",
+        "size": 117346511,
+        "sha256": "2aa136ad79418d5fc8eeb30aa50062cdcc1532eca56261768a01a1864be29d7c",
+        "versionCode": "405",
+        "versionName": "2026.12.24",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
@@ -59722,16 +60106,16 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 592
+        "downloadCount": 1143
       },
       {
-        "name": "kiosk-satellite-2026.12.23.armeabi-v7a.apk",
-        "id": 889973343,
-        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.23/kiosk-satellite-2026.12.23.armeabi-v7a.apk",
-        "size": 95379621,
-        "sha256": "2dc6c4c1693628adbba898ca9d89e54938a9c7225151bc72be13a6cfd25a8799",
-        "versionCode": "404",
-        "versionName": "2026.12.23",
+        "name": "kiosk-satellite-2026.12.24.armeabi-v7a.apk",
+        "id": 892898157,
+        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.24/kiosk-satellite-2026.12.24.armeabi-v7a.apk",
+        "size": 95432869,
+        "sha256": "3d87e25a1e356dd2e1fb30760371b0c881911d61caa87b8d8ad6dffef67a2c53",
+        "versionCode": "405",
+        "versionName": "2026.12.24",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
@@ -59866,16 +60250,16 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 428
+        "downloadCount": 810
       },
       {
-        "name": "kiosk-satellite-2026.12.23.x86_64.apk",
-        "id": 889974261,
-        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.23/kiosk-satellite-2026.12.23.x86_64.apk",
-        "size": 107847706,
-        "sha256": "e4512c7f1f5c8915e8cc8cb18ab50c0c6e504355f15584a9fcff075866b4bc09",
-        "versionCode": "404",
-        "versionName": "2026.12.23",
+        "name": "kiosk-satellite-2026.12.24.x86_64.apk",
+        "id": 892898696,
+        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.24/kiosk-satellite-2026.12.24.x86_64.apk",
+        "size": 107851802,
+        "sha256": "5d15def7651b521855f719a73ec7ae9956ffd3fb7ce87e4eb52049e8ca0622be",
+        "versionCode": "405",
+        "versionName": "2026.12.24",
         "signatureStatus": "verified",
         "signerSha256Set": [
           "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
@@ -60010,7 +60394,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 18
+        "downloadCount": 36
       }
     ],
     "publisherMetadataMatched": false,
@@ -60151,7 +60535,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 37,
-      "downloadCount": 1
+      "downloadCount": 2
     },
     "variants": [
       {
@@ -60246,7 +60630,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 4
+        "downloadCount": 5
       },
       {
         "name": "app-github-x86_64-release.apk",
@@ -60340,7 +60724,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 37,
-        "downloadCount": 1
+        "downloadCount": 2
       }
     ],
     "publisherMetadataMatched": false,
@@ -60407,7 +60791,7 @@
       "download": "https://github.com/bshea-1/RootlessBrennanDSP/releases/download/v1.5/RootlessBrennanDSP-v1.5-universal.apk",
       "size": 48393126,
       "sha256": "d5707c5cd440d106de2e0dfefdbf93fa3c93b72d976638befb3912e480a0470c",
-      "downloadCount": 232,
+      "downloadCount": 233,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_ADSERVICES_AD_ID"
@@ -60482,7 +60866,7 @@
         "sha256": "ace5ff574eea486144b81c6fbc5eb9a50795b0ea90e3f0f0c38f40bd9129cf8a",
         "versionCode": "108",
         "versionName": "1.5",
-        "downloadCount": 776
+        "downloadCount": 782
       },
       {
         "name": "RootlessBrennanDSP-v1.5-armeabi-v7a.apk",
@@ -60492,7 +60876,7 @@
         "sha256": "5e4cac069cc445dc133a1c391f7471e4c402482cda5771e82fe68863028706f9",
         "versionCode": "108",
         "versionName": "1.5",
-        "downloadCount": 42
+        "downloadCount": 43
       },
       {
         "name": "RootlessBrennanDSP-v1.5-x86.apk",
@@ -60992,7 +61376,7 @@
       "signerSha256Set": [
         "63ef0de1db2c09bb7fb25ce7ea4adc3538af423b885278b59df2889c7f18286f"
       ],
-      "downloadCount": 5845,
+      "downloadCount": 5957,
       "manifestPermissions": [
         {
           "name": "android.car.permission.TEMPLATE_RENDERER"
@@ -62019,6 +62403,7 @@
     },
     "variants": [],
     "publisherMetadataMatched": false,
+    "detectedPrice": "free",
     "githubStars": 277
   },
   {
@@ -62097,7 +62482,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 36,
-      "downloadCount": 12
+      "downloadCount": 14
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -62208,7 +62593,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 35,
-      "downloadCount": 34
+      "downloadCount": 47
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -62731,7 +63116,7 @@
       "download": "https://github.com/nikescar/uad-shizuku/releases/download/v0.0.24/uad-shizuku-all-signed.apk",
       "size": 118956234,
       "sha256": "066894a0266ea2cd69bb29fd82aaeb4de676f4813d249fc155da5af9d8fba2c9",
-      "downloadCount": 1445
+      "downloadCount": 1447
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -64127,7 +64512,7 @@
       ],
       "minSdkVersion": 29,
       "targetSdkVersion": 36,
-      "downloadCount": 28
+      "downloadCount": 29
     },
     "variants": [
       {
@@ -64185,7 +64570,7 @@
         ],
         "minSdkVersion": 29,
         "targetSdkVersion": 36,
-        "downloadCount": 95
+        "downloadCount": 101
       }
     ],
     "publisherMetadataMatched": false,
@@ -64465,7 +64850,7 @@
       ],
       "minSdkVersion": 21,
       "targetSdkVersion": 37,
-      "downloadCount": 39
+      "downloadCount": 68
     },
     "variants": [
       {
@@ -64555,7 +64940,7 @@
         ],
         "minSdkVersion": 21,
         "targetSdkVersion": 37,
-        "downloadCount": 41
+        "downloadCount": 88
       }
     ],
     "publisherMetadataMatched": false,
@@ -64896,7 +65281,7 @@
       "download": "https://github.com/elhizazi1/DrawixPRO/releases/download/1.1.0/app-release-sign.apk",
       "size": 3980398,
       "sha256": "8cfe68bbaf1632a2c391719ad6e41f19bee2d81d67a2406dbc8305d7356be7c9",
-      "downloadCount": 248,
+      "downloadCount": 261,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -65316,10 +65701,147 @@
       ],
       "minSdkVersion": 24,
       "targetSdkVersion": 37,
-      "downloadCount": 3233
+      "downloadCount": 3356
     },
     "variants": [],
     "publisherMetadataMatched": true,
     "githubStars": 587
+  },
+  {
+    "name": "EdgeSwitch",
+    "shortDescription": "Open apps and Android settings from a lightweight edge sidebar",
+    "longDescription": "EdgeSwitch adds a small handle to either edge of your Android screen. Keep your current launcher and tap the handle to open apps and Android Settings shortcuts.\n\n• Find apps by name or package, or search Settings shortcuts such as Wi-Fi, Bluetooth, and App info.\n• Pin favorites and revisit apps and settings opened from the sidebar.\n• Use light or dark system colors and turn off custom animations with Reduce motion.\n• Find disabled apps that have a launcher screen. Re-enable them through Android Settings, or explicitly opt in to automatic re-enabling on a rooted device.\n\nEdgeSwitch needs permission to draw over other apps. It does not use analytics or an accessibility service. The optional updater checks public GitHub releases. The optional app usage viewer reads Android’s records on demand only after you grant Usage access. It opens Settings screens rather than toggling radios. Available shortcuts depend on the device.\n\nOptional contact search uses the Android address book on this device and can open phone actions or supported chat contacts. It does not read messages. Search publicly exposed app shortcuts, and manage tags and APK sharing from EdgeSwitch settings.\n\nThe optional Files tab can browse shared storage after you grant Android’s All files access, or a single folder through the Android picker. EdgeSwitch reads files without editing, deleting, or scanning them in the background.\n\nOptional web search opens results in your chosen engine; optional suggestions send search text to that engine as you type. If enabled, web Recents stores EdgeSwitch queries locally, including queries opened in private tabs, and can be cleared or switched off. It does not import Chrome history.\n\nOptional web and email routing handles links Android sends to EdgeSwitch. It can use Shizuku first to re-enable a chosen app, then open the exact link or an email draft. It never sends email or reads inboxes. No links or messages are stored by the router; remembered destinations stay on the device.\n\nOptional Search history keeps submitted web and phone queries locally beyond the Recents limit. It does not record typing, is off by default, and can be cleared from Settings.",
+    "changelog": "Add 1-, 5-, and 10-minute options to EdgeSwitch Settings → Idle sleep. Existing choices, the 30-minute default, sleep exceptions and the separate Auto Freeze timer are unchanged.",
+    "icon": "https://raw.githubusercontent.com/tbzmike/edgeswitch/de669a3e65064ccacce3c32db2f1ef7ccf0e5007/fastlane/metadata/android/en-US/images/icon.png",
+    "banner": null,
+    "declaredRequiresShizuku": null,
+    "sources": {
+      "name": "Fastlane",
+      "shortDescription": "Fastlane",
+      "longDescription": "Fastlane",
+      "icon": "Fastlane",
+      "changelog": "GitHub Release"
+    },
+    "fastlaneDescriptions": {
+      "en-us": {
+        "shortDescription": "Open apps and Android settings from a lightweight edge sidebar",
+        "longDescription": "EdgeSwitch adds a small handle to either edge of your Android screen. Keep your current launcher and tap the handle to open apps and Android Settings shortcuts.\n\n• Find apps by name or package, or search Settings shortcuts such as Wi-Fi, Bluetooth, and App info.\n• Pin favorites and revisit apps and settings opened from the sidebar.\n• Use light or dark system colors and turn off custom animations with Reduce motion.\n• Find disabled apps that have a launcher screen. Re-enable them through Android Settings, or explicitly opt in to automatic re-enabling on a rooted device.\n\nEdgeSwitch needs permission to draw over other apps. It does not use analytics or an accessibility service. The optional updater checks public GitHub releases. The optional app usage viewer reads Android’s records on demand only after you grant Usage access. It opens Settings screens rather than toggling radios. Available shortcuts depend on the device.\n\nOptional contact search uses the Android address book on this device and can open phone actions or supported chat contacts. It does not read messages. Search publicly exposed app shortcuts, and manage tags and APK sharing from EdgeSwitch settings.\n\nThe optional Files tab can browse shared storage after you grant Android’s All files access, or a single folder through the Android picker. EdgeSwitch reads files without editing, deleting, or scanning them in the background.\n\nOptional web search opens results in your chosen engine; optional suggestions send search text to that engine as you type. If enabled, web Recents stores EdgeSwitch queries locally, including queries opened in private tabs, and can be cleared or switched off. It does not import Chrome history.\n\nOptional web and email routing handles links Android sends to EdgeSwitch. It can use Shizuku first to re-enable a chosen app, then open the exact link or an email draft. It never sends email or reads inboxes. No links or messages are stored by the router; remembered destinations stay on the device.\n\nOptional Search history keeps submitted web and phone queries locally beyond the Recents limit. It does not record typing, is off by default, and can be cleared from Settings."
+      }
+    },
+    "package": "za.co.edgeswitch.sidebar",
+    "repository": "tbzmike/edgeswitch",
+    "sourceType": "source_unverified",
+    "license": "GPL-3.0",
+    "shizukuRole": "optional",
+    "evidence": {
+      "sourceCalls": [],
+      "sourceManifest": [],
+      "apkManifest": [
+        "ShizukuProvider",
+        "Shizuku legacy permission"
+      ],
+      "dexCalls": [
+        "Lza/co/edgeswitch/sidebar/AutoFreezeActivity;->requestShizuku",
+        "Lza/co/edgeswitch/sidebar/DeviceSetupActivity;->lambda$onCreate$4$za-co-edgeswitch-sidebar-DeviceSetupActivity",
+        "Lza/co/edgeswitch/sidebar/EnableActivity;->askShizuku",
+        "Lza/co/edgeswitch/sidebar/MainActivity;->askRecentShizuku",
+        "Lza/co/edgeswitch/sidebar/ShizukuEnable;->start",
+        "Lza/co/edgeswitch/sidebar/ShizukuRecents;->lambda$new$0$za-co-edgeswitch-sidebar-ShizukuRecents"
+      ],
+      "otherEngines": {
+        "dhizuku": [
+          "Lcom/rosan/dhizuku/api/Dhizuku;->requestPermission"
+        ]
+      },
+      "dexComplete": true,
+      "roleBasis": "Other runtime engine detected; functional scope is inferred"
+    },
+    "embeddedIcon": "data:image/webp;base64,UklGRsQDAABXRUJQVlA4WAoAAAAQAAAArwAArwAAQUxQSEsAAAABL0AmbdO7/u1utRERQX1CTSRbDVEAIr6CP0igz/7dvOp1pIj+T4DZc+uiGpGiVCciiWpHMpfx/ff9t4l8/wmXjhSlOpG6qEaz5RoAVlA4IFIDAABwHACdASqwALAAPjkah0MiIg0mahgQAcJTdwtzhZUJ/nf5M6a38kuGD7m5QfWS/jvse+2bSAfph+ne+Adbl6AH6q+lL+wHw0+V3qvATMUvaGxvcHZ4fH41un9NVK2TS+zMvCTKZun6hbwwY4u0pRvCka/WjCt8s45vxmyHk0A5xAwyZbSt7bZT74AVXXngEqUhls5JhrgrUKSOBQZyIyJby2lb2wwJa9rLAzDoiLtJpTGBLHaoSudUsoxaFP78oIKz6FFmydFWZUwv5xurFRXARizkKv0h9irMiQPU5MHEfsszWh5Xs6mL/IAOAAD+/1HD//Fy//iyT//iRaJvsoggFXIVxf/XjHWkAi/k0lUXkJR91Ybju6GSYsHMAPM50IkwBsKjio/X78hxNn1v5cvBJv9O0ny7AHC/KSVOTgAgAQNIJWyH2hUD+Yhic/8CbG725Y+T7HKAVRGkF34FSaZ3mX/0xYYKfyKzgOlosxdKEFOMsb2/HxBzcMUEKLr/vtL0bX/jF//TEVTP8gB+3EUKBP/94AEn2tuP5hwu0S56f2yMHTNwD99R8Kc1sJSBA/cdGJbx77I425PEpX2JfvAibYZY+wUHVNdlErWeqFyZ1uIUMspjhVt+CcKuh3jc3ZO5eUBD7NZrRcMa8tUZJMEoZ9j+lwdGpiFJCF8V+i6Y/g7YVUhv/2I7Yvdv5+T4X8g4WV3OagDxldYse+HezfTohtkKAceSM4d71kX4enfTQRUq6V9NTyuRhzFUNoexaO/Y2zlPBrezSh4M7K0qTdvv6j/FK5fwPZdby6M3HyAhptyl8vOsbLsYyQEpHwsj6Sydm4wqGceHtsVOYh2FqWQTrTRFLaR+P/kMYD/zT/5ru/O/ucW80PgHKooGsZ1dGTckhTIky5/2xfx1FrPa6B+dpFrnzd/f8FFvxgRFF8EVD0xJlzcOZo887+2UQFCXf60s7zZ/6Xmc68NSwVaJrK7MGJI6CGIuhFV+IHIBQyESFe+f68w5ZSbaNh8CqBCVN3y6KRpuRa56cQFPOWODK/Tj4iqzLey21R94WSQr4WcivfjNxZSr2aWs1iBml6cRMSFKkL0dS4oAJnpQuZPgVIPdhAkhv0bRWVd4ToLGfqPAAAAA",
+    "releaseTag": "v1.0.25",
+    "version": "1.0.25",
+    "versionName": "1.0.25",
+    "versionCode": "139",
+    "releaseUrl": "https://github.com/tbzmike/edgeswitch/releases/tag/v1.0.25",
+    "publishedAt": "2026-12-16T21:40:08Z",
+    "apk": {
+      "name": "EdgeSwitch-1.0.25.apk",
+      "id": 892586149,
+      "download": "https://github.com/tbzmike/edgeswitch/releases/download/v1.0.25/EdgeSwitch-1.0.25.apk",
+      "size": 1406633,
+      "sha256": "869b679c9b24ed9821ebd7782fb61afc9226da3c63b8962952fb595e4ad0d894",
+      "signatureStatus": "verified",
+      "signerSha256Set": [
+        "1daca23323cd7a83a58d17fba36f0ce47beb0f957ba47d0c0d7a13b15076a227"
+      ],
+      "manifestPermissions": [
+        {
+          "name": "android.permission.BLUETOOTH",
+          "maxSdk": 30
+        },
+        {
+          "name": "android.permission.BLUETOOTH_CONNECT"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+        },
+        {
+          "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+        },
+        {
+          "name": "android.permission.INTERNET"
+        },
+        {
+          "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+        },
+        {
+          "name": "android.permission.PACKAGE_USAGE_STATS"
+        },
+        {
+          "name": "android.permission.POST_NOTIFICATIONS"
+        },
+        {
+          "name": "android.permission.QUERY_ALL_PACKAGES"
+        },
+        {
+          "name": "android.permission.READ_CONTACTS"
+        },
+        {
+          "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+        },
+        {
+          "name": "android.permission.REQUEST_DELETE_PACKAGES"
+        },
+        {
+          "name": "android.permission.SYSTEM_ALERT_WINDOW"
+        },
+        {
+          "name": "android.permission.USE_BIOMETRIC"
+        },
+        {
+          "name": "android.permission.WAKE_LOCK"
+        },
+        {
+          "name": "com.rosan.dhizuku.permission.API"
+        },
+        {
+          "name": "moe.shizuku.manager.permission.API_V23"
+        },
+        {
+          "name": "za.co.edgeswitch.sidebar.permission.APP_SHORTCUT_MENU"
+        },
+        {
+          "name": "za.co.edgeswitch.sidebar.permission.REQUEST_SPLIT"
+        }
+      ],
+      "minSdkVersion": 28,
+      "targetSdkVersion": 36,
+      "downloadCount": 11
+    },
+    "variants": [],
+    "publisherMetadataMatched": false,
+    "githubStars": 0
   }
 ]

@@ -1,7 +1,7 @@
 {
   "snapshot": 1797360867000,
   "stats": {
-    "status": "ok",
+    "status": "unavailable",
     "indexRead": false,
     "active": 0,
     "new": 0,
@@ -9,7 +9,8 @@
     "iconsAvailable": 0,
     "reviewCount": 74,
     "verificationToolsAvailable": true,
-    "lastSignedBuildRetained": 0
+    "lastSignedBuildRetained": 0,
+    "error": "CalledProcessError"
   },
   "candidates": [
     {

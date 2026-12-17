@@ -87,7 +87,7 @@
       ],
       "minSdkVersion": 21,
       "targetSdkVersion": 34,
-      "downloadCount": 12
+      "downloadCount": 13
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -775,7 +775,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 2
+      "downloadCount": 4
     },
     "variants": [
       {
@@ -835,7 +835,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 35,
-        "downloadCount": 1
+        "downloadCount": 2
       }
     ],
     "publisherMetadataMatched": false,
@@ -951,7 +951,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 34,
-      "downloadCount": 35
+      "downloadCount": 37
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -1237,7 +1237,7 @@
       ],
       "minSdkVersion": 26,
       "targetSdkVersion": 35,
-      "downloadCount": 79
+      "downloadCount": 87
     },
     "variants": [],
     "publisherMetadataMatched": false,
@@ -1480,7 +1480,7 @@
       "download": "https://github.com/elhizazi1/RawanIDE/releases/download/1.1.0/RawanIDE-release-signed.apk",
       "size": 7302741,
       "sha256": "192aa6a789698e6c46a73dccf6a7963db79c686ab8bc6130e6ed6b1222ccfe90",
-      "downloadCount": 195,
+      "downloadCount": 196,
       "manifestPermissions": [
         {
           "name": "android.permission.ACCESS_LOCAL_NETWORK"
