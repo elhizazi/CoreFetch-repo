@@ -207,3 +207,13 @@ test('large ads list is paged; search crosses page boundaries; English and RTL a
  const persisted=await panel(request(root,{headers:{Cookie:cookie+'; __Host-cf-panel-lang=en'}}),env);
  assert.equal(persisted.headers.get('content-language'),'en');
 });
+
+test('a separately named Worker may serve the panel only when PANEL_ORIGIN names it exactly', async () => {
+  const panel = createPanel();
+  const base = {PANEL_GITHUB_CLIENT_ID: 'id', PANEL_GITHUB_CLIENT_SECRET: 'secret', ADMIN_GITHUB_ID: '1', ADS_DB: new DatabaseSync(':memory:')};
+  const own = await panel(new Request('https://corefetch-repo.siwane.workers.dev/panelads/login'),
+    {...base, PANEL_ORIGIN: 'https://corefetch-repo.siwane.workers.dev'});
+  assert.notEqual(own.status, 404);
+  const other = await panel(new Request('https://evil.example/panelads/login'), {...base, PANEL_ORIGIN: 'https://evil.example'});
+  assert.equal(other.status, 404);
+});

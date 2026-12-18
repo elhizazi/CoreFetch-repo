@@ -6,6 +6,10 @@ import {rolesFor,fetchRoleTarget,readManagers,setManager,adminComments,runModera
 const canonicalWorker='https://corefetch.siwane.workers.dev';
 const customOrigin='https://corefetch.siwane.xyz';
 const panelOrigins=new Set([canonicalWorker,customOrigin]);
+// A separately named Worker (for example a clean rebuild) may serve the panel from its own workers.dev address,
+// but only when the owner sets PANEL_ORIGIN to exactly that address.
+const ownWorker=/^https:\/\/[a-z0-9][a-z0-9-]{0,62}\.[a-z0-9][a-z0-9-]{0,62}\.workers\.dev$/;
+const allowedOrigin=(origin,env)=>panelOrigins.has(origin)||(origin===String(env.PANEL_ORIGIN||'')&&ownWorker.test(origin));
 const root='/panelads', api='/api/ads', session='__Host-cf-ads-session', flow='__Host-cf-ads-flow';
 const managerPath=root+'/managers', commentPath=root+'/comments';
 const oauthHandoffScript=root+'/assets/oauth-handoff.js';
@@ -449,10 +453,10 @@ export function createPanel({fetcher=(...x)=>fetch(...x),rows=candidates,matchOr
       } catch {return response({error:'ads_unavailable'},503);}
     }
     const origin=matchOrigin||env.PANEL_ORIGIN||canonicalWorker;
-    if(!panelOrigins.has(origin))return new Response(null,{status:404,headers:security});
+    if(!allowedOrigin(origin,env))return new Response(null,{status:404,headers:security});
     // Only the public root moves between our two domains. OAuth callbacks,
     // sessions, assets and writes are handled on the active origin itself.
-    if(panelOrigins.has(url.origin)&&url.origin!==origin&&path===root&&req.method==='GET'){
+    if(allowedOrigin(url.origin,env)&&url.origin!==origin&&path===root&&req.method==='GET'){
       const destination=new URL(root,origin);
       if(requested==='ar'||requested==='en')destination.searchParams.set('lang',requested);
       return new Response(null,{status:302,headers:{...security,Location:destination.href,'Cache-Control':'no-store'}});
